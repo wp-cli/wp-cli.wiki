@@ -14,7 +14,7 @@ If you implement wp-cli in one of your plugins, please list it here.
 
 h2. Commands under construction
 
-When you are working on a new command, please add it to the list below so we avoid double work.
+When you are working on a new command, please add it to the list below to avoid double work.
 
 | *Command* | *Wordpress Plugin* | *Author* | *Progress* |
 | _Command name_ | _Link to Wordpress plugin_ | _Author name (+ Twitter handle)_ | _Progress percentage_ |

@@ -1,6 +1,6 @@
 h2. Commands defined in wp-cli
 
-| *Command* | *File* | *Wordpress Plugin* |
+| *Command* | *File* | *WordPress Plugin* |
 | google-sitemap | "google-sitemap-generator.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/google-sitemap-generator.php | "Google XML Sitemap":http://wordpress.org/extend/plugins/google-sitemap-generator/ |
 | super-cache | "wp-super-cache.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/wp-super-cache.php | "WP Super Cache":http://wordpress.org/extend/plugins/wp-super-cache/ |
 | total-cache | "w3-total-cache.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/w3-total-cache.php | "W3 Total Cache":http://wordpress.org/extend/plugins/w3-total-cache/ |
@@ -9,12 +9,12 @@ h2. Commands defined in plugins
 
 If you implement wp-cli in one of your plugins, please list it here.
 
-| *Command* | *Wordpress Plugin* |
-| _Command name_ | _Link to Wordpress plugin_ |
+| *Command* | *WordPress plugin* |
+| _Command name_ | _Link to WordPress plugin_ |
 
 h2. Commands under construction
 
 When you are working on a new command, please add it to the list below to avoid double work.
 
-| *Command* | *Wordpress Plugin* | *Author* | *Progress* |
-| _Command name_ | _Link to Wordpress plugin_ | _Author name (+ Twitter handle)_ | _Progress percentage_ |
+| *Command* | *WordPress plugin* | *Author* | *Progress* |
+| _Command name_ | _Link to WordPress plugin_ | _Author name (+ Twitter handle)_ | _Progress percentage_ |

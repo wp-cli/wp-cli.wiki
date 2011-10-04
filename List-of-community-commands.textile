@@ -1,10 +1,11 @@
-h2. Finalized commands
+h2. Commands defined in wp-cli
 
 | *Command* | *File* | *Wordpress Plugin* |
 | google-sitemap | "google-sitemap-generator.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/google-sitemap-generator.php | "Google XML Sitemap":http://wordpress.org/extend/plugins/google-sitemap-generator/ |
 | super-cache | "wp-super-cache.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/wp-super-cache.php | "WP Super Cache":http://wordpress.org/extend/plugins/wp-super-cache/ |
+| total-cache | "w3-total-cache.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/w3-total-cache.php | "W3 Total Cache":http://wordpress.org/extend/plugins/w3-total-cache/ |
 
-h2. Commands in plugins
+h2. Commands defined in plugins
 
 If you implement wp-cli in one of your plugins, please list it here.
 

@@ -7,6 +7,6 @@ h2. Commands
 
 h2. Contributing
 
-Feel free to contribute. We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards , also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13.
+Feel free to contribute. We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards, also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13.
 
 There currently is no backchannel for this project, if you are working on a command add it to the _Under construction_ list on the "list of community commands":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands page. If you plan to work on something else, please create a new issue to describe what you are working one.

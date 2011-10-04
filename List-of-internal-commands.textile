@@ -1,0 +1,14 @@
+| *Command* | *File* | *Description* |
+| core | "core.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/core.php | Update the WordPress core |
+| generate | "generate.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/generate.php | Generate a certain number of objects |
+| home | "home.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/home.php | Open the wp-cli project on Github |
+| option | "option.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/option.php | Manipulate the WordPress options |
+| plugin | "plugin.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/plugin.php | Manage the WordPress plugins |
+| theme | "theme.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/theme.php | Manage the WordPress themes |
+
+h2. Commands under construction
+
+When you are working on a new command, please add it to the list below to avoid double work.
+
+| *Command* | *Description* | *Author* | *Progress* |
+| _Command name_ | _Describe the command functionality_ | _Author name (+ Twitter handle)_ | _Progress percentage_ |

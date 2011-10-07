@@ -5,6 +5,7 @@
 | option | "option.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/option.php | Manipulate the WordPress options |
 | plugin | "plugin.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/plugin.php | Manage the WordPress plugins |
 | theme | "theme.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/theme.php | Manage the WordPress themes |
+| help | "help.php":https://github.com/andreascreten/wp-cli/blob/master/commands/internals/help.php | Get help for the wp-cli commands |
 
 h2. Commands under construction
 

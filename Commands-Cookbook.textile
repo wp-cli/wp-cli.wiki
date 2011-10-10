@@ -9,7 +9,7 @@ h2. Terminology
 | Community command | Command created by the community, included in the @commands/community@ folder of wp-cli |
 | Plugin command | Command created by a plugin creator, implemented in the plugin itself |
 
-h2. Commands creation process
+h2. Command creation process
 
 # Check if the command does not exist yet ("here":https://github.com/andreascreten/wp-cli/wiki/List-of-internal-commands and "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands).
 # Reserve your command keyword, add it to the _under construction_ list "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands.

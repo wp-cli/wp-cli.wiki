@@ -19,11 +19,7 @@ h2. Command creation process
 # Remove it from the _under construction_ list and add it to the right list of commands "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands.
 # You are done! Thanks for contributing.
 
-h2. Manuals
-
-h3. Coding Standards
-
-We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards, also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13. Please make sure all the code you commit to the project complies with these standards.
+h2. Guidelines
 
 h3. Naming
 
@@ -42,3 +38,11 @@ Some examples:
 | *Plugin slug* | *Command name* | *Command file* | *Command class* |
 | - | plugin | plugin.php | PluginCommand |
 | w3-total-cache | total-cache | w3-total-cache.php | W3TotalCacheCommand | 
+
+h3. Coding Standards
+
+We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards, also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13. Please make sure all the code you commit to the project complies with these standards.
+
+h3. Command scope
+
+Commands should always have a very specific scope which clearly reflects in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.

@@ -6,6 +6,7 @@ h2. Terminology
 
 | Command | Code file that implements a command with a specific scope |
 | Sub-command | Child command of a command, in the scope of the parent command |
+| Internal command | Command created to cover a certain aspect of WordPress' internal functionality |
 | Community command | Command created by the community, included in the @commands/community@ folder of wp-cli |
 | Plugin command | Command created by a plugin creator, implemented in the plugin itself |
 
@@ -17,3 +18,23 @@ h2. Command creation process
 # Issue a pull request if you made a community command.
 # Remove it from the _under construction_ list and add it to the right list of commands "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands.
 # You are done! Thanks for contributing.
+
+h2. Manuals
+
+h3. Naming
+
+Please follow these guidelines when naming your commands.
+* *Internal commands*: Use the singular term of the main functionality you are covering (so `plugin` instead of `plugins`).
+* *External commands*: Use the slug of the plugin as used in the "WordPress plugin directory":http://wordpress.org/extend/plugins/.
+** If the slug is too long you can use part of the slug or make an abbreviation, so `really-long-plugin-name` can be `rlpn`.
+** If the slug starts with `wp-` you can drop that part if there is no plugin which such slug, so `wp-total-cache` becomes `total-cache`.
+
+Our main goal is to keep the command names short and descriptive.
+
+If you are building an internal or community command, the filename should be the name of the command. The name of the command class should be the name of the command in CamelCase appended with the word Command.
+
+Some examples:
+
+| *Plugin slug* | *Command name* | *Command file* | *Command class* |
+| - | plugin | plugin.php | PluginCommand |
+| w3-total-cache | total-cache | total-cache.php | TotalCacheCommand | 

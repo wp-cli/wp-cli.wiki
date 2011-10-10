@@ -21,6 +21,10 @@ h2. Command creation process
 
 h2. Manuals
 
+h3. Coding Standards
+
+We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards, also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13.
+
 h3. Naming
 
 Please follow these guidelines when naming your commands.

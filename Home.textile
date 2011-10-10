@@ -4,7 +4,7 @@ h2. Commands
 
 * "List of internal commands":https://github.com/andreascreten/wp-cli/wiki/List-of-internal-commands
 * "List of community commands":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands
-* Commands cookbook (needs to be written)
+* "Commands cookbook":https://github.com/andreascreten/wp-cli/wiki/Commands-Cookbook (work in progress)
 
 h2. Contributing
 

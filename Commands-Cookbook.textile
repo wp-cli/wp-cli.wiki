@@ -1,6 +1,6 @@
 h1. Commands Cookbook
 
-Making command is easy. Please read trough the cookbook to get started.
+Making command is easy. Please read trough this cookbook to get started.
 
 h2. Terminology
 

@@ -23,7 +23,7 @@ h2. Manuals
 
 h3. Coding Standards
 
-We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards, also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13.
+We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards, also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13. Please make sure all the code you commit to the project complies with these standards.
 
 h3. Naming
 

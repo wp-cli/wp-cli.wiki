@@ -13,7 +13,7 @@ h2. Commands creation process
 
 # Check if the command does not exist yet ("here":https://github.com/andreascreten/wp-cli/wiki/List-of-internal-commands and "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands).
 # Reserve your command keyword, add it to the _under construction_ list "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands.
-# Create you command. Either add it to the list of community command in the `commands/community` folder or include it directly in your plugin.
-# Issue a pull request if you added it to the `commands/community` folder.
+# Create you command. Either add it to the list of community command in the @commands/community@ folder or include it directly in your plugin.
+# Issue a pull request if you added it to the @commands/community@ folder.
 # Remove it from the _under construction_ list and add it to the right list of commands "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands.
 # You are done! Thanks for contributing.

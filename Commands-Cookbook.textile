@@ -45,21 +45,17 @@ Some examples:
 
 h3. Coding Standards
 
-We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards, also see issue "#13":https://github.com/andreascreten/wp-cli/issues/13. Please make sure all the code you commit to the project complies with these standards.
+We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards. Please make sure all the code you commit to the project complies with these standards.
 
 h3. Command scope
 
-Commands should always have a very specific scope which clearly reflects in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.
+Commands should always have a very specific scope, clearly reflected in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.
 
 h2. Making commands
 
-Adding commands to wp-cli is very easy. You can even add them from within your own plugin.
+Each command has its own class; the public methods of that class are its subcommands.
 
-Each command has its own class, the methods of that class are the sub commands of the command. The base class for the commands is the abstract @WP_CLI_Command@, it handles some essential functionality (like default help for your command).
-
-You can add new commands to the @commands/community@ folder in the wp-cli plugin, they will be auto-loaded on startup. You can also add commands from within your plugins by just calling the wp-cli hooks from there.
-
-A wp-cli class is structured like this:
+A typical wp-cli class looks like this:
 
 bc. <?php
 /**
@@ -71,34 +67,30 @@ bc. <?php
  */
 class ExampleCommand extends WP_CLI_Command {
 	/**
-	 * Example method
+	 * Example subcommand
 	 *
-	 * @param string $args 
-	 * @return void
+	 * @param array $args
 	 */
-	function example($args = array()) {
+	function hello( $args = array() ) {
 		// Print a success message
-		WP_CLI::success('Success message');
+		WP_CLI::success( 'Hello world!' );
+	}
+	static function help() {
+		WP_CLI::line( 'usage: wp example hello' );
 	}
 }
+// Register the class as the 'example' command handler
+WP_CLI::addCommand( 'example', 'ExampleCommand' );
 
+h3. Loading commands
 
-To register this class under the @example@ command, add the following line to the top of your command class file.
+Files stored in @commands/internal@ or @commands/community@ are automatically loaded.
 
-bc. <?php
-// Add the command to the wp-cli
-WP_CLI::addCommand('example', 'ExampleCommand');
-
-
-This will register the command @wp example@ and the subcommand @wp example example@. If you run @wp example example@, the text @Success: Success message@ will be printed to the command line and the script will end.
-
-You can take a look at the example command file in @commands/community/example.php@ for more details. For the ways to interact with the command line, you should take a look at the WP_CLI class in the @class-wp-cli.php@ file.
-
-If you want to register the command from within your plugin you might want to add a check to see if wp-cli is running. By doing this you can implement your wp-cli command by default, even if wp-cli is not installed on the WordPress installation. You can use the @WP_CLI@ constant to check if wp-cli is running:
+If you want to register the command from within your plugin, you might want to add a check to see if wp-cli is running:
 
 bc. <?php
-if(defined('WP_CLI') && WP_CLI) {
-	// Define and register your command in here
+if ( defined('WP_CLI') && WP_CLI ) {
+	include( dirname(__FILE__) . '/my-command.php' );
 }
 
 **Please share the commands you make, issue a pull request to get them included in wp-cli by default.**

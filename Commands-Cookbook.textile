@@ -4,10 +4,10 @@ Making a command is easy. Please read through this cookbook to get started.
 
 h2. Terminology
 
-| Command | Code file that implements a command with a specific scope |
-| Sub-command | Child command of a command, in the scope of the parent command |
+| Command | Top level command. Examples: `generate`, `plugin`. |
+| Sub-command | Child command. Examples: `generate posts`, `plugin status`. |
 | Internal command | Command created to cover a certain aspect of WordPress' internal functionality |
-| Community command | Command related to a certain plugin or theme, included in the @commands/community@ folder of wp-cli |
+| Community command | Command dependant on a certain plugin, included in the @commands/community@ folder of wp-cli |
 | Plugin command | Command created by a plugin author, built into the plugin itself |
 
 h2. Command creation process

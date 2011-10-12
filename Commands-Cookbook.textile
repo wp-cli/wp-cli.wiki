@@ -7,8 +7,8 @@ h2. Terminology
 | Command | Code file that implements a command with a specific scope |
 | Sub-command | Child command of a command, in the scope of the parent command |
 | Internal command | Command created to cover a certain aspect of WordPress' internal functionality |
-| Community command | Command created by the community, included in the @commands/community@ folder of wp-cli |
-| Plugin command | Command created by a plugin creator, implemented in the plugin itself |
+| Community command | Command related to a certain plugin or theme, included in the @commands/community@ folder of wp-cli |
+| Plugin command | Command created by a plugin author, built into the plugin itself |
 
 h2. Command creation process
 

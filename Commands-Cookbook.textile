@@ -1,23 +1,27 @@
-h1. Commands Cookbook
-
 Making a command is easy. Please read through this cookbook to get started.
 
 h2. Terminology
 
-| Command | Top level command. Examples: `generate`, `plugin`. |
-| Sub-command | Child command. Examples: `generate posts`, `plugin status`. |
-| Internal command | Command created to cover a certain aspect of WordPress' internal functionality |
-| Community command | Command dependant on a certain plugin, included in the @commands/community@ folder of wp-cli |
-| Plugin command | Command created by a plugin author, built into the plugin itself |
+* *command* = top level command. Examples: @generate@, @plugin@.
+* *sub-command* = child command. Examples: @generate posts@, @plugin status@.
 
-h2. Command creation process
+h2. Command types
 
-# Check if the command does not exist yet ("here":https://github.com/andreascreten/wp-cli/wiki/List-of-internal-commands and "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands).
-# Reserve your command keyword, add it to the _under construction_ list "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands.
-# Create your command. Either add it to the list of community command in the @commands/community@ folder or include it directly in your plugin.
-# Issue a pull request if you made a community command.
-# Remove it from the _under construction_ list and add it to the right list of commands "here":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands.
-# You are done! Thanks for contributing.
+*Internal commands*:
+* usually cover functionality offered by WordPress
+* do not depend on other components such as plugins, themes etc.
+* are maintained by the wp-cli team
+* are located in @commands/internals@
+
+*Community commands*:
+* usually cover functionality offered by a plugin
+* are maintained by the community
+* are located in @commands/community@
+
+*Third-party commands*:
+* do not ship with wp-cli, but with their respective plugin
+
+If you're a plugin author and you want to integrate with wp-cli, we recommend you add the command directly to your plugin.
 
 h2. Guidelines
 

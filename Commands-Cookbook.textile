@@ -92,5 +92,3 @@ bc. <?php
 if ( defined('WP_CLI') && WP_CLI ) {
 	include( dirname(__FILE__) . '/my-command.php' );
 }
-
-**Please share the commands you make, issue a pull request to get them included in wp-cli by default.**

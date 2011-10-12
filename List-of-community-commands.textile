@@ -16,5 +16,5 @@ h2. Commands under construction
 
 When you are working on a new command, please add it to the list below to avoid double work.
 
-| *Command* | *WordPress plugin* | *Author* | *Progress* |
-| _Command name_ | _Link to WordPress plugin_ | _Author name (+ Twitter handle)_ | _Progress percentage_ |
+| *Command* | *WordPress plugin* | *Author* | *Status* |
+| _Command name_ | _Link to WordPress plugin_ | _Author name (+ Twitter handle)_ | _Current status_ |

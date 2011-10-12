@@ -13,3 +13,4 @@ When you are working on a new command, please add it to the list below to avoid 
 
 | *Command* | *Description* | *Author* | *Progress* |
 | _Command name_ | _Describe the command functionality_ | _Author name (+ Twitter handle)_ | _Progress percentage_ |
+|sql| SQL commands: dumps, cli and queries against the database | Edgar Marca (@matiskay) | 10%|

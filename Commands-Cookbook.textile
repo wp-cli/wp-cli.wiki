@@ -92,3 +92,38 @@ bc. <?php
 if ( defined('WP_CLI') && WP_CLI ) {
 	include( dirname(__FILE__) . '/my-command.php' );
 }
+
+h3. Using arguments
+
+In order to user arguments, you have to add two parameters to your sub-command: $args and $assoc_args
+
+bc. <?php
+function hello($args, $assoc_args) {
+  /* Code goes here*/
+}
+
+@$args@ variable will store all the positional arguments.
+
+bc. $ wp example joe doe
+
+bc. <?php
+WP_CLI::line( $args[0] ); // joe
+WP_CLI::line( $args[1] ); // doe
+
+@$assoc_args@ variable will store all the arguments define by @--key=value@
+
+bc. $ wp example hello --name=joe --lastname=doe
+
+bc. <?php
+WP_CLI::line( $assoc_args['name'] ); // joe
+WP_CLI::line( $assoc_args['lastname'] ); // doe
+
+Also you can combine arguments
+
+bc. $ wp example hello --name=joe foo --lastname=doe bar
+
+bc. <?php
+WP_CLI::line( $assoc_args['name'] ); // joe
+WP_CLI::line( $assoc_args['lastname'] ); // doe
+WP_CLI::line( $args[0] ); // foo
+WP_CLI::line( $args[1] ); // bar

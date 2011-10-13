@@ -2,24 +2,24 @@ Making a command is easy. Please read through this cookbook to get started.
 
 h2. Terminology
 
-* *command* = top level command. Examples: @generate@, @plugin@.
-* *sub-command* = child command. Examples: @generate posts@, @plugin status@.
+* *Command* = top level command. Examples: @generate@, @plugin@.
+* *Sub-command* = child command. Examples: @generate posts@, @plugin status@.
 
 h2. Command types
 
 *Internal commands*:
-* usually cover functionality offered by WordPress
-* do not depend on other components such as plugins, themes etc.
-* are maintained by the wp-cli team
-* are located in @commands/internals@
+* Usually cover functionality offered by WordPress
+* Do not depend on other components such as plugins, themes etc.
+* Are maintained by the wp-cli team
+* Are located in @commands/internals@
 
 *Community commands*:
-* usually cover functionality offered by a plugin
-* are maintained by the community
-* are located in @commands/community@
+* Usually cover functionality offered by a plugin
+* Are maintained by the community
+* Are located in @commands/community@
 
 *Third-party commands*:
-* do not ship with wp-cli, but with their respective plugin
+* Do not ship with wp-cli, but with their respective plugin
 
 If you're a plugin author and you want to integrate with wp-cli, we recommend you add the command directly to your plugin.
 

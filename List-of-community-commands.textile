@@ -1,9 +1,9 @@
 h2. Commands defined in wp-cli
 
 | *Command* | *File* | *WordPress Plugin* |
-| google-sitemap | "google-sitemap-generator.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/google-sitemap-generator.php | "Google XML Sitemap":http://wordpress.org/extend/plugins/google-sitemap-generator/ |
-| super-cache | "wp-super-cache.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/wp-super-cache.php | "WP Super Cache":http://wordpress.org/extend/plugins/wp-super-cache/ |
-| total-cache | "w3-total-cache.php":https://github.com/andreascreten/wp-cli/blob/master/commands/community/w3-total-cache.php | "W3 Total Cache":http://wordpress.org/extend/plugins/w3-total-cache/ |
+| google-sitemap | "google-sitemap-generator.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/community/google-sitemap-generator.php | "Google XML Sitemap":http://wordpress.org/extend/plugins/google-sitemap-generator/ |
+| super-cache | "wp-super-cache.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/community/wp-super-cache.php | "WP Super Cache":http://wordpress.org/extend/plugins/wp-super-cache/ |
+| total-cache | "w3-total-cache.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/community/w3-total-cache.php | "W3 Total Cache":http://wordpress.org/extend/plugins/w3-total-cache/ |
 
 h2. Commands defined in plugins
 

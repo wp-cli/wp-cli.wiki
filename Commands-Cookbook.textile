@@ -11,12 +11,12 @@ h2. Command types
 * Usually cover functionality offered by WordPress
 * Do not depend on other components such as plugins, themes etc.
 * Are maintained by the wp-cli team
-* Are located in @commands/internals@
+* Are located in @src/php/wp-cli/commands/internals@
 
 *Community commands*:
 * Usually cover functionality offered by a plugin
 * Are maintained by the community
-* Are located in @commands/community@
+* Are located in @src/php/wp-cli/commands/community@
 
 *Third-party commands*:
 * Do not ship with wp-cli, but with their respective plugin
@@ -84,7 +84,7 @@ WP_CLI::addCommand( 'example', 'ExampleCommand' );
 
 h3. Loading commands
 
-Files stored in @commands/internal@ or @commands/community@ are automatically loaded.
+Files stored in @src/php/wp-cli/commands/internal@ or @src/php/wp-cli/commands/community@ are automatically loaded.
 
 If you want to register the command from within your plugin, you might want to add a check to see if wp-cli is running:
 

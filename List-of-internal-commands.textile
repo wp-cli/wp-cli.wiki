@@ -15,5 +15,6 @@ h2. Commands under construction
 When you are working on a new command, please add it to the list below to avoid double work.
 
 | *Command* | *Description* | *Author* | *Progress* |
-| _Command name_ | _Describe the command functionality_ | _Author name (+ Twitter handle)_ | _Progress percentage_ |
-| Export | Export blog posts | "Thorsten Ott":http://twitter.com/thott | ? |
+| _Command name_ | _Describe the command functionality_ | _Author name (+ Twitter handle)_ | _Progress percentage_ | _ToDo_ |
+| Export | Export blog posts | "Thorsten Ott":http://twitter.com/thott | 95 | functional, needs more testing |
+| Import | Import blog posts | "Thorsten Ott":http://twitter.com/thott | 10 | Porting existing script to WP_CLI |

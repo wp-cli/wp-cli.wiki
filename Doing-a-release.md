@@ -7,6 +7,6 @@ Releasing a new version in the PEAR channel is very easy:
 Note that you need to have an additional clone of the repository:
 
 ```
-/home/cristi/wp-cli        <-- regular clone
-/home/cristi/wp-cli-pages  <-- another clone, set on the gh-pages branch
+/some path.../wp-cli          <-- regular clone
+/some path.../wp-cli-pages    <-- another clone, with the gh-pages branch checked out
 ```

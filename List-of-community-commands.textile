@@ -10,7 +10,6 @@ h2. Commands defined in plugins
 If you implement a wp-cli command in one of your plugins, please list it here.
 
 | *Command* | *WordPress plugin* |
-| _Command name_ | _Link to WordPress plugin_ |
 | backup | "BackUpWordPress":http://wordpress.org/extend/plugins/backupwordpress/ |
 
 h2. Commands under construction

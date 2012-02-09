@@ -6,8 +6,9 @@
 | home | "home.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/home.php | Open the wp-cli project on Github |
 | option | "option.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/option.php | Manipulate the WordPress options |
 | plugin | "plugin.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/plugin.php | Manage the WordPress plugins |
-| sql | "sql.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/sql.php | Direct access to the WordPress database |
 | theme | "theme.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/theme.php | Manage the WordPress themes |
+| db | "sql.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/db.php | Direct access to the WordPress database |
+| user | "sql.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/user.php | User-related operations |
 | help | "help.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/help.php | Get help for the wp-cli commands |
 
 h2. Commands under construction

@@ -1,5 +1,5 @@
 | *Command* | *File* | *Description* |
-| core | "core.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/core.php | Update the WordPress core |
+| core | "core.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/core.php | Operations related to WordPress core |
 | eval | "eval.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval.php | Execute arbitrary PHP |
 | eval-file | "eval-file.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval-file.php | Execute arbitrary PHP from a file |
 | generate | "generate.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/generate.php | Generate a certain number of objects |

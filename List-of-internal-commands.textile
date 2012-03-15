@@ -20,3 +20,4 @@ When you are working on a new command, please add it to the list below to avoid 
 | Export | Export blog posts | "Thorsten Ott":http://twitter.com/thott | 95 | functional, needs more testing |
 | Import | Import blog posts | "Thorsten Ott":http://twitter.com/thott | 10 | Porting existing script to WP_CLI |
 | db-migrate | Data Migration Framework | "Pauli Price":http://twitter.com/PauliPrice | 85 | functional, needs: more testing, code cleanup and review, docs |
+| theme update | Update Themes | "Mike Schroder":http://twitter.com/GetSource | 10 | Initial porting of plugin update |

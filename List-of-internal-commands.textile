@@ -1,15 +1,15 @@
 | *Command* | *File* | *Description* |
-| core | "core.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/core.php | Operations related to WordPress core |
-| eval | "eval.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval.php | Execute arbitrary PHP |
-| eval-file | "eval-file.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval-file.php | Execute arbitrary PHP from a file |
-| generate | "generate.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/generate.php | Generate a certain number of objects |
-| home | "home.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/home.php | Open the wp-cli project on Github |
-| option | "option.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/option.php | Manipulate the WordPress options |
-| plugin | "plugin.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/plugin.php | Manage the WordPress plugins |
-| theme | "theme.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/theme.php | Manage the WordPress themes |
-| db | "db.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/db.php | Direct access to the WordPress database |
-| user | "user.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/user.php | User-related operations |
-| help | "help.php":https://github.com/andreascreten/wp-cli/blob/master/src/php/wp-cli/commands/internals/help.php | Get help for the wp-cli commands |
+| core | "core.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/core.php | Operations related to WordPress core |
+| eval | "eval.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval.php | Execute arbitrary PHP |
+| eval-file | "eval-file.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval-file.php | Execute arbitrary PHP from a file |
+| generate | "generate.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/generate.php | Generate a certain number of objects |
+| home | "home.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/home.php | Open the wp-cli project on Github |
+| option | "option.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/option.php | Manipulate the WordPress options |
+| plugin | "plugin.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/plugin.php | Manage the WordPress plugins |
+| theme | "theme.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/theme.php | Manage the WordPress themes |
+| db | "db.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/db.php | Direct access to the WordPress database |
+| user | "user.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/user.php | User-related operations |
+| help | "help.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/help.php | Get help for the wp-cli commands |
 
 h2. Commands under construction
 

@@ -63,7 +63,7 @@ bc. <?php
  *
  * @package wp-cli
  * @subpackage commands/community
- * @maintainer Andreas Creten (http://twitter.com/andreascreten)
+ * @maintainer Andreas Creten (http://twitter.com/wp-cli)
  */
 class ExampleCommand extends WP_CLI_Command {
 	/**

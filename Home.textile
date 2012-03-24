@@ -8,11 +8,11 @@ h3. Blog posts & tutorials
 
 h2. Commands
 
-* "List of internal commands":https://github.com/andreascreten/wp-cli/wiki/List-of-internal-commands
-* "List of community commands":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands
+* "List of internal commands":https://github.com/wp-cli/wp-cli/wiki/List-of-internal-commands
+* "List of community commands":https://github.com/wp-cli/wp-cli/wiki/List-of-community-commands
 
 h2. Contributing
 
-See "Commands cookbook":https://github.com/andreascreten/wp-cli/wiki/Commands-Cookbook for a tutorial on making commands.
+See "Commands cookbook":https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook for a tutorial on making commands.
 
-There currently is no backchannel for this project. If you are working on a command, add it to the _Under construction_ list on the "list of community commands":https://github.com/andreascreten/wp-cli/wiki/List-of-community-commands page. If you plan to work on something else, please create a new issue to describe what you are working on.
+There currently is no backchannel for this project. If you are working on a command, add it to the _Under construction_ list on the "list of community commands":https://github.com/wp-cli/wp-cli/wiki/List-of-community-commands page. If you plan to work on something else, please create a new issue to describe what you are working on.

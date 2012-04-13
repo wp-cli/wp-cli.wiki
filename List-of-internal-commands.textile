@@ -10,6 +10,8 @@
 | db | "db.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/db.php | Direct access to the WordPress database |
 | user | "user.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/user.php | User-related operations |
 | help | "help.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/help.php | Get help for the wp-cli commands |
+| transient | "transient.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/transient.php | Manipulate transient values via WordPress' Transient API |
+
 
 h2. Commands under construction
 
@@ -21,5 +23,4 @@ When you are working on a new command, please add it to the list below to avoid 
 | Import | Import blog posts | "Thorsten Ott":http://twitter.com/thott | 10 | Porting existing script to WP_CLI |
 | db-migrate | Data Migration Framework | "Pauli Price":http://twitter.com/PauliPrice | 85 | functional, needs: more testing, code cleanup and review, docs |
 | theme install | Install support for Themes | "Mike Schroder":http://twitter.com/GetSource | 90 | functional, minus --activate for .zip, and cleanup |
-| transient | Commands for transients API | "Zack Tollman":http://twitter.com/Zack_Dev | 90 | functional, testing, needs review |
 | object_cache | Commands for the object cache | "Zack Tollman":http://twitter.com/Zack_Dev | 5 | just beginning, considering scope |

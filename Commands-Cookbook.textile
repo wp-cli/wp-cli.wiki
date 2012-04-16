@@ -41,7 +41,7 @@ Some examples:
 
 | *Plugin slug* | *Command name* | *Command file* | *Command class* |
 | - | plugin | plugin.php | PluginCommand |
-| w3-total-cache | total-cache | w3-total-cache.php | W3TotalCacheCommand | 
+| w3-total-cache | total-cache | total-cache.php | W3TotalCacheCommand | 
 
 h3. Coding Standards
 

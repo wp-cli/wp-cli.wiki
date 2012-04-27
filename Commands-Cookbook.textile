@@ -80,7 +80,7 @@ class ExampleCommand extends WP_CLI_Command {
 	}
 }
 // Register the class as the 'example' command handler
-WP_CLI::addCommand( 'example', 'ExampleCommand' );
+WP_CLI::add_command( 'example', 'ExampleCommand' );
 
 If your command doesn't require sub-commands, you only need to implement the @__construct()@ method.
 

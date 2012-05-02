@@ -40,8 +40,8 @@ If you are building an internal or community command, the filename should be the
 Some examples:
 
 | *Plugin slug* | *Command name* | *Command file* | *Command class* |
-| - | plugin | plugin.php | PluginCommand |
-| w3-total-cache | total-cache | total-cache.php | W3TotalCacheCommand | 
+| - | plugin | plugin.php | Plugin_Command |
+| w3-total-cache | total-cache | total-cache.php | W3TotalCache_Command | 
 
 h3. Coding Standards
 
@@ -65,7 +65,7 @@ bc. <?php
  * @subpackage commands/community
  * @maintainer Andreas Creten (http://twitter.com/andreascreten)
  */
-class ExampleCommand extends WP_CLI_Command {
+class Example_Command extends WP_CLI_Command {
 	/**
 	 * Example subcommand
 	 *
@@ -80,7 +80,7 @@ class ExampleCommand extends WP_CLI_Command {
 	}
 }
 // Register the class as the 'example' command handler
-WP_CLI::add_command( 'example', 'ExampleCommand' );
+WP_CLI::add_command( 'example', 'Example_Command' );
 
 If your command doesn't require sub-commands, you only need to implement the @__construct()@ method.
 

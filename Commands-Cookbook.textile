@@ -35,7 +35,7 @@ Please follow these guidelines when naming your commands.
 
 Our main goal is to keep the command names short and descriptive.
 
-If you are building an internal or community command, the filename should be the slug of the plugin. The name of the command class should be the slug of the plugin in CamelCase appended with the word Command.
+If you are building an internal or community command, **the filename should be the slug of the plugin**. The name of the command class should be the slug of the plugin in CamelCase appended with the word Command.
 
 Some examples:
 

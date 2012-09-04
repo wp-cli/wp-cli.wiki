@@ -17,8 +17,8 @@ Then, proceed with building the PEAR package:
 
 ```bash
 cd wp-cli
-git tag v1.2.3
 vim build.properties # update to match the tag version
+git tag v1.2.3
 ./utils/pear-build
 ```
 

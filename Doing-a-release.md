@@ -4,7 +4,7 @@ http://blog.stuartherbert.com/php/2011/09/22/php-components-publishing-your-pear
 
 Then, do:
 
-```
+```bash
 git clone git@github.com:wp-cli/pear.git wp-cli-pear
 git clone --recursive git@github.com:wp-cli/wp-cli.git wp-cli
 

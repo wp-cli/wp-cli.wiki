@@ -1,16 +1,15 @@
-Releasing a new version in the PEAR channel is very easy:
-
-1. Create a tag, of the form `v1.2.3`.
-2. Update the version in `build.properties`.
-3. Call `utils/pear-build`.
-
-Note that you need to have an additional clone of the repository:
-
-```
-/some path.../wp-cli          <-- clone of git@github.com:wp-cli/wp-cli.git
-/some path.../wp-cli-pear    <-- clone of git@github.com:wp-cli/pear.git
-```
-
-Also note that you need to have Phing and Pirum installed. Tutorial:
+First, you need to have Phing and Pirum installed:
 
 http://blog.stuartherbert.com/php/2011/09/22/php-components-publishing-your-pear-channel-on-github/
+
+Then, do:
+
+```
+git clone git@github.com:wp-cli/pear.git wp-cli-pear
+git clone --recursive git@github.com:wp-cli/wp-cli.git wp-cli
+
+cd wp-cli
+git tag v1.2.3
+vim build.properties # update to match the tag version
+./utils/pear-build
+```

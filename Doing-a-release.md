@@ -16,8 +16,6 @@ git clone git@github.com:wp-cli/pear.git wp-cli-pear
 Then, proceed with building the PEAR package:
 
 ```bash
-
-# do the release
 cd wp-cli
 git tag v1.2.3
 vim build.properties # update to match the tag version

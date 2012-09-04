@@ -3,15 +3,13 @@ First, make sure you have everything installed and checked-out:
 ```bash
 sudo apt-get install php-pear
 
-sudo pear channel-discover pear.phing.info
-sudo pear install phing/phing
-
-sudo pear channel-discover pear.pirum-project.org
-sudo pear install pirum/Pirum
+curl -O http://phix-project.org/installers/ubuntu-11.04.sh ; sudo bash ubuntu-11.04.sh
 
 git clone --recursive git@github.com:wp-cli/wp-cli.git wp-cli
 git clone git@github.com:wp-cli/pear.git wp-cli-pear
 ```
+
+For other Phix installers, see http://phix-project.org/#install
 
 Then, proceed with building the PEAR package:
 

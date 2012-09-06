@@ -1,4 +1,5 @@
 | *Command* | *File* | *Description* |
+| cache | "cache.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/cache.php | Manage the WordPress object cache |
 | core | "core.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/core.php | Operations related to WordPress core |
 | eval | "eval.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval.php | Execute arbitrary PHP |
 | eval-file | "eval-file.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval-file.php | Execute arbitrary PHP from a file |
@@ -22,4 +23,3 @@ When you are working on a new command, please add it to the list below to avoid 
 | Export | Export blog posts | "Thorsten Ott":http://twitter.com/thott | 95 | functional, needs more testing |
 | Import | Import blog posts | "Thorsten Ott":http://twitter.com/thott | 10 | Porting existing script to WP_CLI |
 | db-migrate | Data Migration Framework | "Pauli Price":http://twitter.com/PauliPrice | 85 | functional, needs: more testing, code cleanup and review, docs |
-| object_cache | Commands for the object cache | "Zack Tollman":http://twitter.com/Zack_Dev | 5 | just beginning, considering scope |

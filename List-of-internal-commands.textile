@@ -3,6 +3,7 @@
 | core | "core.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/core.php | Operations related to WordPress core |
 | eval | "eval.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval.php | Execute arbitrary PHP |
 | eval-file | "eval-file.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval-file.php | Execute arbitrary PHP from a file |
+| export | "export.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/export.php | Export posts |
 | generate | "generate.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/generate.php | Generate a certain number of objects |
 | home | "home.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/home.php | Open the wp-cli project on Github |
 | option | "option.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/option.php | Manipulate the WordPress options |
@@ -20,6 +21,5 @@ When you are working on a new command, please add it to the list below to avoid 
 
 | *Command* | *Description* | *Author* | *Progress* | *ToDo* |
 | _Command name_ | _Describe the command functionality_ | _Author name (+ Twitter handle)_ | _Progress percentage_ | _What's left_ |
-| Export | Export blog posts | "Thorsten Ott":http://twitter.com/thott | 95 | functional, needs more testing |
 | Import | Import blog posts | "Thorsten Ott":http://twitter.com/thott | 10 | Porting existing script to WP_CLI |
 | db-migrate | Data Migration Framework | "Pauli Price":http://twitter.com/PauliPrice | 85 | functional, needs: more testing, code cleanup and review, docs |

@@ -11,6 +11,7 @@ If you implement a wp-cli command in one of your plugins, please list it here.
 
 | *Command* | *WordPress plugin* |
 | backup | "BackUpWordPress":http://wordpress.org/extend/plugins/backupwordpress/ |
+| dreamobjects | "DreamObjects":http://wordpress.org/extend/plugins/dreamobjects/ |
 
 h2. Commands under construction
 

@@ -22,7 +22,7 @@ class Example_Command extends WP_CLI_Command {
 		list( $name ) = $args;
 
 		// Print a success message
-		WP_CLI::success( "Hello $name!" );
+		WP_CLI::success( "Hello, $name!" );
 	}
 }
 
@@ -88,11 +88,6 @@ That's when the `@subcommand` tag comes to the rescue:
 	function do_chores( $args, $assoc_args ) {
 		...
 	}
-```
-
-```
-$ wp example list
-Success: Hello, Joe!
 ```
 
 #### `@alias`

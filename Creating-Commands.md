@@ -43,24 +43,6 @@ if ( defined('WP_CLI') && WP_CLI ) {
 
 ### Docblock tags
 
-#### `@alias`
-
-With the `@alias` tag, you can add another way of calling a subcommand. Example:
-
-```php
-	/**
-	 * @alias hi
-	 */
-	function hello( $args, $assoc_args ) {
-		...
-	}
-```
-
-```
-$ wp example hi Joe
-Success: Hello, Joe!
-```
-
 #### `@synopsis`
 
 The `@synopsis` - describes the positional and associative arguments that the command accepts
@@ -110,6 +92,24 @@ That's when the `@subcommand` tag comes to the rescue:
 
 ```
 $ wp example list
+Success: Hello, Joe!
+```
+
+#### `@alias`
+
+With the `@alias` tag, you can add another way of calling a subcommand. Example:
+
+```php
+	/**
+	 * @alias hi
+	 */
+	function hello( $args, $assoc_args ) {
+		...
+	}
+```
+
+```
+$ wp example hi Joe
 Success: Hello, Joe!
 ```
 

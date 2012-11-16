@@ -41,6 +41,78 @@ if ( defined('WP_CLI') && WP_CLI ) {
 }
 ```
 
+### Docblock tags
+
+#### `@alias`
+
+With the `@alias` tag, you can add another way of calling a subcommand. Example:
+
+```php
+	/**
+	 * @alias hi
+	 */
+	function hello( $args, $assoc_args ) {
+		...
+	}
+```
+
+```
+$ wp example hi Joe
+Success: Hello, Joe!
+```
+
+#### `@synopsis`
+
+The `@synopsis` - describes the positional and associative arguments that the command accepts
+
+Example:
+
+```php
+	/**
+	 * @synopsis <name> [<other-name>] --foo=<bar> [--foo2=<bar2>] [--flag]
+	 */
+	function hello( $args, $assoc_args ) {
+		...
+	}
+```
+
+`<name>` is a mandatory positional argument.
+
+`[<other-name>]` is an optional positional argument.
+
+`--foo=<bar>` is a mandatory associative argument.
+
+`--foo2=<bar2>` is an optional associative argument.
+
+`--flag` is an optional flag.
+
+#### `@subcommand`
+
+There are cases where you can't make the method name have the name of the subcommand. For example, you can't have a method named `list`, because `list` is a reserved keyword in PHP.
+
+That's when the `@subcommand` tag comes to the rescue:
+
+```php
+	/**
+	 * @subcommand list
+	 */
+	function _list( $args, $assoc_args ) {
+		...
+	}
+
+	/**
+	 * @subcommand do-chores
+	 */
+	function do_chores( $args, $assoc_args ) {
+		...
+	}
+```
+
+```
+$ wp example list
+Success: Hello, Joe!
+```
+
 ### Using arguments
 
 In order to handle arguments, you have to add two parameters to your sub-command: `$args` and `$assoc_args`

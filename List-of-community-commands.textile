@@ -11,6 +11,7 @@ If you implement a wp-cli command in one of your plugins, please list it here.
 
 | *Command* | *WordPress plugin* |
 | backup | "BackUpWordPress":http://wordpress.org/extend/plugins/backupwordpress/ |
+| co-authors-plus | "Co-Authors Plus":https://github.com/automattic/co-authors-plus |
 | dreamobjects | "DreamObjects":http://wordpress.org/extend/plugins/dreamobjects/ |
 | supportpress | "SupportFlow":https://github.com/SupportFlow/supportflow |
 

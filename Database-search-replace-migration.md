@@ -10,7 +10,7 @@ Github issue: [#57](https://github.com/wp-cli/wp-cli/issues/57)
 
 ### migrate-db
 
-What: Simple db migration/backup command.
+What: Wrapper for [WP Migrate DB](http://wordpress.org/extend/plugins/wp-migrate-db/) plugin.
 
 Status: [implemented](https://github.com/duncanjbrown/wp-cli/blob/master/src/php/wp-cli/commands/community/migrate.php) in a wp-cli fork (no pull request).
 

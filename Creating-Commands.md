@@ -9,7 +9,6 @@ A typical wp-cli class looks like this:
  *
  * @package wp-cli
  * @subpackage commands/community
- * @maintainer Andreas Creten (http://twitter.com/andreascreten)
  */
 class Example_Command extends WP_CLI_Command {
 

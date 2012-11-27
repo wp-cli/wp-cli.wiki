@@ -8,6 +8,14 @@ Status: [pull request](https://github.com/wp-cli/wp-cli/pull/57/) (stale)
 
 Github issue: [#57](https://github.com/wp-cli/wp-cli/issues/57)
 
+### migrate-db
+
+What: Simple db migration/backup command.
+
+Status: [implemented](https://github.com/duncanjbrown/wp-cli/blob/master/src/php/wp-cli/commands/community/migrate.php) in a wp-cli fork (no pull request).
+
+Github issue: none
+
 ### Search-Replace-DB
 
 What: Generic search/replace tool.

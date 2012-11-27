@@ -20,6 +20,8 @@ Status: [separate project](https://github.com/interconnectit/Search-Replace-DB)
 
 Github issue: [#118](https://github.com/wp-cli/wp-cli/issues/118)
 
+License: WTFPL for main search/replace logic; unknown for cli wrapper
+
 ### wpurl
 
 Who: kieranmasterton

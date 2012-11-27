@@ -18,17 +18,27 @@ Github issue: none
 
 Link: http://duncanjbrown.com/migrate-your-wp-database-in-one-command/
 
-License: unknown
+License: unspecified
 
 ### Search-Replace-DB
 
-What: Generic search/replace tool.
+What: Generic search/replace cli tool.
 
 Status: [separate project](https://github.com/interconnectit/Search-Replace-DB)
 
 Github issue: [#118](https://github.com/wp-cli/wp-cli/issues/118)
 
 License: WTFPL for main search/replace logic; unknown for cli wrapper
+
+### wp-migrate
+
+What: Generic search/replace cli tool.
+
+Status: [separate project](https://github.com/webord/wp-migrate)
+
+Github issue: none
+
+License: unspecified
 
 ### wpurl
 

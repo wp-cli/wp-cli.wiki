@@ -2,7 +2,7 @@ Compare and contrast existing database cli tools, with the goal of implementing 
 
 ### db-migrate
 
-What: Complex migration system, based on callbacks.
+What: Complex migration system, involving PHP callbacks and YAML.
 
 Status: [pull request](https://github.com/wp-cli/wp-cli/pull/57/) (stale)
 
@@ -10,11 +10,15 @@ Github issue: [#57](https://github.com/wp-cli/wp-cli/issues/57)
 
 ### migrate-db
 
-What: Wrapper for [WP Migrate DB](http://wordpress.org/extend/plugins/wp-migrate-db/) plugin.
+What: wp-cli wrapper for [WP Migrate DB](http://wordpress.org/extend/plugins/wp-migrate-db/) plugin.
 
 Status: [implemented](https://github.com/duncanjbrown/wp-cli/blob/master/src/php/wp-cli/commands/community/migrate.php) in a wp-cli fork (no pull request).
 
 Github issue: none
+
+Link: http://duncanjbrown.com/migrate-your-wp-database-in-one-command/
+
+License: unknown
 
 ### Search-Replace-DB
 

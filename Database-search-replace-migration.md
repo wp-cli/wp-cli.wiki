@@ -29,3 +29,5 @@ What: Simple URL search/replace tool.
 Status: [separate project](https://github.com/kieranmasterton/wpurl)
 
 Github issue: none
+
+License: GPL

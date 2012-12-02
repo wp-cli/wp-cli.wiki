@@ -8,6 +8,14 @@ Status: [pull request](https://github.com/wp-cli/wp-cli/pull/57/) (stale)
 
 Github issue: [#57](https://github.com/wp-cli/wp-cli/issues/57)
 
+### migrate-tool
+
+What: Data migration system, using JSON files.
+
+Status: [wp-cli fork](https://github.com/jghazally/wp-cli/commit/4020c024dde20fcbf5d498cb6102d19f7d1f3a80)
+
+Github issue: none
+
 ### migrate-db
 
 What: wp-cli wrapper for [WP Migrate DB](http://wordpress.org/extend/plugins/wp-migrate-db/) plugin.

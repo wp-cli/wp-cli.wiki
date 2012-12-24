@@ -22,7 +22,7 @@ Status: [plugin](https://github.com/baxang/wp-migration) (not implemented)
 
 What: wp-cli wrapper for [WP Migrate DB](http://wordpress.org/extend/plugins/wp-migrate-db/) plugin.
 
-Status: [implemented](https://github.com/duncanjbrown/wp-cli/blob/master/src/php/wp-cli/commands/community/migrate.php) in a wp-cli fork (no pull request).
+Status: [wp-cli fork](https://github.com/duncanjbrown/wp-cli/blob/master/src/php/wp-cli/commands/community/migrate.php).
 
 Link: http://duncanjbrown.com/migrate-your-wp-database-in-one-command/
 

@@ -8,7 +8,6 @@ A typical wp-cli class looks like this:
  * Implements example command.
  *
  * @package wp-cli
- * @subpackage commands/community
  */
 class Example_Command extends WP_CLI_Command {
 
@@ -30,7 +29,7 @@ WP_CLI::add_command( 'example', 'Example_Command' );
 
 ### Loading commands
 
-Files stored in `src/php/wp-cli/commands/internal` or `src/php/wp-cli/commands/community` are automatically loaded.
+Files stored in `src/php/wp-cli/commands/` are automatically loaded.
 
 If you want to register the command from within your plugin, you might want to add a check to see if wp-cli is running:
 

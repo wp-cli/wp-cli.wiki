@@ -29,9 +29,7 @@ WP_CLI::add_command( 'example', 'Example_Command' );
 
 ### Loading commands
 
-Files stored in `src/php/wp-cli/commands/` are automatically loaded.
-
-If you want to register the command from within your plugin, you might want to add a check to see if wp-cli is running:
+If you want to register the command from within a plugin or theme, you should load it only when wp-cli is running:
 
 ```php
 if ( defined('WP_CLI') && WP_CLI ) {

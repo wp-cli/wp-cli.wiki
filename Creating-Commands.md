@@ -33,7 +33,7 @@ If you want to register the command from within a plugin or theme, you should lo
 
 ```php
 if ( defined('WP_CLI') && WP_CLI ) {
-	include( dirname(__FILE__) . '/my-command.php' );
+	include __DIR__ . '/my-command.php';
 }
 ```
 

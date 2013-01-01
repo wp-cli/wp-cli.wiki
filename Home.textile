@@ -7,10 +7,11 @@ h3. Blog posts & tutorials
 * "WPtuts: Using wp-cli for Fun and Profit":http://wp.tutsplus.com/tutorials/using-wp-cli-for-fun-and-profit/
 * "Command Line WP":http://halfelf.org/2012/command-line-wp/
 
-h2. Commands
+h2. Reference
 
-* "List of internal commands":https://github.com/wp-cli/wp-cli/wiki/List-of-internal-commands
-* "List of community commands":https://github.com/wp-cli/wp-cli/wiki/List-of-community-commands
+* [[Configuration]]
+* [[List of internal commands]]
+* [[List of community commands]]
 
 h2. Contributing
 

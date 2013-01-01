@@ -1,6 +1,7 @@
 | *Command* | *File* | *Description* |
 | blog | "blog.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/blog.php | Manage blogs in a multisite environment |
 | cache | "cache.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/cache.php | Manage the WordPress object cache |
+| cap | "cap.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/cap.php | Manage user capabilities |
 | comment | "comment.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/comment.php | Manage comments |
 | core | "core.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/core.php | Operations related to WordPress core |
 | db | "db.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/db.php | Direct access to the WordPress database |
@@ -13,6 +14,9 @@
 | option | "option.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/option.php | Manipulate the WordPress options |
 | plugin | "plugin.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/plugin.php | Manage the WordPress plugins |
 | post | "post.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/post.php | Manage posts |
+| rewrite | "rewrite.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/rewrite.php | Manage rewrite rules |
+| search-replace | "search-replace.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/search-replace.php | Search and replace strings in the database |
+| scaffold | "scaffold.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/scaffold.php | Generate code for post types, taxonomies etc. |
 | theme | "theme.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/theme.php | Manage the WordPress themes |
 | user | "user.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/user.php | User-related operations |
 | transient | "transient.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/transient.php | Manipulate transient values via WordPress' Transient API |

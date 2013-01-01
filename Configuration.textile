@@ -11,3 +11,4 @@ h2. Configuration Settings
 | <pre>url: &lt;string></pre> | @--url=<string>@ | The URL to pretend we're visiting. | _none_ |
 | <pre>user: &lt;login></pre> | @--user=<login>@ | The user to log in as. | _none_ |
 | <pre>disabled_commands: [db dump, plugin]</pre> | - | (Sub)commands to disable. | _none_ |
+| - | @--quiet@ | Suppress informational messages. | false |

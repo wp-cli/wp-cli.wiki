@@ -1,21 +1,21 @@
 | *Command* | *File* | *Description* |
-| blog | "blog.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/blog.php | Manage blogs in a multisite environment |
-| cache | "cache.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/cache.php | Manage the WordPress object cache |
-| comment | "comment.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/comment.php | Manage comments |
-| core | "core.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/core.php | Operations related to WordPress core |
-| db | "db.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/db.php | Direct access to the WordPress database |
-| eval | "eval.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval.php | Execute arbitrary PHP |
-| eval-file | "eval-file.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/eval-file.php | Execute arbitrary PHP from a file |
-| export | "export.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/export.php | Export posts |
-| generate | "generate.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/generate.php | Generate a certain number of objects |
-| help | "help.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/help.php | Get help for the wp-cli commands |
-| home | "home.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/home.php | Open the wp-cli project on Github |
-| option | "option.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/option.php | Manipulate the WordPress options |
-| plugin | "plugin.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/plugin.php | Manage the WordPress plugins |
-| post | "post.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/post.php | Manage posts |
-| theme | "theme.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/theme.php | Manage the WordPress themes |
-| user | "user.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/user.php | User-related operations |
-| transient | "transient.php":https://github.com/wp-cli/wp-cli/blob/master/src/php/wp-cli/commands/internals/transient.php | Manipulate transient values via WordPress' Transient API |
+| blog | "blog.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/blog.php | Manage blogs in a multisite environment |
+| cache | "cache.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/cache.php | Manage the WordPress object cache |
+| comment | "comment.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/comment.php | Manage comments |
+| core | "core.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/core.php | Operations related to WordPress core |
+| db | "db.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/db.php | Direct access to the WordPress database |
+| eval | "eval.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/eval.php | Execute arbitrary PHP |
+| eval-file | "eval-file.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/eval-file.php | Execute arbitrary PHP from a file |
+| export | "export.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/export.php | Export posts |
+| generate | "generate.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/generate.php | Generate a certain number of objects |
+| help | "help.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/help.php | Get help for the wp-cli commands |
+| home | "home.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/home.php | Open the wp-cli project on Github |
+| option | "option.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/option.php | Manipulate the WordPress options |
+| plugin | "plugin.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/plugin.php | Manage the WordPress plugins |
+| post | "post.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/post.php | Manage posts |
+| theme | "theme.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/theme.php | Manage the WordPress themes |
+| user | "user.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/user.php | User-related operations |
+| transient | "transient.php":https://github.com/wp-cli/wp-cli/blob/master/php/commands/transient.php | Manipulate transient values via WordPress' Transient API |
 
 
 h2. Commands under construction
@@ -24,5 +24,3 @@ When you are working on a new command, please add it to the list below to avoid 
 
 | *Command* | *Description* | *Author* | *Progress* | *ToDo* |
 | _Command name_ | _Describe the command functionality_ | _Author name (+ Twitter handle)_ | _Progress percentage_ | _What's left_ |
-| db-migrate | Data Migration Framework | "Pauli Price":http://twitter.com/PauliPrice | 85 | functional, needs: more testing, code cleanup and review, docs |
-| scaffold | Scaffold Custom Post Types and Taxonomies | "Jaime Martinez & Sebastiaan de Geus":https://github.com/linepress/wp-cli-scaffold | 95 | A last check |

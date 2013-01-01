@@ -18,7 +18,8 @@ h2. Example @wp-cli.yml@ file
 
 pre. 
 path: wp-core
-url: http://example.dev
+url: http://example.com
+user: admin
 disabled_commands:
   - db drop
   - plugin install

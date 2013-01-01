@@ -1,7 +1,8 @@
 The following is a list of the currently supported configuration options. These can all be specified by creating a @wp-cli.yml@ file in your site's root directory. There are also flags for the @wp@ executable which are described below next to their respective configuration options. The order of precedence for conflicting settings is this:
 
 # Command-line flags
-# Configuration file settings
+# @wp-cli.local.yml@ file
+# @wp-cli.yml@ file
 # Defaults
 
 h2. Configuration Settings
@@ -10,5 +11,14 @@ h2. Configuration Settings
 | <pre>path: &lt;string></pre> | @--path=<string>@ | The path to the WordPress files. | current dir |
 | <pre>url: &lt;string></pre> | @--url=<string>@ | The URL to pretend we're visiting. | _none_ |
 | <pre>user: &lt;login></pre> | @--user=<login>@ | The user to log in as. | _none_ |
-| <pre>disabled_commands: [db dump, plugin]</pre> | - | (Sub)commands to disable. | _none_ |
-| - | @--quiet@ | Suppress informational messages. | false |
+| <pre>disabled_commands: &lt;list></pre> | | (Sub)commands to disable. | _none_ |
+| | @--quiet@ | Suppress informational messages. | false |
+
+h2. Example @wp-cli.yml@ file
+
+pre. 
+path: wp-core
+url: http://example.dev
+disabled_commands:
+  - db drop
+  - plugin install

@@ -42,3 +42,5 @@ Re-generate the list of commands:
 cd wp-cli-site
 wp --path=/path/to/wp --cmd-dump | php _utils/cmd-list.php > _includes/cmd-list.html
 ```
+
+`/path/to/wp` needs to be a multisite install

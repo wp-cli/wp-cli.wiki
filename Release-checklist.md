@@ -39,5 +39,6 @@ git clone git@github.com:wp-cli/wp-cli.github.com.git wp-cli-site
 Re-generate the list of commands:
 
 ```bash
-wp --cmd-dump | php ~/git/wp-cli/utils/cmd-list.php > ~/git/wp-cli-site/_includes/cmd-list.html
+cd wp-cli-site
+wp --path=/path/to/wp --cmd-dump | php _utils/cmd-list.php > _includes/cmd-list.html
 ```

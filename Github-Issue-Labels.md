@@ -1,3 +1,5 @@
-* no label: issue proposing a change to a single command
-* `framework`: issue related to wp-cli internals, such a command loading, config parameters etc.
-* `bootstrap`: issue related to loading WP files
+* no label: issue hasn't been reviewed yet
+* `commands`: bug or feature related to a single command or subcommand
+* `framework`: wp-cli internals, such a command loading, config parameters etc.
+* `bootstrap`: related to loading the core WP files
+* `distribution`: PEAR packages, Composer etc.

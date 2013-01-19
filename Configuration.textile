@@ -11,6 +11,7 @@ h2. Configuration Settings
 | <pre>path: &lt;string></pre> | @--path=<string>@ | The path to the WordPress files. | current dir |
 | <pre>url: &lt;string></pre> | @--url=<string>@ | The URL to pretend we're visiting. | _none_ |
 | <pre>user: &lt;login></pre> | @--user=<login>@ | The user to log in as. | _none_ |
+| <pre>color: &lt;bool></pre> | | Whether to colorize output. | auto |
 | <pre>disabled_commands: &lt;list></pre> | | (Sub)commands to disable. | _none_ |
 | | @--quiet@ | Suppress informational messages. | false |
 
@@ -20,6 +21,7 @@ pre.
 path: wp-core
 url: http://example.com
 user: admin
+color: false
 disabled_commands:
   - db drop
   - plugin install

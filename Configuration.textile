@@ -7,13 +7,13 @@ The following is a list of the currently supported configuration options. These 
 
 h2. Configuration Settings
 
-| *Config* | *Flag* | *Description* | *Default* |
-| <pre>path: &lt;string></pre> | @--path=<string>@ | The path to the WordPress files. | current dir |
-| <pre>url: &lt;string></pre> | @--url=<string>@ | The URL to pretend we're visiting. | _none_ |
-| <pre>user: &lt;login></pre> | @--user=<login>@ | The user to log in as. | _none_ |
-| <pre>color: &lt;bool></pre> | | Whether to colorize output. | auto |
-| <pre>disabled_commands: &lt;list></pre> | | (Sub)commands to disable. | _none_ |
-| | @--quiet@ | Suppress informational messages. | false |
+| *Config* | *Flag* | *Default* | *Description* |
+| <pre>path: &lt;string></pre> | @--path=<string>@ | current dir | The path to the WordPress files. |
+| <pre>url: &lt;string></pre> | @--url=<string>@ | _none_ | The URL to pretend we're visiting. |
+| <pre>user: &lt;login></pre> | @--user=<login>@ | _none_ | The user to log in as. |
+| <pre>color: &lt;bool></pre> | | auto | Whether to colorize output. |
+| <pre>disabled_commands: &lt;list></pre> | | _none_ | (Sub)commands to disable. |
+| | @--quiet@ | false | Suppress informational messages. |
 
 h2. Example @wp-cli.yml@ file
 

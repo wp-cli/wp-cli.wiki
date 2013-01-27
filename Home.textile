@@ -9,7 +9,7 @@ h3. Blog posts & tutorials
 
 h2. Reference
 
-* [[List of internal commands]]
+* "List of internal commands":http://wp-cli.org/commands/
 * [[List of community commands]]
 
 h2. Contributing

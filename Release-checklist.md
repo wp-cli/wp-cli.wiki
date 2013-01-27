@@ -30,15 +30,4 @@ http://blog.stuartherbert.com/php/2011/09/22/php-components-publishing-your-pear
 
 ### Updating the website
 
-Clone the `wp-cli.github.com` repo:
-
-```
-git clone git@github.com:wp-cli/wp-cli.github.com.git wp-cli-site
-```
-
-Re-generate the documentation:
-
-```bash
-cd wp-cli-site
-phake
-```
+See https://github.com/wp-cli/wp-cli.github.com#readme

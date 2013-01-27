@@ -36,9 +36,9 @@ Clone the `wp-cli.github.com` repo:
 git clone git@github.com:wp-cli/wp-cli.github.com.git wp-cli-site
 ```
 
-Re-generate the list of commands:
+Re-generate the documentation:
 
 ```bash
 cd wp-cli-site
-wp --cmd-dump | php _utils/cmd-list.php > _includes/cmd-list.html
+phake
 ```

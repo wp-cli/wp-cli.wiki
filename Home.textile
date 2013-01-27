@@ -5,7 +5,7 @@ h3. Blog posts & tutorials
 * "Scribu: A Command-Line Interface for WordPress":http://scribu.net/wordpress/a-command-line-interface-for-wordpress.html
 * "A bit of bits: WP-CLI: WordPress Command Line Tools":http://madewithlove.be/abob/2011/12/wp-cli-wordpress-command-line-tools/
 * "WPtuts: Using wp-cli for Fun and Profit":http://wp.tutsplus.com/tutorials/using-wp-cli-for-fun-and-profit/
-* "Command Line WP":http://halfelf.org/2012/command-line-wp/
+* "Halfelf: Command Line WP":http://halfelf.org/2012/command-line-wp/
 
 h2. Reference
 

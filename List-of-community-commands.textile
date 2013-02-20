@@ -7,6 +7,7 @@ If you implement a wp-cli command in one of your plugins, please list it here.
 | co-authors-plus | "Co-Authors Plus":https://github.com/automattic/co-authors-plus |
 | dreamobjects | "DreamObjects":http://wordpress.org/extend/plugins/dreamobjects/ |
 | supportpress | "SupportFlow":https://github.com/SupportFlow/supportflow |
+| backwpup | "BackWPup":https://marketpress.de/product/backwpup-pro/ |
 
 h2. Commands under construction
 

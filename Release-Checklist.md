@@ -4,7 +4,7 @@ Clone the `wp-cli-packages` repo; it needs to have the same parent directory as 
 
 ```
 git clone --recursive git@github.com:wp-cli/wp-cli.git wp-cli
-git clone git@github.com:wp-cli/pear.git wp-cli-packages
+git clone --recursive git@github.com:wp-cli/packages.git wp-cli-packages
 ```
 
 Then, generate the archive:

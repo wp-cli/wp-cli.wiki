@@ -11,7 +11,7 @@ Then, generate the archive:
 
 ```bash
 cd wp-cli
-php -dphar.readonly=0 utils/make-phar.php ../wp-cli-packages/phar/wp-cli.phar 
+./utils/update-phar
 ```
 
 ### Updating the website

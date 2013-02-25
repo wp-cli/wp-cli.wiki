@@ -14,7 +14,7 @@ h2. Command types
 * Are located in @src/php/wp-cli/commands/@
 
 *Third-party commands*:
-* Do not ship with wp-cli, but as part of a plugin or theme
+* Are not shipped with wp-cli, but as part of a plugin or theme
 
 If you're a plugin author and you want to integrate with wp-cli, we recommend you add the command directly to your plugin.
 

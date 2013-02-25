@@ -7,6 +7,12 @@ Welcome to the wp-cli wiki!
 * [WPtuts: Using wp-cli for Fun and Profit](http://wp.tutsplus.com/tutorials/using-wp-cli-for-fun-and-profit/)
 * [Mika Epstein: Command Line WP](http://halfelf.org/2012/command-line-wp/)
 
+## Videos
+
+* [scribu: Command Line Learnings For Make Benefit Glorious Nation Of WordPress](http://wordpress.tv/2013/02/23/cristi-burka-command-line-learnings-for-make-benefit-glorious-nation-of-wordpress/)
+* [Mike Schroder: Manage WordPress with awesome using wp-cli](http://wordpress.tv/2013/01/14/mike-schroder-manage-wordpress-with-awesome-using-wp-cli/)
+* [Daniel Bachhuber: WordPress at the Command Line](http://wordpress.tv/2012/08/21/daniel-bachhuber-wordpress-at-the-command-line/)
+
 ## Contributing
 
 See the [commands cookbook](https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook) for a tutorial on making commands.

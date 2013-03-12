@@ -38,10 +38,6 @@ Some examples:
 | - | plugin | plugin.php | Plugin_Command |
 | w3-total-cache | total-cache | total-cache.php | W3TotalCache_Command | 
 
-h3. Coding Standards
-
-We are using the "WordPress coding standards":http://codex.wordpress.org/WordPress_Coding_Standards. Please make sure all the code you commit to the project complies with these standards.
-
 h3. Command scope
 
 Commands should always have a very specific scope, clearly reflected in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.

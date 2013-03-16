@@ -9,6 +9,7 @@ If you implement a wp-cli command in one of your plugins, please list it here.
 | supportpress | "SupportFlow":https://github.com/SupportFlow/supportflow |
 | backwpup | "BackWPup":https://marketpress.de/product/backwpup-pro/ |
 | acf | "Advanced Custom Fields wp-cli":https://github.com/hoppinger/advanced-custom-fields-wpcli |
+| total-cache | "W3 Total Cache":http://wordpress.org/extend/plugins/w3-total-cache/ |
 
 h2. Commands under construction
 

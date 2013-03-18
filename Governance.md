@@ -12,7 +12,7 @@ The domain was bought and is currently owned by [scribu](https://github.com/scri
 
 ### Why are some contributors [members](https://github.com/wp-cli?tab=members) of the wp-cli organization?
 
-Because they have demonstrated that they are capable and invested in moving the project forward:
+Because they have demonstrated, over a period of time, that they are capable and invested in moving the project forward:
 
 * contributing to the wp-cli codebase
 * promoting wp-cli (speaking at WordCamps, writing blog posts etc.)

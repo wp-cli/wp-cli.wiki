@@ -10,6 +10,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | deploy | "wp-deploy-flow":https://github.com/demental/wp-deploy-flow |
 | dreamobjects | "DreamObjects":http://wordpress.org/extend/plugins/dreamobjects/ |
 | google-sitemap | "Google Sitemap Generator CLI":https://github.com/wp-cli/google-sitemap-generator-cli |
+| safe-redirect-manager | "Safe Redirect Manager":https://github.com/tlovett1/Safe-Redirect-Manager
 | super-cache | "WP Super Cache CLI":https://github.com/wp-cli/wp-super-cache-cli |
 | supportpress | "SupportFlow":https://github.com/SupportFlow/supportflow |
 | thinkup | "Thinkup Import WP CLI Commands":https://github.com/taras/wp-cli-thinkup-import |

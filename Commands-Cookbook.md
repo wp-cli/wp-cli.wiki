@@ -10,7 +10,7 @@ Making a command is easy. Please read through this cookbook to get started.
 **Internal commands**:
 * Usually cover functionality offered by WordPress
 * Do not depend on other components such as plugins, themes etc.
-* Are maintained by the wp-cli team
+* Are maintained by the WP-CLI team
 
 **Third-party commands**:
 * Are not shipped with wp-cli, but as part of a plugin or theme
@@ -73,7 +73,7 @@ if ( defined('WP_CLI') && WP_CLI ) {
 
 Each command has its own class; the public methods of that class are its subcommands.
 
-A typical wp-cli class looks like this:
+A typical WP-CLI class looks like this:
 
 ```php
 <?php

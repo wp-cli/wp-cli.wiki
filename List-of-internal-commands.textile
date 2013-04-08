@@ -1,1 +1,0 @@
-See "http://wp-cli.org/commands/":http://wp-cli.org/commands/

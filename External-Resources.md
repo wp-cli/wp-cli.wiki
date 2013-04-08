@@ -1,5 +1,3 @@
-Welcome to the wp-cli wiki!
-
 ## Blog posts & tutorials
 
 * [scribu: A Command-Line Interface for WordPress](http://scribu.net/wordpress/a-command-line-interface-for-wordpress.html)
@@ -13,9 +11,3 @@ Welcome to the wp-cli wiki!
 * [scribu: Command Line Learnings For Make Benefit Glorious Nation Of WordPress](http://wordpress.tv/2013/02/23/cristi-burka-command-line-learnings-for-make-benefit-glorious-nation-of-wordpress/)
 * [Mike Schroder: Manage WordPress with awesome using wp-cli](http://wordpress.tv/2013/01/14/mike-schroder-manage-wordpress-with-awesome-using-wp-cli/)
 * [Daniel Bachhuber: WordPress at the Command Line](http://wordpress.tv/2012/08/21/daniel-bachhuber-wordpress-at-the-command-line/)
-
-## Extending
-
-See the [commands cookbook](https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook) for a tutorial on making commands.
-
-There currently is no backchannel for this project. If you are working on a command, add it to the _Under construction_ list on the [list of community commands](https://github.com/wp-cli/wp-cli/wiki/List-of-community-commands) page. If you plan to work on something else, please create a new issue to describe what you are working on.

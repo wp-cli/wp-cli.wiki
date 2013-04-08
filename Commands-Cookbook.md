@@ -1,3 +1,66 @@
+Making a command is easy. Please read through this cookbook to get started.
+
+## Terminology
+
+* **Command** = top level command. Examples: `wp post`, `wp plugin`.
+* **Sub-command** = child command. Examples: `wp post generate`, `wp plugin status`.
+
+## Command types
+
+**Internal commands**:
+* Usually cover functionality offered by WordPress
+* Do not depend on other components such as plugins, themes etc.
+* Are maintained by the wp-cli team
+* Are located in `src/php/wp-cli/commands/`
+
+**Third-party commands**:
+* Are not shipped with wp-cli, but as part of a plugin or theme
+
+If you're a plugin author and you want to integrate with wp-cli, we recommend you add the command directly to your plugin.
+
+## Guidelines
+
+### Naming
+
+Please follow these guidelines when naming your commands.
+
+* *Internal commands*: Use the singular term of the main functionality you are covering (so `plugin` instead of `plugins`).
+* *Third-party commands*: Use the slug of the plugin as used in the "WordPress plugin directory":http://wordpress.org/extend/plugins/.
+
+** If the slug is too long you can use part of the slug or make an abbreviation, so `really-long-plugin-name` can be `rlpn`.
+** If the slug starts with `wp-` you can drop that part if there is no plugin which such slug, so `wp-super-cache` becomes `super-cache`. (Also applies for other parts that don't describe the plugin's functionality)
+
+Our main goal is to keep the command names short and descriptive.
+
+Some examples:
+
+<table>
+	<tr>
+		<td> <strong>Plugin slug</strong> </td>
+		<td> <strong>Command name</strong> </td>
+		<td> <strong>Command file</strong> </td>
+		<td> <strong>Command class</strong> </td>
+	</tr>
+	<tr>
+		<td> &ndash; </td>
+		<td> plugin </td>
+		<td> plugin.php </td>
+		<td> Plugin_Command </td>
+	</tr>
+	<tr>
+		<td> w3-total-cache </td>
+		<td> tootal-cache </td>
+		<td> total-cache.php </td>
+		<td> W3TotalCache_Command </td>
+	</tr>
+</table>
+
+### Scope
+
+Commands should always have a very specific scope, clearly reflected in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.
+
+## Anatomy
+
 Each command has its own class; the public methods of that class are its subcommands.
 
 A typical wp-cli class looks like this:
@@ -106,9 +169,9 @@ $ wp example hi Joe
 Success: Hello, Joe!
 ```
 
-### Using arguments
+### Arguments
 
-In order to handle arguments, you have to add two parameters to your sub-command: `$args` and `$assoc_args`
+In order to handle command arguments, you have to add two parameters to your sub-command: `$args` and `$assoc_args`
 
 ```php
 	function hello( $args, $assoc_args ) {

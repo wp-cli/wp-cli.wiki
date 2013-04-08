@@ -42,4 +42,4 @@ h3. Command scope
 
 Commands should always have a very specific scope, clearly reflected in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.
 
-Next: [[Creating Commands]]
+Next: [[Command Anatomy]]

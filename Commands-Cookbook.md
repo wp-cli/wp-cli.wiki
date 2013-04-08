@@ -216,13 +216,13 @@ WP_CLI::line( $args[1] ); // bar
 
 ### Manual Pages
 
-Built-in subcommands have dedicated man pages (not available in the PEAR package), which you can access by running something like this:
+Built-in subcommands have dedicated man pages, which you can access by running something like this:
 
 ```
 $ wp help post create
 ```
 
-If you would like to add something similar for your commands you'll need to tell WP-CLI where to look for them:
+If you would like to add man pages for your commands, you'll need to tell WP-CLI where to look for them:
 
 ```php
 WP_CLI::add_man_dir( __DIR__ . '/man', __DIR__ . '/man-src' );

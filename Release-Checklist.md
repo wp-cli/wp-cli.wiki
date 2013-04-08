@@ -1,3 +1,5 @@
+This page describes the list of activities that developers must perform to produce a new release of WP-CLI.
+
 ### Building the Phar Archive
 
 Clone the `wp-cli-packages` repo; it needs to have the same parent directory as the `wp-cli` repo:

@@ -11,7 +11,6 @@ Making a command is easy. Please read through this cookbook to get started.
 * Usually cover functionality offered by WordPress
 * Do not depend on other components such as plugins, themes etc.
 * Are maintained by the wp-cli team
-* Are located in `src/php/wp-cli/commands/`
 
 **Third-party commands**:
 * Are not shipped with wp-cli, but as part of a plugin or theme
@@ -58,6 +57,18 @@ Some examples:
 
 Commands should always have a very specific scope, clearly reflected in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.
 
+## Loading
+
+Internal commands are loaded on-demand, from the `src/php/wp-cli/commands/` directory.
+
+Third-party commands need to be loaded manually from the main plugin file:
+
+```php
+if ( defined('WP_CLI') && WP_CLI ) {
+	include __DIR__ . '/my-command.php';
+}
+```
+
 ## Anatomy
 
 Each command has its own class; the public methods of that class are its subcommands.
@@ -87,16 +98,6 @@ class Example_Command extends WP_CLI_Command {
 }
 
 WP_CLI::add_command( 'example', 'Example_Command' );
-```
-
-### Loading commands
-
-If you want to register the command from within a plugin or theme, you should load it only when wp-cli is running:
-
-```php
-if ( defined('WP_CLI') && WP_CLI ) {
-	include __DIR__ . '/my-command.php';
-}
 ```
 
 ### Docblock tags

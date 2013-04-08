@@ -26,9 +26,8 @@ Please follow these guidelines when naming your commands.
 
 * *Internal commands*: Use the singular term of the main functionality you are covering (so `plugin` instead of `plugins`).
 * *Third-party commands*: Use the slug of the plugin as used in the "WordPress plugin directory":http://wordpress.org/extend/plugins/.
-
-** If the slug is too long you can use part of the slug or make an abbreviation, so `really-long-plugin-name` can be `rlpn`.
-** If the slug starts with `wp-` you can drop that part if there is no plugin which such slug, so `wp-super-cache` becomes `super-cache`. (Also applies for other parts that don't describe the plugin's functionality)
+    * If the slug is too long you can use part of the slug or make an abbreviation, so `really-long-plugin-name` can be `rlpn`.
+    * If the slug starts with `wp-` you can drop that part if there is no plugin which such slug, so `wp-super-cache` becomes `super-cache`. (Also applies for other parts that don't describe the plugin's functionality)
 
 Our main goal is to keep the command names short and descriptive.
 

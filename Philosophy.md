@@ -10,6 +10,7 @@ WP-CLI commands should be composable, i.e. the output from one command should be
 
 Most of the commands in WP-CLI will be used non-interactively, so make the parameter names self-documenting.
 
-### Don't replace bash.
+### Stay focused.
 
-If a command isn't using any WordPress-specific functionality, it doesn't belong in WP-CLI.
+1. If a command isn't using any WordPress-specific functionality, it doesn't belong in WP-CLI.
+2. If a command doesn't expose core WordPress functionality, it might belong in a plugin.

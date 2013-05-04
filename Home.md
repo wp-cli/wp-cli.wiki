@@ -8,3 +8,7 @@ For contributors:
 * [[Governance]]
 * [[Philosophy]]
 * [[Release Checklist]]
+
+Misc:
+
+* [[Similar Projects]]

@@ -64,6 +64,9 @@ Internal commands are loaded on-demand, from the `src/php/wp-cli/commands/` dire
 Third-party commands need to be loaded manually from the main plugin file:
 
 ```php
+<?php
+// Plugin Name: My CLI Command
+
 if ( defined('WP_CLI') && WP_CLI ) {
 	include __DIR__ . '/my-command.php';
 }

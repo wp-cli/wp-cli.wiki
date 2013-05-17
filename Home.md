@@ -1,7 +1,8 @@
 For end-users:
 * [[List of community commands]]
-* [[External Resources]]
 * [[Commands Cookbook]]
+* [[External Resources]]
+* [[Alternative Install Methods]]
 
 For contributors:
 * [[Github Issue Labels]]

@@ -4,7 +4,7 @@ Algorithm for generating the man page for an `example` command:
 
 ```txt
 php/commands/example.php
-⇓ DocParser
+⇓ WP_CLI\DocParser
 (description, synopsis)
 ⇓ templates/man.mustache
 (markdown) + man-src/example.txt

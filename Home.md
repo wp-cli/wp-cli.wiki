@@ -9,6 +9,7 @@ For contributors:
 * [[Governance]]
 * [[Philosophy]]
 * [[Release Checklist]]
+* [[Implementation Details]]
 
 Misc:
 

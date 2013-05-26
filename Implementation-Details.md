@@ -13,3 +13,14 @@ man/example.1
 ```
 
 The script collects metadata from inline PHPDoc comments, which it then passes through a Mustache template, resulting in some markdown. It then concatenates that markdown with some manually written markdown and runs it through `ronn` to generate the final man page.
+
+### Command loading
+
+```php
+Runner->after_wp_load()
+Runner->_run_command()
+WP_CLI::run_command()
+RootCommand->pre_invoke()
+RootCommand->find_subcommand()
+RootCommand->load_command()
+```

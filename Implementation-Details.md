@@ -17,6 +17,7 @@ The script collects metadata from inline PHPDoc comments, which it then passes t
 ### Command loading
 
 ```php
+Runner->before_wp_load()
 Runner->after_wp_load()
   Runner->_run_command()
     WP_CLI::run_command()

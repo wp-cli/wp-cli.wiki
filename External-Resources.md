@@ -5,7 +5,11 @@
 * [WPtuts+: Using wp-cli for Fun and Profit](http://wp.tutsplus.com/tutorials/using-wp-cli-for-fun-and-profit/)
 * [Mika Epstein: Command Line WP](http://halfelf.org/2012/command-line-wp/)
 * [Treehouse Blog: Tame WordPress from the Command Line with wp-cli](http://blog.teamtreehouse.com/tame-wordpress-from-the-command-line-with-wp-cli)
+
+## Slides
+
 * [Michael Bastos: Command Line WordPress Step by Step](https://docs.google.com/presentation/d/1iDYvmM_52ww_iB4aGMAYL_KJ1pnElAVm40c7IrZtyz8/edit)
+* [Kelly Dwan: Importing (any!) Content with WP-CLI](redradar.net/slides/wp-cli/)
 
 ## Videos
 

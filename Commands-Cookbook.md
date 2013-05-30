@@ -47,7 +47,7 @@ Some examples:
 	</tr>
 	<tr>
 		<td> w3-total-cache </td>
-		<td> tootal-cache </td>
+		<td> total-cache </td>
 		<td> total-cache.php </td>
 		<td> W3TotalCache_Command </td>
 	</tr>

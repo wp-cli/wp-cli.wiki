@@ -5,6 +5,7 @@
 * [WPtuts+: Using wp-cli for Fun and Profit](http://wp.tutsplus.com/tutorials/using-wp-cli-for-fun-and-profit/)
 * [Mika Epstein: Command Line WP](http://halfelf.org/2012/command-line-wp/)
 * [Treehouse Blog: Tame WordPress from the Command Line with wp-cli](http://blog.teamtreehouse.com/tame-wordpress-from-the-command-line-with-wp-cli)
+* [Arnaud Sellenet: A Decent Wordpress Deploy Workflow](http://demental.info/blog/2013/04/09/a-decent-wordpress-deploy-workflow/)
 
 ## Slides
 

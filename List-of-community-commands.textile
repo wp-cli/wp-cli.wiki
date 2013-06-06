@@ -7,6 +7,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | backup | "BackUpWordPress":http://wordpress.org/extend/plugins/backupwordpress/ |
 | backwpup | "BackWPup":https://marketpress.de/product/backwpup-pro/ |
 | co-authors-plus | "Co-Authors Plus":https://github.com/automattic/co-authors-plus |
+| crontrol | "WP-Crontrol":http://wordpress.org/plugins/wp-crontrol/ |
 | deploy | "wp-deploy-flow":https://github.com/demental/wp-deploy-flow |
 | dreamobjects | "DreamObjects":http://wordpress.org/extend/plugins/dreamobjects/ |
 | google-sitemap | "Google Sitemap Generator CLI":https://github.com/wp-cli/google-sitemap-generator-cli |
@@ -31,6 +32,5 @@ When you are working on a new command, please add it to the list below to avoid 
 | *Command* | *WordPress plugin* | *Author* | *Status* |
 | _Command name_ | _Link to WordPress plugin_ | _Author name (+ Twitter handle)_ | _Current status_ |
 | backup restore | "BackUpWordPress":http://wordpress.org/extend/plugins/backupwordpress/ | Tom Willmot @tomwillmot | planned |
-| crontrol | "WP-Crontrol":http://wordpress.org/plugins/wp-crontrol/ | John Blackbourn @johnbillion | In progress |
 | pods | "Pods":http://wordpress.org/extend/plugins/pods/ | Scott Kingsley Clark @sc0ttkclark | In Progress |
 | pods-api | "Pods":http://wordpress.org/extend/plugins/pods/ | Scott Kingsley Clark @sc0ttkclark | In Progress |

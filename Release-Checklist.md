@@ -22,4 +22,4 @@ See https://github.com/wp-cli/wp-cli.github.com#readme
 
 ### Writing the release post
 
-Use `./utils/contrib-list` to generate the list of contributors. Update the `.mailmap` file if necessary.
+Use `./utils/contrib-list` to generate the list of contributors. Update the `.mailmap` file if necessary (the names should match their github handles).

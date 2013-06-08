@@ -1,10 +1,13 @@
-For end-users:
+Browsing:
 * [[List of community commands]]
+* [[List of tools that use wp-cli]]
+
+Learning:
 * [[Commands Cookbook]]
 * [[External Resources]]
 * [[Alternative Install Methods]]
 
-For contributors:
+Contributing:
 * [[Github Issue Labels]]
 * [[Governance]]
 * [[Philosophy]]

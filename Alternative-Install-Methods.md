@@ -49,3 +49,13 @@ Once you have added that and saved the file, reload the file with:
 source ~/.bash_profile
 ```
 After you've done that, and all of the paths are correct, you should be able to get the correct output from the wp command.
+
+### Installing via Git
+
+```bash
+git clone git://github.com/wp-cli/wp-cli.git
+cd wp-cli
+curl -sS https://getcomposer.org/installer | php
+php composer.phar install
+./bin/wp --info
+```

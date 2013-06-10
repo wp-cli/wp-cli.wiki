@@ -2,7 +2,7 @@ The following is just a proposal; it's not implemented yet: https://github.com/w
 
 ## Why?
 
-Distributing WP-CLI commands as community pakcages has several advantages over distributing them as plugins:
+Distributing WP-CLI commands as community packages has several advantages over distributing them as plugins:
 
 ### Not tied to a single WordPress instance
 

@@ -30,4 +30,4 @@ List of subcommands:
 * `list` - show installed packages
 * `install <vendor>/<name>` - install a particular package
 * `uninstall <vendor>/<name>` - uninstall a particular package
-* `update [<vendor>/<name> [--version=<version>]]` - update one or more packages
+* `update [<vendor>/<name> [--version=<version>]]` - update one or more installed packages

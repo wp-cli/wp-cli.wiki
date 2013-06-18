@@ -13,4 +13,4 @@ Most of the commands in WP-CLI will be used non-interactively, so make the param
 ### Stay focused.
 
 1. If a command isn't using any WordPress-specific functionality, it doesn't belong in WP-CLI.
-2. If a command doesn't expose existing WordPress functionality, it might belong in a plugin.
+2. If a command has a very narrow use-case, it belongs in a plugin.

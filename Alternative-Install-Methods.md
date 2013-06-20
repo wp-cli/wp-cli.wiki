@@ -3,7 +3,8 @@
 You can specify a custom install path for WP-CLI, like so:
 
 ```bash
-curl http://wp-cli.org/installer.sh | sudo bash -s /usr/share/wp-cli
+curl http://wp-cli.org/installer.sh > installer.sh
+INSTALL_DIR='/usr/share/wp-cli' sudo bash installer.sh
 ```
 
 Then, just symlink the binary:

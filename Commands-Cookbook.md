@@ -237,7 +237,7 @@ For the comamnd above, the source file woud be: `man-src/example-hello.txt`
  
 To generate the man file, you'll need to have the [ronn gem](http://rubygems.org/gems/ronn) installed on your system.
 
-Then, just run `wp example hello --man`
+Then, just run `wp example hello --help --gen`
 
 If everything went according to plan, you should be able to see the man page now:
 

@@ -126,7 +126,7 @@ Example:
 
 `--foo=<bar>` is a mandatory associative argument.
 
-`--foo2=<bar2>` is an optional associative argument.
+`[--foo2=<bar2>]` is an optional associative argument.
 
 `--flag` is an optional flag.
 

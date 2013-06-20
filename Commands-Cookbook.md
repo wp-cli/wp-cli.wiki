@@ -128,7 +128,7 @@ Example:
 
 `[--foo2=<bar2>]` is an optional associative argument.
 
-`--flag` is an optional flag.
+`[--flag]` is an optional flag.
 
 Also note that the synopsis is used for validating the arguments, before passing them to the implementation.
 

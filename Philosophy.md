@@ -12,5 +12,6 @@ Most of the commands in WP-CLI will be used non-interactively, so make the param
 
 ### Stay focused.
 
-1. If a command isn't using any WordPress-specific functionality, it doesn't belong in WP-CLI.
-2. If a command has a very narrow use-case, it belongs in a plugin. (related to the composability idea)
+1. Bundled commands should expose or make use of WordPress-specific functionality.
+1. Bundled commands should work on any given WordPress install, no matter how it's configured.
+1. Bundled commands should not require the presence of any plugin or theme.

@@ -12,7 +12,7 @@ Most of the commands in WP-CLI will be used non-interactively, so make the param
 
 ### Don't assume anything.
 
-Bundled commands should work on any given WordPress install, no matter how it's configured.
+Bundled commands should work on any given WordPress install (provided that it's a new enough version), no matter how it's configured.
 
 As a corollary, bundled commands should not require the presence of any plugin or theme.
 

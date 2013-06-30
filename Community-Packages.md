@@ -18,9 +18,9 @@ cd ~/.composer
 
 ```diff
  	"require": {
--		"wp-cli/wp-cli": "@stable"
+-		"wp-cli/wp-cli": "dev-master"
 -	}
-+		"wp-cli/wp-cli": "@stable",
++		"wp-cli/wp-cli": "dev-master",
 +		"danielbachhuber/wp-cli-stat-command": "dev-master"
 +	},
 +	"repositories": [

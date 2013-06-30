@@ -1,4 +1,4 @@
-## Rationale
+## Early commands
 
 Some custom commands can't be packaged as WordPress plugins, since they need to [run early](https://github.com/wp-cli/wp-cli/issues/335#issuecomment-19702294), before WordPress is loaded.
 

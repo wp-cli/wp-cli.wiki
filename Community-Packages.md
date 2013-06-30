@@ -1,33 +1,13 @@
-The following is just a proposal; it's not implemented yet: https://github.com/wp-cli/wp-cli/pull/424
+## Rationale
 
-## Why?
+Some custom commands can't be packaged as WordPress plugins, since they need to [run early](https://github.com/wp-cli/wp-cli/issues/335#issuecomment-19702294), before WordPress is loaded.
 
-Distributing WP-CLI commands as community packages has several advantages over distributing them as plugins:
+Therefore, these custom commands should be distributed as [Composer libraries](https://getcomposer.org/doc/02-libraries.md) instead.
 
-### Not tied to a single WordPress instance
+## Package manager & directory
 
-Once you have a package installed, the command(s) defined therein will be available to all WordPress installs.
+@danielbachhuber proposed an initial implementation of a package manager for WP-CLI: https://github.com/wp-cli/wp-cli/pull/424
 
-### Discoverability
+After a planning period, we came up with a document that describes how all this will work: https://docs.google.com/document/d/1OIBHdmZ2tttbTZT1yjbnju5U3Am8zQQrl4yHR7o-gKQ/
 
-With a simple `wp package browse` command, you can see all available packages. Much easier than scouring the wordpress.org repository or Google.
-
-## How?
-
-The system will have two parts:
-
-### The package directory
-
-The wp-cli.org website will have a section that will list packages that the community has developed. Kind of like packagist.org, but only for WP-CLI.
-
-To have your package listed in the directory, you will just need to open a pull request against a designated github repository.
-
-### The `wp package` command
-
-List of subcommands:
-
-* `browse` - show available packages
-* `list` - show installed packages
-* `install <vendor>/<name>` - install a particular package
-* `uninstall <vendor>/<name>` - uninstall a particular package
-* `update [<vendor>/<name> [--version=<version>]]` - update one or more installed packages
+(basically, it will be a wrapper around Composer)

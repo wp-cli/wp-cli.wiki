@@ -6,8 +6,7 @@ Therefore, these custom commands should be distributed as [Composer libraries](h
 
 ## Package manager & directory
 
-Daniel Bachhuber proposed an initial, git-based, implementation of a package manager for WP-CLI: https://github.com/wp-cli/wp-cli/pull/424
+Daniel Bachhuber proposed an [initial implementation][1] (git-based) of a package manager for WP-CLI. After a planning period, we came up with a [document][2] that describes how all this will work (basically, it will be a wrapper around Composer).
 
-After a planning period, we came up with a [document][2] that describes how all this will work (basically, it will be a wrapper around Composer).
-
+[1]: https://github.com/wp-cli/wp-cli/pull/424
 [2]: https://docs.google.com/document/d/1OIBHdmZ2tttbTZT1yjbnju5U3Am8zQQrl4yHR7o-gKQ/

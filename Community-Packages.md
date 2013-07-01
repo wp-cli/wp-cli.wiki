@@ -14,22 +14,11 @@ Assuming you have WP-CLI installed using the [instructions on wp-cli.org](http:/
 cd ~/.composer
 ```
 
-2) Add the desired package, by editing the `composer.json` file:
+2) Add the desired package, by specifying the repository and the package name:
 
-```diff
- 	"require": {
--		"wp-cli/wp-cli": "dev-master"
--	}
-+		"wp-cli/wp-cli": "dev-master",
-+		"danielbachhuber/wp-cli-stat-command": "dev-master"
-+	},
-+	"repositories": [
-+		{
-+			"type": "vcs",
-+			"url": "https://github.com/danielbachhuber/wp-cli-stat-command"
-+		}
-+	]
- }
+```bash
+composer config repositories.stat vcs https://github.com/danielbachhuber/wp-cli-stat-command
+composer require danielbachhuber/wp-cli-stat-command=dev-master
 ```
 
 3) Install the package:

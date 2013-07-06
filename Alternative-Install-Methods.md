@@ -27,7 +27,7 @@ The version must be in a [format](https://getcomposer.org/doc/04-schema.md#versi
 If you want to switch back to the bleeding edge, you can do:
 
 ```bash
-cd ~/.composer
+cd ~/.wp-cli
 php composer.phar require wp-cli/wp-cli=dev-master
 ```
 

@@ -11,7 +11,7 @@ Assuming you have WP-CLI installed using the [instructions on wp-cli.org](http:/
 1) Go to the directory containing the root `composer.json` file:
 
 ```bash
-cd ~/.composer
+cd ~/.wp-cli
 ```
 
 2) Add the repository containing the desired package:

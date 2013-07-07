@@ -1,9 +1,11 @@
 This page contains some history on various implementation details of WP-CLI.
 
-### Man Page Generation
+### Command Help Text
 
-Initially, to add help text for a command, you created a static `help()` method in your class. ([48a8887d](https://github.com/wp-cli/wp-cli/commit/48a8887d46be25e0c0ad326975729ec816c17331))
+The `wp help <command>` has went through several changes.
 
-Then, you would create a command.txt markdown file and compile it with the `ronn` gem ([#24](https://github.com/wp-cli/wp-cli/issues/24)).
+Since WP-CLI 0.3, it invoked a static `help()` method in the command class, if it existed. ([48a8887d](https://github.com/wp-cli/wp-cli/commit/48a8887d46be25e0c0ad326975729ec816c17331))
 
-Then, the help text would be generated on the fly, without the need for compilation. ([#548](https://github.com/wp-cli/wp-cli/pull/548))
+Since WP-CLI 0.6, it looked for a `<command>.1` ROFF file and displayed it using `man`. The ROFF file was compiled from a corresponding `<command>.txt` markdown file and from PHPDoc metadata. ([#24](https://github.com/wp-cli/wp-cli/issues/24)).
+
+Since WP-CLI 0.11, it generates the help text on the fly. ([#548](https://github.com/wp-cli/wp-cli/pull/548))

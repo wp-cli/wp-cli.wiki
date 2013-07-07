@@ -2,7 +2,7 @@ This page contains some history on various implementation details of WP-CLI.
 
 ### Command Help Text
 
-The `wp help <command>` has went through several changes.
+The `wp help <command>` has went through several incarnations.
 
 Since WP-CLI 0.3, it invoked a static `help()` method in the command class, if it existed. ([48a8887d](https://github.com/wp-cli/wp-cli/commit/48a8887d46be25e0c0ad326975729ec816c17331))
 

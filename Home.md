@@ -1,19 +1,3 @@
-Browsing:
-* [[List of community commands]]
-* [[List of tools that use wp-cli]]
+Welcome to the WP-CLI wiki!
 
-Learning:
-* [[Commands Cookbook]]
-* [[External Resources]]
-* [[Alternative Install Methods]]
-
-Contributing:
-* [[Github Issue Labels]]
-* [[Governance]]
-* [[Philosophy]]
-* [[Release Checklist]]
-* [[Implementation Details]]
-
-Misc:
-
-* [[Similar Projects]]
+Glance at the navigation on the right to get started.

@@ -18,11 +18,11 @@ The question is: should the `WP_ADMIN` constant be set to `true` or `false`?
 
 Initially, WP-CLI just loaded the wp-admin code and didn't mess with the WP_ADMIN constant at all.
 
-Then, it sort of pretended it was doing a front-end page load, for doing integration testing (#69). <sup><a href="#note-1">[1]</a></sup>
+Then, it sort of pretended it was doing a front-end page load, for doing integration testing ([#69](https://github.com/wp-cli/wp-cli/issues/69)). <sup><a href="#note-1">[1]</a></sup>
 
-Then it pretended it was loading wp-admin, to side-step caching plugins (#164).
+Then it pretended it was loading wp-admin, to side-step caching plugins ([#164](https://github.com/wp-cli/wp-cli/issues/164)).
 
-Then it stopped pretending it was loading wp-admin (#352), because we found a better way to side-step caching plugins. <sup><a href="#note-2">[2]</a></sup>
+Then it stopped pretending it was loading wp-admin ([#352](https://github.com/wp-cli/wp-cli/issues/352)), because we found a better way to side-step caching plugins. <sup><a href="#note-2">[2]</a></sup>
 
 ----
 

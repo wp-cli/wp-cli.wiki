@@ -1,4 +1,4 @@
-## <font color="green">Navigation</font>
+**<font color="green">Navigation</font>**
 
 Browsing:
 * [[List of community commands]]

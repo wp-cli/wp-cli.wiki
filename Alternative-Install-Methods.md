@@ -4,13 +4,13 @@ You can specify a custom install path for WP-CLI, like so:
 
 ```bash
 curl http://wp-cli.org/installer.sh > installer.sh
-INSTALL_DIR='/usr/share/wp-cli' sudo bash installer.sh
+sudo INSTALL_DIR='/usr/share/wp-cli' bash installer.sh
 ```
 
 Then, just symlink the binary:
 
 ```bash
-ln -s /usr/share/wp-cli/bin/wp /usr/bin/wp
+sudo ln -s /usr/share/wp-cli/bin/wp /usr/bin/wp
 ```
 
 ### Installing a specific version

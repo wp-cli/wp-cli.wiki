@@ -8,7 +8,7 @@ Learning:
 * [[Alternative Install Methods]]
 * [[Commands Cookbook]]
 * [[External Resources]]
-* [[FAQ|Frequently Asked Questions]]
+* [[Frequently Asked Questions|FAQ]]
 
 Contributing:
 * [[Github Issue Labels]]

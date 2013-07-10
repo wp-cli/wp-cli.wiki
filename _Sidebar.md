@@ -5,9 +5,10 @@ Browsing:
 * [[List of tools that use wp-cli]]
 
 Learning:
+* [[Alternative Install Methods]]
 * [[Commands Cookbook]]
 * [[External Resources]]
-* [[Alternative Install Methods]]
+* [[FAQ|Frequently Asked Questions]]
 
 Contributing:
 * [[Github Issue Labels]]

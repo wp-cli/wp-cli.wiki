@@ -1,3 +1,5 @@
+Frequently Asked Questions: Common Issues and their fixes
+
 ### Issue: PHP Fatal error:  Call to undefined function cli\posix_isatty()
 
 Please ensure you install the php process tools. For example for Centos 6:

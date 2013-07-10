@@ -11,12 +11,12 @@ Learning:
 * [[Frequently Asked Questions|FAQ]]
 
 Contributing:
-* [[Github Issue Labels]]
-* [[Governance]]
 * [[Philosophy]]
+* [[Governance]]
 * [[Release Checklist]]
 * [[Implementation Details]]
 
 Misc:
 
+* [[Github Issue Labels]]
 * [[Similar Projects]]

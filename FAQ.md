@@ -12,8 +12,7 @@ c) the database credentials in wp-config.php are actually incorrect.
 
 ### PHP Fatal error: Call to undefined function cli\posix_isatty()
 
-Please ensure you install the php process tools. For example for Centos 6:
-`yum install php-process`
+Please ensure you have the php-process extension installed. For example for Centos 6: `yum install php-process`
 
 ### Warning: Some code is trying to do a URL redirect
 
@@ -21,10 +20,10 @@ Most of the time, it's some code that disables wp-admin access to non-admins.
 
 Quick fix, other than disabling the protection: pass the user parameter: `--user=some_admin`
 
-See also: [477](https://github.com/wp-cli/wp-cli/issues/477)
+See also: [#477](https://github.com/wp-cli/wp-cli/issues/477)
 
 ### W3 Total Cache Error: some files appear to be missing or out of place.
 
 W3 Total Cache object caching can cause this problem. Disabling object caching and optionally removing `wp-content/object-cache.php` will allow WP-CLI to work again.
 
-See also: [587](https://github.com/wp-cli/wp-cli/issues/587)
+See also: [#587](https://github.com/wp-cli/wp-cli/issues/587)

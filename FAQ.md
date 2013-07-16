@@ -8,7 +8,7 @@ a) you're using MAMP, but WP-CLI is not using the MAMP PHP binary. Set or update
 
 b) it's a WordPress multisite install.
 
-c) the database credentials in wp-config.php are actually incorrect.
+c) the database credentials in `wp-config.php` are actually incorrect.
 
 ### PHP Fatal error: Call to undefined function cli\posix_isatty()
 
@@ -16,9 +16,9 @@ Please ensure you have the php-process extension installed. For example for Cent
 
 ### Warning: Some code is trying to do a URL redirect
 
-Most of the time, it's some code that disables wp-admin access to non-admins.
+Most of the time, it's some plugin or theme code that disables wp-admin access to non-admins.
 
-Quick fix, other than disabling the protection: pass the user parameter: `--user=some_admin`
+Quick fix, other than disabling the protection, is to pass the user parameter: `--user=some_admin`
 
 See also: [#477](https://github.com/wp-cli/wp-cli/issues/477)
 

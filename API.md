@@ -1,0 +1,24 @@
+Below are the list of utilities meant to be used by commands:
+
+* `WP_CLI::add_command( $name, $class, $args = array() )` - used for registering a command
+* `WP_CLI::set_logger( $logger )` - used to change the default logger instance
+
+### Output
+
+* `WP_CLI::line( $msg )` - prints a line on STDOUT
+* `WP_CLI::print_value( $arg, $assoc_args = array(0 )` - prints a variable on STDOUT
+
+* `WP_CLI::log( $msg )` - logs an action (usually on STDERR)
+* `WP_CLI::success( $msg )` - prints a success message on STDOUT
+* `WP_CLI::warning( $msg )` - prints a warning on STDERR
+* `WP_CLI::error( $msg )` - prints an error on STDERR and exits with code 1
+
+### Input
+
+* `WP_CLI::confirm( $msg )` - used for asking the user to confirm an action
+* `WP_CLI::read_value( $arg, $assoc_args = array(0 )` - reads a variable from STDIN
+
+### Execution
+
+* `WP_CLI::launch( $command )` - launches an external process
+* `WP_CLI::run_command( $args, $assoc_args = array() )` - launches another WP-CLI command

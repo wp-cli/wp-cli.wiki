@@ -1,7 +1,6 @@
 Below are the list of utilities meant to be used by commands:
 
 * `WP_CLI::add_command( $name, $class, $args = array() )` - used for registering a command
-* `WP_CLI::set_logger( $logger )` - used to change the default logger instance
 
 ### Output
 

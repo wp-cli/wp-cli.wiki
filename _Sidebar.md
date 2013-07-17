@@ -7,8 +7,9 @@ Browsing:
 Learning:
 * [[Alternative Install Methods]]
 * [[Commands Cookbook]]
-* [[External Resources]]
+* [[API]]
 * [[Frequently Asked Questions|FAQ]]
+* [[External Resources]]
 
 Contributing:
 * [[Philosophy]]

@@ -1,6 +1,8 @@
 **<big><font color="green">Navigation</font></big>**
 
 Browsing:
+* [List of built-in commands](http://wp-cli.org/commands/)
+* [[List of configuration options](http://wp-cli.org/config/)
 * [[List of community commands]]
 * [[List of tools that use wp-cli]]
 

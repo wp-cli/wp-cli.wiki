@@ -1,10 +1,10 @@
 **<big><font color="green">Navigation</font></big>**
 
 Browsing:
-* [List of built-in commands](http://wp-cli.org/commands/)
-* [List of configuration options](http://wp-cli.org/config/)
-* [[List of community commands]]
-* [[List of tools that use wp-cli]]
+* [Built-in commands](http://wp-cli.org/commands/)
+* [Configuration options](http://wp-cli.org/config/)
+* [[Community commands|List of community commands]]
+* [[Tools that use wp-cli|List of tools that use wp-cli]]
 
 Learning:
 * [[Alternative Install Methods]]

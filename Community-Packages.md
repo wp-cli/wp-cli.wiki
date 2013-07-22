@@ -1,10 +1,26 @@
 **Note:** All of this is a work in progress.
 
-## Early commands
+## Creating community packages
 
 Some custom commands can't be packaged as WordPress plugins, since they need to [run early](https://github.com/wp-cli/wp-cli/issues/335#issuecomment-19702294), before WordPress is loaded.
 
 Therefore, these custom commands should be distributed as [Composer libraries](https://getcomposer.org/doc/02-libraries.md) instead.
+
+That basically means creating a composer.json file. Example: https://github.com/pixline/wp-cli-theme-test-command/blob/master/composer.json
+
+Note the `autoload` part:
+
+```
+  "autoload": {
+    "files": [ "wp-cli-theme-test-command.php" ]
+  }
+```
+
+This tells Composer which file to load.
+
+Existing packages are listed here: http://wp-cli.org/package-index/
+
+To add a package to the index, see https://github.com/wp-cli/package-index#readme
 
 ## Installing community packages manually
 

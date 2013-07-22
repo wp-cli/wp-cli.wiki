@@ -15,12 +15,11 @@ Assuming you have WP-CLI 0.11-alpha or newer installed using the [instructions o
 ```bash
 cd ~/.wp-cli
 ```
-## Package directory
 
-2) Add the repository containing the desired package:
+2) Add the WP-CLI package index:
 
 ```bash
-composer config repositories.stat vcs https://github.com/danielbachhuber/wp-cli-stat-command
+composer config repositories.wp-cli composer http://wp-cli.org/package-index/
 ```
 
 3) Install the package:

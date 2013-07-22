@@ -1,4 +1,4 @@
-**Note:** All of this is a work on progress.
+**Note:** All of this is a work in progress.
 
 ## Early commands
 

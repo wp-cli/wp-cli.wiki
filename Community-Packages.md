@@ -24,12 +24,13 @@ To add a package to the index, see https://github.com/wp-cli/package-index#readm
 
 ## Installing community packages manually
 
-Assuming you have WP-CLI 0.11-alpha or newer installed using the [instructions on wp-cli.org](http://wp-cli.org#install), you can do this:
+Assuming you have WP-CLI installed using the [instructions on wp-cli.org](http://wp-cli.org#install), you can do this:
 
-1) Go to the directory containing the root `composer.json` file:
+1) Go to the directory containing the root `composer.json` file and update to the latest dev version (currently 0.11-alpha2):
 
 ```bash
 cd ~/.wp-cli
+composer require wp-cli=dev-master
 ```
 
 2) Add the WP-CLI package index:

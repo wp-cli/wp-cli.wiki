@@ -6,7 +6,7 @@ Some custom commands can't be packaged as WordPress plugins, since they need to 
 
 Therefore, these custom commands should be distributed as [Composer libraries](https://getcomposer.org/doc/02-libraries.md) instead.
 
-That basically means creating a composer.json file. Example: https://github.com/pixline/wp-cli-theme-test-command/blob/master/composer.json
+That basically means creating a `composer.json` file. Example: https://github.com/pixline/wp-cli-theme-test-command/blob/master/composer.json
 
 Note the `autoload` part:
 

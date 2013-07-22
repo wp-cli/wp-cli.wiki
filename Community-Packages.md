@@ -6,7 +6,7 @@ Therefore, these custom commands should be distributed as [Composer libraries](h
 
 ## Installing community packages manually
 
-Assuming you have WP-CLI installed using the [instructions on wp-cli.org](http://wp-cli.org#install), you can do this:
+Assuming you have WP-CLI 0.11-alpha or newer installed using the [instructions on wp-cli.org](http://wp-cli.org#install), you can do this:
 
 1) Go to the directory containing the root `composer.json` file:
 

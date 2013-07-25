@@ -1,5 +1,14 @@
 Frequently Asked Questions: Common Issues and their fixes
 
+
+## Error's or questions regarding the install
+
+### The installation seems to hang forever and fail after trying to clone the resources from GitHub.
+
+Please ensure that you are allowed to connect to Github using SSL (port 443) and Git (port 9418) for outbound connections.
+
+## Error's or questions regarding usage
+
 ### Error: Can't connect to the database
 
 A few possibilities:

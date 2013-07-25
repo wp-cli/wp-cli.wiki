@@ -12,7 +12,11 @@ Please ensure that you are allowed to connect to Github using SSL (port 443) and
 
 A few possibilities:
 
-a) you're using MAMP, but WP-CLI is not using the MAMP PHP binary. Set or update the `WP_CLI_PHP` environment variable.
+a) you're using MAMP, but WP-CLI is not using the MAMP PHP binary.
+
+You can check which PHP WP-CLI is using by running `wp --info`.
+
+Set or update the `WP_CLI_PHP` environment variable with the path to the MAMP PHP.
 
 b) it's a WordPress multisite install.
 

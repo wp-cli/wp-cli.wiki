@@ -1,26 +1,8 @@
 Frequently Asked Questions: Common Issues and their fixes
 
-## Regarding install
-
 ### The installation seems to hang forever while trying to clone the resources from GitHub.
 
 Please ensure that you are allowed to connect to Github using SSL (port 443) and Git (port 9418) for outbound connections.
-
-### I'm using a customized `wp-config.php`
-
-If you get this fatal error running the `wp` command, you may have moved or edited `wp-config.php` beyond what wp-cli supports:
-```
-PHP Fatal error: Cannot redeclare wp_unregister_GLOBALS() (previously declared in /var/www/foo.com/wp-includes/load.php:18) in /var/www/foo.com/wp-includes/load.php on line 33
-```
-
-One of wp-cli's requirements is that the line:
-```
-    require_once(ABSPATH . 'wp-settings.php');
-```
-remains in the `wp-config.php` file, so if you've modified or moved it, put it back there. It gets matched by a regex when wp-cli runs.
-
-
-## Regarding usage
 
 ### Error: Can't connect to the database
 
@@ -35,6 +17,22 @@ Set or update the `WP_CLI_PHP` environment variable with the path to the MAMP PH
 b) it's a WordPress multisite install.
 
 c) the database credentials in `wp-config.php` are actually incorrect.
+
+### PHP Fatal error: Cannot redeclare wp_unregister_GLOBALS()
+
+If you get this fatal error running the `wp` command, you may have moved or edited `wp-config.php` beyond what wp-cli supports:
+
+```
+PHP Fatal error: Cannot redeclare wp_unregister_GLOBALS() (previously declared in /var/www/foo.com/wp-includes/load.php:18) in /var/www/foo.com/wp-includes/load.php on line 33
+```
+
+One of WP-CLI's requirements is that the line:
+
+```
+require_once(ABSPATH . 'wp-settings.php');
+```
+
+remains in the `wp-config.php` file, so if you've modified or moved it, put it back there. It gets matched by a regex when WP-CLI runs.
 
 ### PHP Fatal error: Call to undefined function cli\posix_isatty()
 

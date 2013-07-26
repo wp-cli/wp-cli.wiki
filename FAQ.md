@@ -6,6 +6,20 @@ Frequently Asked Questions: Common Issues and their fixes
 
 Please ensure that you are allowed to connect to Github using SSL (port 443) and Git (port 9418) for outbound connections.
 
+### I'm using a customized `wp-config.php`
+
+If you get this fatal error running the `wp` command, you may have moved or edited `wp-config.php` beyond what wp-cli supports:
+```
+PHP Fatal error: Cannot redeclare wp_unregister_GLOBALS() (previously declared in /var/www/foo.com/wp-includes/load.php:18) in /var/www/foo.com/wp-includes/load.php on line 33
+```
+
+One of wp-cli's requirements is that the line:
+```
+    require_once(ABSPATH . 'wp-settings.php');
+```
+remains in the `wp-config.php` file, so if you've modified or moved it, put it back there. It gets matched by a regex when wp-cli runs.
+
+
 ## Regarding usage
 
 ### Error: Can't connect to the database

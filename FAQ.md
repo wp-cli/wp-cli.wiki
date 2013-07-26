@@ -28,7 +28,7 @@ PHP Fatal error: Cannot redeclare wp_unregister_GLOBALS() (previously declared i
 
 One of WP-CLI's requirements is that the line:
 
-```
+```php
 require_once(ABSPATH . 'wp-settings.php');
 ```
 

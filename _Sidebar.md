@@ -1,17 +1,17 @@
 **<big><font color="green">Navigation</font></big>**
 
-Browsing:
-* [Built-in commands](http://wp-cli.org/commands/)
-* [Configuration options](http://wp-cli.org/config/)
-* [[Community commands|List of community commands]]
-* [[Tools that use wp-cli|List of tools that use wp-cli]]
-
-Learning:
+Guides:
 * [[Alternative Install Methods]]
 * [[Commands Cookbook]]
-* [[API]]
 * [[Frequently Asked Questions|FAQ]]
 * [[External Resources]]
+
+References:
+* [Configuration options](http://wp-cli.org/config/)
+* [Built-in commands](http://wp-cli.org/commands/)
+* [[Community commands|List of community commands]]
+* [[Tools that use wp-cli|List of tools that use wp-cli]]
+* [[API]]
 
 Contributing:
 * [[Philosophy]]

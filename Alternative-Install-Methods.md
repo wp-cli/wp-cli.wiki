@@ -58,3 +58,7 @@ source ~/.bash_profile
 ```
 
 After you've done that, run `wp --info` to make sure it took.
+
+### Installing on MediaTemple
+
+See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/

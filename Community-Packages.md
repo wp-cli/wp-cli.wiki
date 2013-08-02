@@ -1,4 +1,4 @@
-**Note:** All of this is a work in progress.
+**Note:** All of this is a work in progress and requires WP-CLI 0.11-alpha2 or later.
 
 ## What are community packages?
 

@@ -1,12 +1,17 @@
 **Note:** All of this is a work in progress.
 
+## What are community packages?
+
+A community package is basically a [Composer library](https://getcomposer.org/doc/02-libraries.md), usually containing a WP-CLI command.
+
+There are several advantages to distributing custom commands as community packages, instead of bundling them in plugins:
+
+* available on all WordPress installs, as opposed to just where the plugin is activated
+* can [run early](https://github.com/wp-cli/wp-cli/issues/335#issuecomment-19702294), before WordPress is loaded
+
 ## Creating community packages
 
-Some custom commands can't be packaged as WordPress plugins, since they need to [run early](https://github.com/wp-cli/wp-cli/issues/335#issuecomment-19702294), before WordPress is loaded.
-
-Therefore, these custom commands should be distributed as [Composer libraries](https://getcomposer.org/doc/02-libraries.md) instead.
-
-That basically means creating a `composer.json` file. Example: https://github.com/pixline/wp-cli-theme-test-command/blob/master/composer.json
+All you need to do is create a `composer.json` file. Example: https://github.com/pixline/wp-cli-theme-test-command/blob/master/composer.json
 
 Note the `autoload` part:
 

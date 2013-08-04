@@ -113,7 +113,42 @@ class Example_Command extends WP_CLI_Command {
 WP_CLI::add_command( 'example', 'Example_Command' );
 ```
 
+The command PHPDoc comment has 3 parts:
+
+### Shortdesc
+
+It's the first line in the PHPDoc:
+
+```php
+	/**
+	 * Prints a greeting.
+```
+
+### Longdesc
+
+It's the middle part in the PHPDoc:
+
+```php
+	 * ## OPTIONS
+	 * 
+	 * <name>
+	 * : The name of the person to greet.
+	 * 
+	 * ## EXAMPLES
+	 * 
+	 *     wp hello Newman
+```
+
 ### Docblock tags
+
+This is the last section and it starts immediately after the longdesc:
+
+```php
+	 * @synopsis <name>
+	 */
+```
+
+Here's the list of defined tags:
 
 #### `@synopsis`
 

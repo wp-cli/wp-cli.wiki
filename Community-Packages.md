@@ -7,7 +7,7 @@ A community package is basically a [Composer library](https://getcomposer.org/do
 There are several advantages to distributing custom commands as community packages, instead of bundling them in plugins:
 
 * available on all WordPress installs, as opposed to just where the plugin is activated
-* can [run early](https://github.com/wp-cli/wp-cli/issues/335#issuecomment-19702294), before WordPress is loaded
+* can [run early](https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook#when), before WordPress is loaded
 
 ## Creating community packages
 

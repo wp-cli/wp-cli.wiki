@@ -13,9 +13,10 @@ Making a command is easy. Please read through this cookbook to get started.
 * Are maintained by the WP-CLI team
 
 **Third-party commands**:
-* Are not shipped with wp-cli, but as part of a plugin or theme
+* commands defined inside plugins
+* commands defined in [[Community Packages]]
 
-If you're a plugin author and you want to integrate with wp-cli, we recommend you add the command directly to your plugin.
+If you're a plugin author and you want to integrate with WP-CLI, we recommend you add the command directly to your existing plugin.
 
 ## Guidelines
 
@@ -61,7 +62,7 @@ Commands should always have a very specific scope, clearly reflected in the comm
 
 Internal commands are loaded on-demand, from the `src/php/wp-cli/commands/` directory.
 
-Third-party commands need to be loaded manually from the main plugin file:
+Third-party commands can either be loaded manually from the main plugin file:
 
 ```php
 <?php
@@ -71,6 +72,8 @@ if ( defined('WP_CLI') && WP_CLI ) {
 	include __DIR__ . '/my-command.php';
 }
 ```
+
+or, for [[community packages]], from the `composer.json` file.
 
 ## Anatomy
 

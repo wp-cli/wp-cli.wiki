@@ -141,6 +141,8 @@ It's the middle part in the PHPDoc:
 
 It's displayed when calling `wp help hello`.
 
+The syntax is [Markdown Extra](http://michelf.ca/projects/php-markdown/extra/).
+
 ### Docblock tags
 
 This is the last section and it starts immediately after the longdesc:

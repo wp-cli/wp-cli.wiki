@@ -216,31 +216,3 @@ WP_CLI::line( $assoc_args['verbose'] ); // true
 WP_CLI::line( $args[0] ); // foo
 WP_CLI::line( $args[1] ); // bar
 ```
-
-### Manual Pages
-
-Built-in subcommands have dedicated man pages, which you can access by running something like this:
-
-```
-$ wp help post create
-```
-
-If you would like to add man pages for your commands, you'll need to tell WP-CLI where to look for them:
-
-```php
-WP_CLI::add_man_dir( __DIR__ . '/man', __DIR__ . '/man-src' );
-```
-
-The first parameter is the path to the compiled man pages, while the second is the path to their sources, in Markdown format.
-
-For the comamnd above, the source file woud be: `man-src/example-hello.txt`
- 
-To generate the man file, you'll need to have the [ronn gem](http://rubygems.org/gems/ronn) installed on your system.
-
-Then, just run `wp example hello --help --gen`
-
-If everything went according to plan, you should be able to see the man page now:
-
-```
-$ wp help example hello
-```

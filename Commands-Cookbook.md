@@ -139,6 +139,8 @@ It's the middle part in the PHPDoc:
 	 *     wp hello Newman
 ```
 
+It's displayed when calling `wp help hello`.
+
 ### Docblock tags
 
 This is the last section and it starts immediately after the longdesc:

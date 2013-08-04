@@ -182,6 +182,16 @@ $ wp example hi Joe
 Success: Hello, Joe!
 ```
 
+#### `@when`
+
+This is a special tag that tells WP-CLI when to execute the command. As of WP-CLI 0.11, it only supports a single value:
+
+```
+@when before_wp_load
+```
+
+It has no effect if the command using it is defined in a plugin.
+
 ### Arguments
 
 In order to handle command arguments, you have to add two parameters to your sub-command: `$args` and `$assoc_args`

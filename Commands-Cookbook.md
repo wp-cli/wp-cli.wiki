@@ -85,13 +85,20 @@ A typical WP-CLI class looks like this:
 <?php
 /**
  * Implements example command.
- *
- * @package wp-cli
  */
 class Example_Command extends WP_CLI_Command {
 
 	/**
 	 * Prints a greeting.
+	 * 
+	 * ## OPTIONS
+	 * 
+	 * <name>
+	 * : The name of the person to greet.
+	 * 
+	 * ## EXAMPLES
+	 * 
+	 *     wp hello Newman
 	 *
 	 * @synopsis <name>
 	 */

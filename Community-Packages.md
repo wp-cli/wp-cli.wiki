@@ -1,5 +1,3 @@
-**Note:** All of this is a work in progress and requires WP-CLI 0.11-alpha2 or later.
-
 ## What are community packages?
 
 A community package is basically a [Composer library](https://getcomposer.org/doc/02-libraries.md), usually containing a WP-CLI command.

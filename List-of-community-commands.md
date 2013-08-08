@@ -1,10 +1,10 @@
 Anyone can write their own WP-CLI command and many people have already done so.
 
-## Commands defined in packages
+### Commands defined in packages
 
 See http://wp-cli.org/package-index/
 
-## Commands defined in plugins
+### Commands defined in plugins
 
 The following table is an alphabetical list of known commands defined in plugins:
 

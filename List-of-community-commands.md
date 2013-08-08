@@ -1,3 +1,5 @@
+Anyone can write their own WP-CLI command and many people have already done so.
+
 ## Commands defined in plugins
 
 The following table is an alphabetical list of known commands defined in plugins:
@@ -27,3 +29,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | total-cache           | [W3 Total Cache](http://wordpress.org/extend/plugins/w3-total-cache/)
 
 If you implement a WP-CLI command in one of your plugins, please list it here.
+
+## Commands defined in packages
+
+See http://wp-cli.org/package-index/

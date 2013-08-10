@@ -51,3 +51,10 @@ See also: [#477](https://github.com/wp-cli/wp-cli/issues/477)
 W3 Total Cache object caching can cause this problem. Disabling object caching and optionally removing `wp-content/object-cache.php` will allow WP-CLI to work again.
 
 See also: [#587](https://github.com/wp-cli/wp-cli/issues/587)
+
+### The automated updater doesn't work for versions before 3.4
+
+The `wp core update` command is designed to work for WordPress 3.4 and above. To be able to update an older website to latest WordPress, you could try one of the following alternatives:
+
+1. **Fully-automated:** Run `wp core download --force` to download latest WordPress and replace it with your files (don't worry, `wp-config.php` will remain intact). Then, run `wp core update-db` to update the database. Since the procedure isn't ideal, run once again `wp core download --force` and the new version should be available.
+2. **Semi-automated:** Run `wp core download --force` to download all files and replace them in your current installation, then navigate to the website and run the manual database upgrade (click on the button and it would do the rest).

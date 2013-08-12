@@ -18,6 +18,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | composer              | [Composer](http://wordpress.org/plugins/composer)
 | crontrol              | [WP-Crontrol](http://wordpress.org/plugins/wp-crontrol/)
 | deploy                | [wp-deploy-flow](https://github.com/demental/wp-deploy-flow)
+| developer             | [Developer](http://wordpress.org/plugins/developer/)
 | dreamobjects          | [DreamObjects](http://wordpress.org/extend/plugins/dreamobjects/)
 | google-sitemap        | [Google Sitemap Generator CLI](https://github.com/wp-cli/google-sitemap-generator-cli)
 | jekyll-export         | [WordPress to Jekyll Exporter](https://github.com/benbalter/wordpress-to-jekyll-exporter/)

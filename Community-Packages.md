@@ -9,7 +9,7 @@ There are several advantages to distributing custom commands as community packag
 
 ## Creating community packages
 
-All you need to do is create a `composer.json` file. Example: https://github.com/pixline/wp-cli-theme-test-command/blob/master/composer.json
+All you need to do is create a `composer.json` file. Example: https://github.com/wp-cli/server-command/blob/master/composer.json
 
 Note the `autoload` part:
 

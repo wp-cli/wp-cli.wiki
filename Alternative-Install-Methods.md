@@ -31,6 +31,15 @@ cd ~/.wp-cli
 php composer.phar require wp-cli/wp-cli=dev-master
 ```
 
+### Installing via Phar
+
+Just download the Phar file and run it:
+
+```
+curl -sS https://github.com/wp-cli/builds/raw/gh-pages/phar/wp-cli-nightly.phar > wp-cli.phar
+php wp-cli.phar --info
+```
+
 ### Installing via Git
 
 ```bash

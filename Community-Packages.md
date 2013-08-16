@@ -15,7 +15,7 @@ Note the `autoload` part:
 
 ```
   "autoload": {
-    "files": [ "wp-cli-theme-test-command.php" ]
+    "files": [ "command.php" ]
   }
 ```
 

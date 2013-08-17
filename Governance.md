@@ -10,13 +10,17 @@
 
 The domain was bought and is currently owned by [scribu](https://github.com/scribu).
 
-The entire site is hosted on Github Pages.
+The entire site is hosted on Github Pages:
 
-The main http://wp-cli.org/ section lives in the [wp-cli/wp-cli.github.com](http://github.com/wp-cli/wp-cli.github.com) repository and is updated manually.
+| **URL**                          | **Repository**                | **Branch** | **Updates**
+|:---------------------------------|:------------------------------|:-----------|:------------
+| http://wp-cli.org/               | [wp-cli/wp-cli.github.com][1] | master     | manual
+| http://wp-cli.org/package-index/ | [wp-cli/package-index][2]     | gh-pages   | cron job hosted on separate server (owned by scribu)
+| http://wp-cli.org/builds/        | [wp-cli/builds][3]            | gh-pages   | automatically by Travis CI
 
-The http://wp-cli.org/package-index/ section lives in the [wp-cli/package-index](http://github.com/wp-cli/package-index) repository, which is updated periodically by a cron job hosted on a separate server (also owned by scribu).
-
-The http://wp-cli.org/builds/ section lives in the [wp-cli/builds](http://github.com/wp-cli/builds) repository, which is updated automatically by Travis CI, after a successful build.
+[1]: http://github.com/wp-cli/wp-cli.github.com
+[2]: http://github.com/wp-cli/package-index
+[3]: http://github.com/wp-cli/builds
 
 ### Why are some contributors [members](https://github.com/wp-cli?tab=members) of the wp-cli organization?
 

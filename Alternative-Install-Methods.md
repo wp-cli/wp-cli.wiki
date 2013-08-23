@@ -36,7 +36,7 @@ php composer.phar require wp-cli/wp-cli=dev-master
 Just download the Phar file and run it:
 
 ```
-curl https://github.com/wp-cli/builds/raw/gh-pages/phar/wp-cli-nightly.phar > wp-cli.phar
+curl -L https://github.com/wp-cli/builds/raw/gh-pages/phar/wp-cli-nightly.phar > wp-cli.phar
 php wp-cli.phar --info
 ```
 

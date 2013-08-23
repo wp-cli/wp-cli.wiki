@@ -40,6 +40,14 @@ curl https://github.com/wp-cli/builds/raw/gh-pages/phar/wp-cli-nightly.phar > wp
 php wp-cli.phar --info
 ```
 
+To avoid having to write `php wp-cli.phar` each time, you can make the file executable and move it somewhere in your PATH:
+
+```
+chmod +x wp-cli.phar
+mv wp-cli.phar /usr/bin/wp
+wp --info
+```
+
 Using the Phar build is appropriate when you don't interact with WP-CLI directly.
 
 A good example would be using WP-CLI to set up a test environment on Travis CI.

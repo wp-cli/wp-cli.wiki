@@ -1,3 +1,5 @@
+## Extra options for Composer install
+
 ### Installing globally
 
 You can specify a custom install path for WP-CLI, like so:
@@ -31,37 +33,6 @@ cd ~/.wp-cli
 php composer.phar require wp-cli/wp-cli=dev-master
 ```
 
-### Installing via Phar
-
-Just download the Phar file and run it:
-
-```
-curl -L https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar > wp-cli.phar
-php wp-cli.phar --info
-```
-
-To avoid having to write `php wp-cli.phar` each time, you can make the file executable and move it somewhere in your PATH:
-
-```
-chmod +x wp-cli.phar
-mv wp-cli.phar /usr/bin/wp
-wp --info
-```
-
-Using the Phar build is appropriate when you don't interact with WP-CLI directly.
-
-A good example would be using WP-CLI to set up a test environment on Travis CI.
-
-### Installing via Git
-
-```bash
-git clone git://github.com/wp-cli/wp-cli.git
-cd wp-cli
-curl -sS https://getcomposer.org/installer | php
-php composer.phar install
-./bin/wp --info
-```
-
 ### Using a custom PHP binary
 
 In some cases, like for MAMP installs, you might not want to use the default PHP binary.
@@ -83,3 +54,34 @@ After you've done that, run `wp --info` to make sure it took.
 ### Installing on MediaTemple
 
 See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/
+
+## Installing via Phar
+
+Just download the Phar file and run it:
+
+```
+curl -L https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar > wp-cli.phar
+php wp-cli.phar --info
+```
+
+To avoid having to write `php wp-cli.phar` each time, you can make the file executable and move it somewhere in your PATH:
+
+```
+chmod +x wp-cli.phar
+mv wp-cli.phar /usr/bin/wp
+wp --info
+```
+
+Using the Phar build is appropriate when you don't interact with WP-CLI directly.
+
+A good example would be using WP-CLI to set up a test environment on Travis CI.
+
+## Installing via Git
+
+```bash
+git clone git://github.com/wp-cli/wp-cli.git
+cd wp-cli
+curl -sS https://getcomposer.org/installer | php
+php composer.phar install
+./bin/wp --info
+```

@@ -33,7 +33,7 @@ Assuming you have WP-CLI installed using the [instructions on wp-cli.org](http:/
 
 ```bash
 cd ~/.wp-cli
-composer require wp-cli=dev-master
+composer require wp-cli/wp-cli=dev-master
 ```
 
 2) Add the WP-CLI package index:

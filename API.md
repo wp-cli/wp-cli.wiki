@@ -5,7 +5,7 @@ Below are the list of utilities meant to be used by commands:
 ### Output
 
 * `WP_CLI::line( $msg )` - prints a line on STDOUT
-* `WP_CLI::print_value( $arg, $assoc_args = array(0 )` - prints a variable on STDOUT
+* `WP_CLI::print_value( $arg, $assoc_args = array() )` - prints a variable on STDOUT
 
 * `WP_CLI::log( $msg )` - logs an action (usually on STDERR)
 * `WP_CLI::success( $msg )` - prints a success message on STDOUT
@@ -15,7 +15,7 @@ Below are the list of utilities meant to be used by commands:
 ### Input
 
 * `WP_CLI::confirm( $msg )` - used for asking the user to confirm an action
-* `WP_CLI::read_value( $arg, $assoc_args = array(0 )` - reads a variable from STDIN
+* `WP_CLI::read_value( $arg, $assoc_args = array() )` - reads a variable from STDIN
 
 ### Execution
 

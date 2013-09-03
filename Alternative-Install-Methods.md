@@ -72,10 +72,6 @@ mv wp-cli.phar /usr/bin/wp
 wp --info
 ```
 
-Using the Phar build is appropriate when you don't interact with WP-CLI directly.
-
-A good example would be using WP-CLI to set up a test environment on Travis CI.
-
 ## Installing via Git
 
 ```bash

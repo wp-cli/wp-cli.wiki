@@ -18,10 +18,6 @@ Making a command is easy. Please read through this cookbook to get started.
 
 If you're a plugin author and you want to integrate with WP-CLI, we recommend you add the command directly to your existing plugin.
 
-### Scope
-
-Commands should always have a very specific scope, clearly reflected in the command's name. If you want to cover multiple aspects of WordPress or multiple plugins, please create separate commands.
-
 ## Loading
 
 Internal commands are loaded on-demand, from the `src/php/wp-cli/commands/` directory.

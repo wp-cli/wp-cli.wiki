@@ -71,13 +71,3 @@ chmod +x wp-cli.phar
 mv wp-cli.phar /usr/bin/wp
 wp --info
 ```
-
-## Installing via Git
-
-```bash
-git clone git://github.com/wp-cli/wp-cli.git
-cd wp-cli
-curl -sS https://getcomposer.org/installer | php
-php composer.phar install
-./bin/wp --info
-```

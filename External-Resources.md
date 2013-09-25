@@ -2,7 +2,6 @@
 
 * [scribu: A Command-Line Interface for WordPress](http://scribu.net/wordpress/a-command-line-interface-for-wordpress.html)
 * [A bit of bits: WP-CLI: WordPress Command Line Tools](http://madewithlove.be/abob/2011/12/wp-cli-wordpress-command-line-tools/)
-* [WPtuts+: Using wp-cli for Fun and Profit](http://wp.tutsplus.com/tutorials/using-wp-cli-for-fun-and-profit/)
 * [Mika Epstein: Command Line WP](http://halfelf.org/2012/command-line-wp/)
 * [Treehouse Blog: Tame WordPress from the Command Line with wp-cli](http://blog.teamtreehouse.com/tame-wordpress-from-the-command-line-with-wp-cli)
 * [Arnaud Sellenet: A Decent Wordpress Deploy Workflow](http://demental.info/blog/2013/04/09/a-decent-wordpress-deploy-workflow/)

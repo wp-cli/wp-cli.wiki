@@ -26,4 +26,8 @@ Below are the list of utilities meant to be used by commands.
 * `WP_CLI::launch( $command )` - launches an external process
 * `WP_CLI::run_command( $args, $assoc_args = array() )` - launches another WP-CLI command
 
+### Misc
+
+* `WP_CLI::set_logger( $logger )` - set the logger object to use
+
 Also, don't forget all the utilities provided by [php-cli-tools](https://github.com/jlogsdon/php-cli-tools/).

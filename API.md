@@ -1,4 +1,6 @@
-Below are the list of utilities meant to be used by commands:
+Below are the list of utilities meant to be used by commands.
+
+**Notice:** Functions not listed here are considered part of the private API. Use them at your own risk.
 
 * `WP_CLI::add_command( $name, $class, $args = array() )` - used for registering a command
 

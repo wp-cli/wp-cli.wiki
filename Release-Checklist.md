@@ -7,6 +7,7 @@ After tagging the release, create a stable [Phar build](https://github.com/wp-cl
 ```
 cd wp-cli-builds/phar
 cp wp-cli-nightly.phar wp-cli.phar
+md5 -q wp-cli.phar > wp-cli.phar.md5
 ```
 
 ### Updating the website

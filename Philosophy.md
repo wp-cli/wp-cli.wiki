@@ -6,6 +6,8 @@ One of the most useful ideas in UNIX was that of [pipelines](http://en.wikipedia
 
 WP-CLI commands should be composable, i.e. the output from one command should be easily pipe-able to another command.
 
+A corollary of this is that commands should be _orthogonal_, which means that there should be no overlapping functionality between commands. (`wp plugin install --activate` is an exception).
+
 ### Readability trumps number of keystrokes.
 
 Most of the commands in WP-CLI will be used non-interactively, so make the parameter names self-documenting.

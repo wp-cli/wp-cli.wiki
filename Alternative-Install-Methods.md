@@ -78,3 +78,5 @@ wp --info
 brew tap josegonzalez/homebrew-php
 brew install wp-cli
 ```
+
+Here's the [formula](https://github.com/josegonzalez/homebrew-php/blob/master/Formula/wp-cli.rb).

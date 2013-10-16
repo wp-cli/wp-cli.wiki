@@ -71,3 +71,10 @@ chmod +x wp-cli.phar
 mv wp-cli.phar /usr/bin/wp
 wp --info
 ```
+
+## Installing via Homebrew
+
+```
+brew tap josegonzalez/homebrew-php
+brew install wp-cli
+```

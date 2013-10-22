@@ -6,6 +6,7 @@ There are several advantages to distributing custom commands as community packag
 
 * available on all WordPress installs, as opposed to just where the plugin is activated
 * can [run early](https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook#when), before WordPress is loaded
+* better visibility (if they're submitted to the [package index](http://wp-cli.org/package-index/))
 
 ## Creating community packages
 

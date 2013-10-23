@@ -32,5 +32,6 @@ The following table is an alphabetical list of known commands defined in plugins
 | supportpress          | [SupportFlow](https://github.com/SupportFlow/supportflow)
 | thinkup               | [Thinkup Import WP CLI Commands](https://github.com/taras/wp-cli-thinkup-import)
 | total-cache           | [W3 Total Cache](http://wordpress.org/extend/plugins/w3-total-cache/)
+| nginx                 | [Nginx Cache Controller](http://wordpress.org/plugins/nginx-champuru/)
 
 If you implement a WP-CLI command in one of your plugins, please list it here.

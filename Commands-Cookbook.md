@@ -189,7 +189,7 @@ This is a special tag that tells WP-CLI when to execute the command. As of WP-CL
 @when before_wp_load
 ```
 
-It has no effect if the command using it is defined in a plugin.
+It has no effect if the command using it is loaded from a plugin or a theme, because by that time WordPress itself will have already been loaded.
 
 ### Arguments
 

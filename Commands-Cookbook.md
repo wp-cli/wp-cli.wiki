@@ -20,9 +20,17 @@ If you're a plugin author and you want to integrate with WP-CLI, we recommend yo
 
 ## Loading
 
-Internal commands are loaded on-demand, from the `php/commands/` directory.
+Bundled commands are loaded automatically, from the `php/commands/` directory.
 
-Third-party commands can either be loaded manually from the main plugin file:
+Third-party commands can be loaded in a variety of ways:
+
+A) by using the `--require` parameter to load the file where the command class is defined:
+
+```
+wp --require=my-command.php my-command
+```
+
+B) by requiring the command file from inside an active plugin or theme:
 
 ```php
 <?php
@@ -33,7 +41,13 @@ if ( defined('WP_CLI') && WP_CLI ) {
 }
 ```
 
-or, for [[community packages]], from the `composer.json` file.
+C) for [[community packages]], by editing the `composer.json` file:
+
+```json
+        "autoload": {
+                "files": [ "my-command.php" ]
+        }
+```
 
 ## Anatomy
 

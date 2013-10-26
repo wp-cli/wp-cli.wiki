@@ -20,7 +20,7 @@ If you're a plugin author and you want to integrate with WP-CLI, we recommend yo
 
 ## Loading
 
-Internal commands are loaded on-demand, from the `src/php/wp-cli/commands/` directory.
+Internal commands are loaded on-demand, from the `php/commands/` directory.
 
 Third-party commands can either be loaded manually from the main plugin file:
 

@@ -1,10 +1,5 @@
 Making a command is easy. Please read through this cookbook to get started.
 
-## Terminology
-
-* **Command** = top level command. Examples: `wp post`, `wp plugin`.
-* **Sub-command** = child command. Examples: `wp post generate`, `wp plugin status`.
-
 ## Command types
 
 **Internal commands**:

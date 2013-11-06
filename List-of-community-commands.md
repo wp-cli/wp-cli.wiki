@@ -22,6 +22,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | dreamobjects          | [DreamObjects](http://wordpress.org/extend/plugins/dreamobjects/)
 | google-sitemap        | [Google Sitemap Generator CLI](https://github.com/wp-cli/google-sitemap-generator-cli)
 | jekyll-export         | [WordPress to Jekyll Exporter](https://github.com/benbalter/wordpress-to-jekyll-exporter/)
+| jetpack               | [Jetpack by WordPress.com](http://wordpress.org/plugins/jetpack/) -- as of v2.6
 | liveblog              | [Liveblog](http://wordpress.org/plugins/liveblog/)
 | migrate               | [WP Migrate DB CLI Interface](https://github.com/duncanjbrown/WP-CLI-Migrate/)
 | p2-by-email           | [P2 By Email](https://github.com/humanmade/P2-By-Email)

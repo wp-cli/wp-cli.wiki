@@ -108,7 +108,7 @@ It's the middle part in the PHPDoc:
 	 *     wp example hello Newman
 ```
 
-It's displayed when calling `wp help hello`.
+It's displayed when calling `wp help example hello`.
 
 The syntax is [Markdown Extra](http://michelf.ca/projects/php-markdown/extra/).
 

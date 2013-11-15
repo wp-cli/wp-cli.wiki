@@ -67,7 +67,7 @@ class Example_Command extends WP_CLI_Command {
 	 * 
 	 * ## EXAMPLES
 	 * 
-	 *     wp hello Newman
+	 *     wp example hello Newman
 	 *
 	 * @synopsis <name>
 	 */
@@ -105,7 +105,7 @@ It's the middle part in the PHPDoc:
 	 * 
 	 * ## EXAMPLES
 	 * 
-	 *     wp hello Newman
+	 *     wp example hello Newman
 ```
 
 It's displayed when calling `wp help hello`.

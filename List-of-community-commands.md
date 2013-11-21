@@ -12,6 +12,7 @@ The following table is an alphabetical list of known commands defined in plugins
 |:----------------------|:---------------------------------------------------------------
 | acf                   | [Advanced Custom Fields wp-cli](https://github.com/hoppinger/advanced-custom-fields-wpcli)
 | backup                | [BackUpWordPress](http://wordpress.org/extend/plugins/backupwordpress/)
+| backupbuddy           | [BackupBuddy](http://getbackupbuddy.com/) -- as of v4.2
 | backwpup              | [BackWPup](https://marketpress.de/product/backwpup-pro/)
 | camptix               | [CampTix](https://github.com/Automattic/camptix)
 | co-authors-plus       | [Co-Authors Plus](https://github.com/automattic/co-authors-plus)

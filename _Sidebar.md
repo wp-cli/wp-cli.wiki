@@ -4,6 +4,7 @@ Guides:
 * [[Alternative Install Methods]]
 * [[Commands Cookbook]]
 * [[Frequently Asked Questions|FAQ]]
+* [[Plugin Unit Tests]]
 * [[External Resources]]
 
 References:

@@ -17,7 +17,9 @@ So, let's get started:
 wp scaffold plugin-tests my-plugin
 ```
 
-3) Initialize the testing environment:
+This command will generate all the files needed for running tests, including a `.travis.yml` file. If you host your plugin on Github and enable [Travis CI](http://about.travis-ci.org), the tests will be run automatically after every commit you make to the plugin.
+
+3) Initialize the testing environment locally:
 
 ```bash
 cd $(wp plugin path --dir my-plugin)

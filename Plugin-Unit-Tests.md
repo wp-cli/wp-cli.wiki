@@ -11,7 +11,7 @@ So, let's get started:
 
 1) [Install PHPUnit](https://github.com/sebastianbergmann/phpunit#installation).
 
-2) Generate the plugin tests:
+2) Generate the plugin test files:
 
 ```bash
 wp scaffold plugin-tests my-plugin

@@ -21,6 +21,8 @@ This command will generate all the files needed for running tests, including a `
 
 3) Initialize the testing environment locally:
 
+(you'll need to already have `svn` and `wget` available)
+
 ```bash
 cd $(wp plugin path --dir my-plugin)
 bash bin/install-wp-tests.sh wordpress_test root '' localhost latest

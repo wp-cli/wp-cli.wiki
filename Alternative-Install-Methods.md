@@ -60,7 +60,7 @@ See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/
 Just download the Phar file and run it:
 
 ```
-curl -L https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar > wp-cli.phar
+curl -L 'https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar' > wp-cli.phar
 php wp-cli.phar --info
 ```
 

@@ -72,6 +72,16 @@ mv wp-cli.phar /usr/bin/wp
 wp --info
 ```
 
+## Installing on Windows via Composer
+
+Needs `php` and `composer` (or `php composer.phar`)  set up as console commands.
+
+```
+composer create-project wp-cli/wp-cli --no-dev
+```
+
+Then run `wp-cli/bin/wp.bat` or add `wp-cli/bin` folder to `PATH` for global `wp` command.
+
 ## Installing via Homebrew
 
 ```

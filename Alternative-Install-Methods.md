@@ -59,14 +59,14 @@ See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/
 
 Just download the Phar file and run it:
 
-```
+```bash
 curl -L 'https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar' > wp-cli.phar
 php wp-cli.phar --info
 ```
 
 To avoid having to write `php wp-cli.phar` each time, you can make the file executable and move it somewhere in your PATH:
 
-```
+```bash
 chmod +x wp-cli.phar
 mv wp-cli.phar /usr/bin/wp
 wp --info
@@ -76,7 +76,7 @@ wp --info
 
 Needs `php` and `composer` (or `php composer.phar`)  set up as console commands.
 
-```
+```bash
 composer create-project wp-cli/wp-cli --no-dev
 ```
 
@@ -84,7 +84,7 @@ Then run `wp-cli/bin/wp.bat` or add `wp-cli/bin` folder to `PATH` for global `wp
 
 ## Installing via Homebrew
 
-```
+```bash
 brew tap josegonzalez/homebrew-php
 brew install wp-cli
 ```

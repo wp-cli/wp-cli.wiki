@@ -14,6 +14,12 @@ md5 -q wp-cli.phar > wp-cli.phar.md5
 
 See https://github.com/wp-cli/wp-cli.github.com#readme
 
+### Updating the contributor list
+
+Use `./utils/contrib-list` to see new contributors. Update the `.mailmap` file so that the names match their github handles.
+
+When done, use `sort .mailmap -f -o .mailmap`.
+
 ### Writing the release post
 
-Use `./utils/contrib-list -l` to generate the list of contributors. Update the `.mailmap` file if necessary (the names should match their github handles).
+Use `./utils/contrib-list -l` to generate the list of contributors.

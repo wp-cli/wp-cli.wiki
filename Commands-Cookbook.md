@@ -48,6 +48,8 @@ C) for [[community packages]], by editing the `composer.json` file:
 
 Each command has its own class; the public methods of that class are its subcommands.
 
+Alternatively, if you define an `__invoke()` method, the command will have no subcommands and will instead use `__invoke()` for the main command.
+
 A typical WP-CLI class looks like this:
 
 ```php

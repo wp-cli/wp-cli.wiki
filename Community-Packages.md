@@ -24,8 +24,6 @@ This tells Composer which file to load.
 
 Existing packages are listed here: http://wp-cli.org/package-index/
 
-To add a package to the index, see https://github.com/wp-cli/package-index#readme
-
 ## Installing community packages manually
 
 Assuming you have WP-CLI installed using the [instructions on wp-cli.org](http://wp-cli.org#install), you can do this:

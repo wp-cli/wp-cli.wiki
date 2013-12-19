@@ -2,7 +2,7 @@ Anyone can write their own WP-CLI command and many people have already done so.
 
 ### Commands defined in packages
 
-See http://wp-cli.org/package-index/ and [[Community Packages]].
+See the [WP-CLI Package Index](http://wp-cli.org/package-index/) and [[Community Packages]].
 
 ### Commands defined in plugins
 

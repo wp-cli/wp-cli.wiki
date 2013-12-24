@@ -24,32 +24,48 @@ This tells Composer which file to load.
 
 Existing packages are listed here: http://wp-cli.org/package-index/
 
-## Installing community packages manually
+## Setting up the package index
 
-Assuming you have WP-CLI installed using the [instructions on wp-cli.org](http://wp-cli.org#install), you can do this:
+1) Go to the directory where you want the packages to be installed. For example:
 
-1) Go to the directory containing the root `composer.json` file and update to the latest dev version (currently 0.11-alpha2):
-
-```bash
+```
+mkdir -p ~/.wp-cli
 cd ~/.wp-cli
-composer require wp-cli/wp-cli=dev-master
 ```
 
-2) Add the WP-CLI package index:
+2) Install Composer, if you don't have it already:
+
+```
+curl -sS https://getcomposer.org/installer | php
+```
+
+3) Create a `composer.json` file, if you don't have one already:
+
+```
+php composer.phar init --stability dev --no-interaction
+php composer.phar config bin-dir bin
+php composer.phar config vendor-dir vendor
+```
+
+4) Add the WP-CLI package index:
 
 ```bash
-composer config repositories.wp-cli composer http://wp-cli.org/package-index/
+php composer.phar config repositories.wp-cli composer http://wp-cli.org/package-index/
 ```
 
-3) Install the package:
+5) Create a `config.yml` file, if you don't already have it, and add these lines to it:
+
+```
+require:
+  vendor/autoload.php
+```
+
+That's the magic that makes WP-CLI load the files installed via Composer.
+
+## Installing a package
+
+And now it's time for the payoff: installing a package with a single command:
 
 ```bash
-composer require danielbachhuber/wp-cli-stat-command=dev-master
+php composer.phar require danielbachhuber/wp-cli-stat-command=dev-master
 ```
-
-## Package manager (`wp package` command)
-
-To make it easier to discover and install community packages, Daniel Bachhuber proposed an [initial implementation][1] (git-based) of a package manager for WP-CLI. After a planning period, we came up with a [document][2] that describes how all this will work (basically, it will be a wrapper around Composer).
-
-[1]: https://github.com/wp-cli/wp-cli/pull/424
-[2]: https://docs.google.com/document/d/1OIBHdmZ2tttbTZT1yjbnju5U3Am8zQQrl4yHR7o-gKQ/

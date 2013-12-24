@@ -28,20 +28,20 @@ Existing packages are listed here: http://wp-cli.org/package-index/
 
 1) Go to the directory where you want the packages to be installed. For example:
 
-```
+```bash
 mkdir -p ~/.wp-cli
 cd ~/.wp-cli
 ```
 
 2) Install Composer, if you don't have it already:
 
-```
+```bash
 curl -sS 'https://getcomposer.org/installer' | php
 ```
 
 3) Create a `composer.json` file, if you don't have one already:
 
-```
+```bash
 php composer.phar init --stability dev --no-interaction
 php composer.phar config bin-dir bin
 php composer.phar config vendor-dir vendor

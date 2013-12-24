@@ -57,19 +57,11 @@ See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/
 
 ## Installing via Phar
 
-Just download the Phar file and run it:
+This methods installs the latest development version (also called a "nightly"):
 
 ```bash
 curl -L 'https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar' > wp-cli.phar
 php wp-cli.phar --info
-```
-
-To avoid having to write `php wp-cli.phar` each time, you can make the file executable and move it somewhere in your PATH:
-
-```bash
-chmod +x wp-cli.phar
-mv wp-cli.phar /usr/bin/wp
-wp --info
 ```
 
 ## Installing on Windows via Composer

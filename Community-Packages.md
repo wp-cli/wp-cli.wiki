@@ -57,7 +57,7 @@ php composer.phar config repositories.wp-cli composer 'http://wp-cli.org/package
 
 ```yaml
 require:
-  vendor/autoload.php
+  - vendor/autoload.php
 ```
 
 That's the magic that makes WP-CLI load the files installed via Composer.

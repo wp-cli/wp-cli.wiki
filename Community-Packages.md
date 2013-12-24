@@ -36,7 +36,7 @@ cd ~/.wp-cli
 2) Install Composer, if you don't have it already:
 
 ```
-curl -sS https://getcomposer.org/installer | php
+curl -sS 'https://getcomposer.org/installer' | php
 ```
 
 3) Create a `composer.json` file, if you don't have one already:
@@ -50,12 +50,12 @@ php composer.phar config vendor-dir vendor
 4) Add the WP-CLI package index:
 
 ```bash
-php composer.phar config repositories.wp-cli composer http://wp-cli.org/package-index/
+php composer.phar config repositories.wp-cli composer 'http://wp-cli.org/package-index/'
 ```
 
 5) Create a `config.yml` file, if you don't already have it, and add these lines to it:
 
-```
+```yaml
 require:
   vendor/autoload.php
 ```

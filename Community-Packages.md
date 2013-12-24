@@ -70,6 +70,8 @@ require:
 
 That's the magic that makes WP-CLI load the files installed via Composer.
 
+Here's also a [script](https://gist.github.com/scribu/8107318) that performs the same steps.
+
 ## Installing a package
 
 And now it's time for the payoff: installing a package with a single command:

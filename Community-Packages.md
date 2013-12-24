@@ -8,30 +8,6 @@ There are several advantages to distributing custom commands as community packag
 * can [run early](https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook#when), before WordPress is loaded
 * better visibility (if they're submitted to the [package index](http://wp-cli.org/package-index/))
 
-## Creating community packages
-
-All you need to do is create a `composer.json` file. Example: https://github.com/wp-cli/server-command/blob/master/composer.json
-
-Note the `autoload` part:
-
-```
-  "autoload": {
-    "files": [ "command.php" ]
-  }
-```
-
-This tells Composer which file to load.
-
-Existing packages are listed here: http://wp-cli.org/package-index/
-
-## Adding your package to the index
-
-1. Go to the [repositories.txt](http://github.com/wp-cli/package-index/blob/master/repositories.txt) file and press the "Edit" button.
-2. Add your package's repository URL to the file.
-3. Write a short summary for the change and click "Propose File Change".
-
-The Github UI will take care of forking and opening a pull request for you.
-
 ## Setting up the package index
 
 1) Go to the directory where you want the packages to be installed. For example:
@@ -79,3 +55,27 @@ And now it's time for the payoff: installing a package with a single command:
 ```bash
 php composer.phar require danielbachhuber/wp-cli-stat-command=dev-master
 ```
+
+## Creating community packages
+
+All you need to do is create a `composer.json` file. Example: https://github.com/wp-cli/server-command/blob/master/composer.json
+
+Note the `autoload` part:
+
+```
+  "autoload": {
+    "files": [ "command.php" ]
+  }
+```
+
+This tells Composer which file to load.
+
+Existing packages are listed here: http://wp-cli.org/package-index/
+
+## Adding your package to the index
+
+1. Go to the [repositories.txt](http://github.com/wp-cli/package-index/blob/master/repositories.txt) file and press the "Edit" button.
+2. Add your package's repository URL to the file.
+3. Write a short summary for the change and click "Propose File Change".
+
+The Github UI will take care of forking and opening a pull request for you.

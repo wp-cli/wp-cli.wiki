@@ -1,4 +1,4 @@
-## Installing via Phar
+## Installing nightly via Phar
 
 This methods installs the latest development version (also called a "nightly"):
 

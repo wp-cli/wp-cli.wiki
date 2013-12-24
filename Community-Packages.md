@@ -8,6 +8,38 @@ There are several advantages to distributing custom commands as community packag
 * can [run early](https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook#when), before WordPress is loaded
 * better visibility (if they're submitted to the [package index](http://wp-cli.org/package-index/))
 
+## Installing a package (without Composer)
+
+To install a package, you can just download it or clone it.
+
+Here's an example for the [wp server](https://github.com/wp-cli/server-command) command:
+
+```
+cd ~/.wp-cli
+mkdir commands
+git clone https://github.com/wp-cli/server-command.git commands/server
+```
+
+The last step is to create or edit the `config.yml` file so that it looks like this:
+
+```
+require:
+  - commands/server/command.php
+```
+
+And that's it. You should now be able to run `wp server`.
+
+If you want to add another command, you would again have to download it and edit `config.yml`:
+
+
+```
+require:
+  - commands/server/command.php
+  - commands/some-other/command.php
+```
+
+A fancier way to handle this is by using Composer, which is described below.
+
 ## Setting up the package index
 
 1) Go to the directory where you want the packages to be installed. For example:

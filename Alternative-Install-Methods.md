@@ -1,4 +1,38 @@
-## Extra options for Composer install
+## Installing via Phar
+
+This methods installs the latest development version (also called a "nightly"):
+
+```bash
+curl -L 'https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar' > wp-cli.phar
+php wp-cli.phar --info
+```
+
+## Installing on Windows via Composer
+
+Needs `php` and `composer` (or `php composer.phar`)  set up as console commands.
+
+```bash
+composer create-project wp-cli/wp-cli --no-dev
+```
+
+Then run `wp-cli/bin/wp.bat` or add `wp-cli/bin` folder to `PATH` for global `wp` command.
+
+## Installing via Homebrew
+
+```bash
+brew tap josegonzalez/homebrew-php
+brew install wp-cli
+```
+
+Here's the [formula](https://github.com/josegonzalez/homebrew-php/blob/master/Formula/wp-cli.rb).
+
+## Installing as a Composer dependency (deprecated)
+
+Just run:
+
+```bash
+curl http://wp-cli.org/installer.sh | bash
+```
 
 ### Installing globally
 
@@ -51,34 +85,6 @@ source ~/.bash_profile
 
 After you've done that, run `wp --info` to make sure it took.
 
-### Installing on MediaTemple
+## Installing on MediaTemple
 
 See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/
-
-## Installing via Phar
-
-This methods installs the latest development version (also called a "nightly"):
-
-```bash
-curl -L 'https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar' > wp-cli.phar
-php wp-cli.phar --info
-```
-
-## Installing on Windows via Composer
-
-Needs `php` and `composer` (or `php composer.phar`)  set up as console commands.
-
-```bash
-composer create-project wp-cli/wp-cli --no-dev
-```
-
-Then run `wp-cli/bin/wp.bat` or add `wp-cli/bin` folder to `PATH` for global `wp` command.
-
-## Installing via Homebrew
-
-```bash
-brew tap josegonzalez/homebrew-php
-brew install wp-cli
-```
-
-Here's the [formula](https://github.com/josegonzalez/homebrew-php/blob/master/Formula/wp-cli.rb).

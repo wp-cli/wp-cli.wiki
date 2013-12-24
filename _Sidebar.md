@@ -11,6 +11,7 @@ References:
 * [Configuration options](http://wp-cli.org/config/)
 * [Built-in commands](http://wp-cli.org/commands/)
 * [[Community commands|List of community commands]]
+* [[Community packages|Community Packages]]
 * [[Tools that use wp-cli|List of tools that use wp-cli]]
 * [[API]]
 

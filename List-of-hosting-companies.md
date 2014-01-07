@@ -1,4 +1,4 @@
-The following is a list of hosting companies that have WP-CLI installed by default for their customers, (i.e. they can SSH into their server and the `wp` command is already available).
+The following is a list of hosting companies that have WP-CLI installed by default for their customers, i.e. when they first SSH into their server, the `wp` command is already available.
 
 In alphabetical order:
 

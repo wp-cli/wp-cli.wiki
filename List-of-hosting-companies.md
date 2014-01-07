@@ -2,6 +2,7 @@ The following is a list of hosting companies that have WP-CLI installed by defau
 
 In alphabetical order:
 
+* [Bluehost](http://www.bluehost.com/)
 * [Dreamhost](http://dreamhost.com)
 * [Synthesis](http://websynthesis.com/)
 * [SiteGround](http://www.siteground.com/)

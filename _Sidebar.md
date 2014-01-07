@@ -25,3 +25,4 @@ Misc:
 
 * [[Github Issue Labels]]
 * [[Similar Projects]]
+* [[List of hosting companies]]

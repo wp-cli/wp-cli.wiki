@@ -5,6 +5,7 @@ In alphabetical order:
 * [Amimoto](http://megumi-cloud.com/)
 * [Bluehost](http://www.bluehost.com/)
 * [Dreamhost](http://dreamhost.com)
+* [Media Temple](http://mediatemple.net)
 * [SiteGround](http://www.siteground.com/)
 * [Synthesis](http://websynthesis.com/)
 * [TVC.Net](http://TVC.Net/)

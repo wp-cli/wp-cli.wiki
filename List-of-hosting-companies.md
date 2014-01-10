@@ -2,9 +2,10 @@ The following is a list of hosting companies that have WP-CLI installed by defau
 
 In alphabetical order:
 
+* [Amimoto](http://megumi-cloud.com/)
 * [Bluehost](http://www.bluehost.com/)
 * [Dreamhost](http://dreamhost.com)
-* [Synthesis](http://websynthesis.com/)
 * [SiteGround](http://www.siteground.com/)
+* [Synthesis](http://websynthesis.com/)
+* [TVC.Net](http://TVC.Net/)
 * [WordPress.com VIP](http://vip.wordpress.com/)
-* [Amimoto](http://megumi-cloud.com/)

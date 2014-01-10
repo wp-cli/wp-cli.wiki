@@ -7,3 +7,4 @@ In alphabetical order:
 * [Synthesis](http://websynthesis.com/)
 * [SiteGround](http://www.siteground.com/)
 * [WordPress.com VIP](http://vip.wordpress.com/)
+* [Amimoto](http://megumi-cloud.com/)

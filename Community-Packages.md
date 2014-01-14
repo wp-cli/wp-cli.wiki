@@ -102,9 +102,17 @@ Note the `autoload` part:
 
 This tells Composer which file to load.
 
-Existing packages are listed here: http://wp-cli.org/package-index/
+At the top of the `command.php` file, you should check if WP-CLI is being run:
+
+```php
+if ( !defined( 'WP_CLI' ) ) return;
+```
+
+This prevents fatal errors when the Composer `autoload.php` file is used by other scripts.
 
 ## Adding your package to the index
+
+Existing packages are listed here: http://wp-cli.org/package-index/
 
 1. Go to the [repositories.txt](http://github.com/wp-cli/package-index/blob/master/repositories.txt) file and press the "Edit" button.
 2. Add your package's repository URL to the file.

@@ -14,7 +14,6 @@ References:
 * [[Community packages|Community Packages]]
 * [[Tools that use wp-cli|List of tools that use wp-cli]]
 * [[API]]
-* [[Example Command Lines]]
 
 Contributing:
 * [[Philosophy]]

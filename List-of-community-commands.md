@@ -22,6 +22,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | developer             | [Developer](http://wordpress.org/plugins/developer/)
 | dreamobjects          | [DreamObjects](http://wordpress.org/extend/plugins/dreamobjects/)
 | google-sitemap        | [Google Sitemap Generator CLI](https://github.com/wp-cli/google-sitemap-generator-cli)
+| image-gen             | [Image Gen](https://github.com/trepmal/image-gen/)
 | jekyll-export         | [WordPress to Jekyll Exporter](https://github.com/benbalter/wordpress-to-jekyll-exporter/)
 | jetpack               | [Jetpack by WordPress.com](http://wordpress.org/plugins/jetpack/) -- as of v2.6
 | liveblog              | [Liveblog](http://wordpress.org/plugins/liveblog/)
@@ -29,6 +30,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | p2-by-email           | [P2 By Email](https://github.com/humanmade/P2-By-Email)
 | p2-resolved-posts     | [P2 Resolved Posts](http://wordpress.org/plugins/p2-resolved-posts/)
 | p2p                   | [Posts 2 Posts](http://wordpress.org/plugins/posts-to-posts/)
+| post-gen              | [Post Gen](https://github.com/trepmal/post-gen/)
 | safe-redirect-manager | [Safe Redirect Manager](https://github.com/tlovett1/Safe-Redirect-Manager)
 | scheduled-unsticky    | [Scheduled Unsticky](http://wordpress.org/plugins/scheduled-unsticky/)
 | super-cache           | [WP Super Cache CLI](https://github.com/wp-cli/wp-super-cache-cli)

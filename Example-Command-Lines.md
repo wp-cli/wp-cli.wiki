@@ -36,8 +36,9 @@ If you have WordPress already installed in the current folder:
 
 #### Delete All Posts, Pages and Post-Types
 
-    wp post delete $(wp post list --format=ids)
+    wp post list --field=ID | xargs wp post delete
 
 and for a specific site in a Sub-domain Network Install:
 
-    wp post delete $(wp post list --format=ids) --url=sub.domain.com
+    WP='wp --url=sub.domain.com'
+    $WP post list | xargs $WP post delete

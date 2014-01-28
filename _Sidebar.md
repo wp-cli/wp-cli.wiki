@@ -6,6 +6,7 @@ Guides:
 * [[Frequently Asked Questions|FAQ]]
 * [[Plugin Unit Tests]]
 * [[External Resources]]
+* [[Example Usage]]
 
 References:
 * [Configuration options](http://wp-cli.org/config/)

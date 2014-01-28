@@ -1,6 +1,6 @@
 This page contains examples of some common command line uses.
 
-#### Get Basic Info on WP-CLI install
+#### Get basic info on WP-CLI install
 
     wp --info
 
@@ -22,7 +22,7 @@ If you have WordPress already installed in the current folder:
 
     wp core download --force
 
-#### Create Export Files from Sub-domain Network Install to Current Directory
+#### Create export files from site in a multisite install to current directory
 
     wp export --url=sub.domain.com
 
@@ -30,15 +30,15 @@ If you have WordPress already installed in the current folder:
 
     wp import domain.wordpress.2014-01-01.xml --authors=create --skip="image_resize" --url=sub.domain.com
 
-#### Regenerate all Thumb-nails for Specific Site in a Sub-domain Network Install
+#### Regenerate all thumbnails for a specific site in a multisite install
 
     wp media regenerate --url=sub.domain.com --yes
 
-#### Delete All Posts, Pages and Post-Types
+#### Delete all pages
 
-    wp post list --field=ID | xargs wp post delete
+    wp post list --post_type=page --field=ID | xargs wp post delete
 
-and for a specific site in a Sub-domain Network Install:
+and for a specific site in a multisite install:
 
     WP='wp --url=sub.domain.com'
-    $WP post list | xargs $WP post delete
+    $WP post list --post_type=page --field=ID | xargs $WP post delete

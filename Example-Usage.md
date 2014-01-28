@@ -14,7 +14,7 @@ Gives you basic info on the WP-CLI install, including PHP binary location, versi
     WP-CLI project config:
     WP-CLI version: 0.13.0
 
-#### Download Latest [en_US] Version of WordPress into the Current Folder
+#### Download latest [en_US] version of WordPress into the current folder
 
     wp core download
 
@@ -22,11 +22,11 @@ If you have WordPress already installed in the current folder:
 
     wp core download --force
 
-#### Create export files from site in a multisite install to current directory
+#### Create WXR export files from site in a multisite install to current directory
 
     wp export --url=sub.domain.com
 
-#### Import Export File from Current Directory into a Specific Site in a Sub-domain Network Install, Create Authors, Skip Image Resize
+#### Import WXR file from current directory into a specific site in a multisite install, create authors and skip image resize
 
     wp import domain.wordpress.2014-01-01.xml --authors=create --skip="image_resize" --url=sub.domain.com
 

@@ -12,7 +12,7 @@ Gives you basic info on the WP-CLI install, including PHP binary location, versi
     WP-CLI root dir:        phar://wp-cli.phar
     WP-CLI global config:   /root/.wp-cli/config.yml
     WP-CLI project config:
-    WP-CLI version: 0.13.0'
+    WP-CLI version: 0.13.0
 
 #### Download Latest [en_US] Version of WordPress into the Current Folder
 

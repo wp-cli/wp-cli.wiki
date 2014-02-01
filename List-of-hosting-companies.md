@@ -6,6 +6,7 @@ In alphabetical order:
 * [Bluehost](http://www.bluehost.com/)
 * [Dreamhost](http://dreamhost.com)
 * [Media Temple](http://mediatemple.net)
+* [NearlyFreeSpeech.NET](https://www.nearlyfreespeech.net/)
 * [SiteGround](http://www.siteground.com/)
 * [Synthesis](http://websynthesis.com/)
 * [TVC.Net](http://TVC.Net/)

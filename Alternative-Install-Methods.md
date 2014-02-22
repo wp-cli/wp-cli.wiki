@@ -23,8 +23,11 @@ Then run `wp-cli/bin/wp.bat` or add `wp-cli/bin` folder to `PATH` for global `wp
 brew tap josegonzalez/homebrew-php
 brew install wp-cli
 ```
-
 Here's the [formula](https://github.com/josegonzalez/homebrew-php/blob/master/Formula/wp-cli.rb).
+
+## Installing via .deb package
+
+On Ubuntu, just download and open one of the .deb packages: <https://github.com/wp-cli/builds/tree/gh-pages/deb>
 
 ## Installing as a Composer dependency (deprecated)
 

@@ -12,8 +12,9 @@ The following table is an alphabetical list of known commands defined in plugins
 |:----------------------|:---------------------------------------------------------------
 | acf                   | [Advanced Custom Fields wp-cli](https://github.com/hoppinger/advanced-custom-fields-wpcli)
 | backup                | [BackUpWordPress](http://wordpress.org/extend/plugins/backupwordpress/)
-| backupbuddy           | [BackupBuddy](http://getbackupbuddy.com/) -- as of v4.2
+| backupbuddy           | [BackupBuddy](http://getbackupbuddy.com/)
 | backwpup              | [BackWPup](https://marketpress.de/product/backwpup-pro/)
+| blog-dupe             | [blog-duplicator](https://github.com/trepmal/blog-duplicator)
 | camptix               | [CampTix](https://github.com/Automattic/camptix)
 | co-authors-plus       | [Co-Authors Plus](https://github.com/automattic/co-authors-plus)
 | composer              | [Composer](http://wordpress.org/plugins/composer)
@@ -24,13 +25,14 @@ The following table is an alphabetical list of known commands defined in plugins
 | google-sitemap        | [Google Sitemap Generator CLI](https://github.com/wp-cli/google-sitemap-generator-cli)
 | image-gen             | [Image Gen](https://github.com/trepmal/image-gen/)
 | jekyll-export         | [WordPress to Jekyll Exporter](https://github.com/benbalter/wordpress-to-jekyll-exporter/)
-| jetpack               | [Jetpack by WordPress.com](http://wordpress.org/plugins/jetpack/) -- as of v2.6
+| jetpack               | [Jetpack by WordPress.com](http://wordpress.org/plugins/jetpack/)
 | liveblog              | [Liveblog](http://wordpress.org/plugins/liveblog/)
 | migrate               | [WP Migrate DB CLI Interface](https://github.com/duncanjbrown/WP-CLI-Migrate/)
 | p2-by-email           | [P2 By Email](https://github.com/humanmade/P2-By-Email)
 | p2-resolved-posts     | [P2 Resolved Posts](http://wordpress.org/plugins/p2-resolved-posts/)
 | p2p                   | [Posts 2 Posts](http://wordpress.org/plugins/posts-to-posts/)
 | post-gen              | [Post Gen](https://github.com/trepmal/post-gen/)
+| revisions             | [wp-revisions-cli](https://github.com/trepmal/wp-revisions-cli/)
 | safe-redirect-manager | [Safe Redirect Manager](https://github.com/tlovett1/Safe-Redirect-Manager)
 | scheduled-unsticky    | [Scheduled Unsticky](http://wordpress.org/plugins/scheduled-unsticky/)
 | super-cache           | [WP Super Cache CLI](https://github.com/wp-cli/wp-super-cache-cli)

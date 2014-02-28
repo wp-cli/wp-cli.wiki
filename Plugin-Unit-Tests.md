@@ -1,5 +1,3 @@
-(Requires **WP-CLI 0.13-alpha3**)
-
 This guide will demonstrate how to:
 
 * set up unit tests for an existing plugin, using WP-CLI

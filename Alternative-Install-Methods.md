@@ -1,11 +1,10 @@
 ## Installing nightly via Phar
 
-This methods installs the latest development version (also called a "nightly"):
+The "nightly" is the bleeding-edge version of WP-CLI, built straight from the [master branch](https://github.com/wp-cli/wp-cli/commits/master).
 
-```bash
-curl -L 'https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar' > wp-cli.phar
-php wp-cli.phar --info
-```
+Just follow the normal [installation instructions](http://wp-cli.org/#install), except change the URL to the Phar file:
+
+<https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar>
 
 ## Installing on Windows via Composer
 

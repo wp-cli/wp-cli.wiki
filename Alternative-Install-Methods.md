@@ -2,7 +2,7 @@
 
 The "nightly" is the bleeding-edge version of WP-CLI, built straight from the [master branch](https://github.com/wp-cli/wp-cli/commits/master).
 
-Just follow the normal [installation instructions](http://wp-cli.org/#install), except change the URL to the Phar file:
+Just follow the normal [installation instructions](http://wp-cli.org/#install), except change the URL to the phar file:
 
 <https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar>
 

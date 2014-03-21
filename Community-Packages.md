@@ -100,15 +100,27 @@ Note the `autoload` part:
   }
 ```
 
-This tells Composer which file to load.
-
-At the top of the `command.php` file, you should check if WP-CLI is being run:
+This tells Composer which file to load. Here's how that `command.php` file should look:
 
 ```php
 if ( !defined( 'WP_CLI' ) ) return;
+
+class My_Command extends WP_CLI_Command {
+
+    ...
+
+}
+
+WP_CLI::add_command( 'my-command', 'My_Command' );
 ```
 
-This prevents fatal errors when the Composer `autoload.php` file is used by other scripts.
+**Note:** WordPress is loaded after your command, so don't call any of its functions immediately in the file.
+
+An easy way to test if your command is loaded properly is by using the `--require` global parameter, like so:
+
+```
+wp --require=command.php my-command
+```
 
 ## Adding your package to the index
 

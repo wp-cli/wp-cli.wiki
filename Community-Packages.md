@@ -114,7 +114,7 @@ class My_Command extends WP_CLI_Command {
 WP_CLI::add_command( 'my-command', 'My_Command' );
 ```
 
-**Note:** WordPress is loaded after your command, so don't call any of its functions immediately in the file.
+**Note:** WordPress is loaded after your command, so don't call any of its functions (such as `add_action`) immediately in the file.
 
 An easy way to test if your command is loaded properly is by using the `--require` global parameter, like so:
 

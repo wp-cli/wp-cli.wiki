@@ -4,7 +4,7 @@ The following is a list of projects that have WP-CLI as a dependency. Also see [
 
 * [Chef WP-CLI](https://github.com/francescolaffi/chef-wp-cli) - WP provisioning using Chef
 * [Puppet WP-CLI](https://github.com/rmccue/puppet-wp) - WP provisioning using Puppet
-* [wpcli gem](https://github.com/hasanen/wpcli) - rum WP-CLI commands from Ruby
+* [wpcli gem](https://github.com/hasanen/wpcli) - run WP-CLI commands from Ruby
 
 ### Development tools
 

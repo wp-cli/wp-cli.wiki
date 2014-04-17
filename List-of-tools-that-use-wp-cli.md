@@ -6,6 +6,11 @@ The following is a list of projects that have WP-CLI as a dependency. Also see [
 * [Puppet WP-CLI](https://github.com/rmccue/puppet-wp) - WP provisioning using Puppet
 * [wpcli gem](https://github.com/hasanen/wpcli) - run WP-CLI commands from Ruby
 
+### Editors
+
+* Vim - https://github.com/dsawardekar/wordpress.vim
+* Netbeans - https://github.com/junichi11/netbeans-wordpress-plugin
+
 ### Development tools
 
 * [Varying Vagrant Vagrants](https://github.com/10up/varying-vagrant-vagrants) - WP development environemt

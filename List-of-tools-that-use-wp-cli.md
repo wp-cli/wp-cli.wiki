@@ -1,4 +1,4 @@
-The following is a list of projects that have WP-CLI as a dependency. Also see [[List of community commands]].
+The following is a list of projects that integrate with WP-CLI. Also see [[List of community commands]].
 
 ### Wrappers
 
@@ -6,7 +6,7 @@ The following is a list of projects that have WP-CLI as a dependency. Also see [
 * [Puppet WP-CLI](https://github.com/rmccue/puppet-wp) - WP provisioning using Puppet
 * [wpcli gem](https://github.com/hasanen/wpcli) - run WP-CLI commands from Ruby
 
-### Editors
+### Editor plugins
 
 * Vim - https://github.com/dsawardekar/wordpress.vim
 * Netbeans - https://github.com/junichi11/netbeans-wordpress-plugin

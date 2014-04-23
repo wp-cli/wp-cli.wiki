@@ -8,7 +8,7 @@
 
 ### Who controls the wp-cli.org site?
 
-The domain was bought and is currently owned by [scribu](https://github.com/scribu).
+The domain currently owned by [andreascreten](https://github.com/andreascreten).
 
 The entire site is hosted on Github Pages:
 

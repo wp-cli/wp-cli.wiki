@@ -1,6 +1,6 @@
 Master of bash or zsh? Share your tips here.
 
-### Take a look at the plugin changelog
+#### Take a look at the plugin changelog
 
 needs elinks to browse HTML
 

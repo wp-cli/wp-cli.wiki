@@ -15,6 +15,7 @@ To install a package, you can just download it or clone it.
 Here's an example for the [wp server](https://github.com/wp-cli/server-command) command:
 
 ```
+mkdir -p ~/.wp-cli
 cd ~/.wp-cli
 mkdir commands
 git clone https://github.com/wp-cli/server-command.git commands/server

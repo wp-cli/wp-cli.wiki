@@ -10,7 +10,7 @@ There are several advantages to distributing custom commands as community packag
 
 ## Installing a package (without Composer)
 
-To install a package, you can just download it or clone it.
+To install a package, you can just download it or clone it. Packages must sit within the `commands` folder.
 
 Here's an example for the [wp server](https://github.com/wp-cli/server-command) command:
 

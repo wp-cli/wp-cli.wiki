@@ -10,18 +10,16 @@ There are several advantages to distributing custom commands as community packag
 
 ## Installing a package (without Composer)
 
-To install a package, you can just download it or clone it. Packages must sit within the `commands` folder.
+We're going to use the [wp server](https://github.com/wp-cli/server-command) command as an example:
 
-Here's an example for the [wp server](https://github.com/wp-cli/server-command) command:
+First, download the code:
 
 ```
-mkdir -p ~/.wp-cli
-cd ~/.wp-cli
-mkdir commands
-git clone https://github.com/wp-cli/server-command.git commands/server
+mkdir -p ~/.wp-cli/commands
+git clone https://github.com/wp-cli/server-command.git ~/.wp-cli/commands/server
 ```
 
-The last step is to create or edit the `config.yml` file so that it looks like this:
+Then create or edit the `~/.wp-cli/config.yml` file so that it looks like this:
 
 ```
 require:
@@ -31,7 +29,6 @@ require:
 And that's it. You should now be able to run `wp server`.
 
 If you want to add another command, you would again have to download it and edit `config.yml`:
-
 
 ```
 require:

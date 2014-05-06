@@ -12,7 +12,7 @@ There are several advantages to distributing custom commands as community packag
 
 We're going to use the [wp server](https://github.com/wp-cli/server-command) command as an example:
 
-First, download the code:
+First, download the code. We're going to put all the third-party commands in a `commands` subfolder, to keep things tidy:
 
 ```
 mkdir -p ~/.wp-cli/commands

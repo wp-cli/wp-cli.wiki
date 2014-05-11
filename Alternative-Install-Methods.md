@@ -33,7 +33,7 @@ On Debian or Ubuntu, just download and open one of the .deb packages: <https://g
 Just run:
 
 ```bash
-curl http://wp-cli.org/installer.sh | bash
+curl -L http://wp-cli.org/installer.sh | bash
 ```
 
 ### Installing globally
@@ -41,7 +41,7 @@ curl http://wp-cli.org/installer.sh | bash
 You can specify a custom install path for WP-CLI, like so:
 
 ```bash
-curl http://wp-cli.org/installer.sh > installer.sh
+curl -L http://wp-cli.org/installer.sh > installer.sh
 sudo INSTALL_DIR='/usr/share/wp-cli' bash installer.sh
 ```
 

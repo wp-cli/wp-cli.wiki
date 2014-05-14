@@ -1,5 +1,9 @@
 This page describes the list of activities that developers must perform to produce a new release of WP-CLI.
 
+### Updating WP-CLI
+
+Make sure `WP_CLI_VERSION` is changed to latest.
+
 ### Updating the contributor list
 
 Use `./utils/contrib-list` to see new contributors. Update the `.mailmap` file so that the names match their github handles.

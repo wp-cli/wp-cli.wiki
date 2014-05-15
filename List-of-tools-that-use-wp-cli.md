@@ -3,6 +3,7 @@ The following is a list of projects that integrate with WP-CLI. Also see [[List 
 ### Wrappers
 
 * [Chef WP-CLI](https://github.com/francescolaffi/chef-wp-cli) - WP provisioning using Chef
+* [node-wp-cli](https://github.com/gtg092x/node-wp-cli) - Node JS wrapper for WP-CLI
 * [Puppet WP-CLI](https://github.com/rmccue/puppet-wp) - WP provisioning using Puppet
 * [wpcli gem](https://github.com/hasanen/wpcli) - run WP-CLI commands from Ruby
 * [wplib](https://github.com/szepeviktor/wplib) - shell scripts for managing multiple sites

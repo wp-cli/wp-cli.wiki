@@ -1,7 +1,5 @@
 **<big><font color="green">Navigation</font></big>**
 
-bq. 
-
 Guides:
 * [[Alternative Install Methods]]
 * [[Commands Cookbook]]

@@ -8,11 +8,12 @@ Make sure `WP_CLI_VERSION` is changed to latest.
 
 Use `./utils/contrib-list` to see new contributors. Update the `.mailmap` file so that the names match their github handles.
 
-When done, use `sort .mailmap -f -o .mailmap`.
+When done, use `sort .mailmap -f -u -o .mailmap` to only add new contributors.
 
 ### Updating the Phar build
 
 1) Create a git tag and push it.
+
 2) Create a stable [Phar build](https://github.com/wp-cli/builds/tree/gh-pages/phar):
 
 ```

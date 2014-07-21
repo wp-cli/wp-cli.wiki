@@ -18,6 +18,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | camptix               | [CampTix](https://github.com/Automattic/camptix)
 | co-authors-plus       | [Co-Authors Plus](https://github.com/automattic/co-authors-plus)
 | composer              | [Composer](http://wordpress.org/plugins/composer)
+| config                | [WP-CFM](https://wordpress.org/plugins/wp-cfm/)
 | crontrol              | [WP-Crontrol](http://wordpress.org/plugins/wp-crontrol/)
 | deploy                | [wp-deploy-flow](https://github.com/demental/wp-deploy-flow)
 | developer             | [Developer](http://wordpress.org/plugins/developer/)

@@ -21,8 +21,6 @@ On windows run use `wp-cli/bin/wp.bat`
 
 ### Installing a specific version
 
-If you don't want to grab the most up-to-date revision, you can specify a particular version you would like to install:
-
 If you want to install a specific version of WP-CLI then append the version numbers behind the packages
 
 ```bash

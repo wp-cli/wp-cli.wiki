@@ -5,6 +5,7 @@ Guides:
 * [[Commands Cookbook]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Plugin Unit Tests]]
+* [[Package Functional Tests]]
 * [[External Resources]]
 * [[Example Usage]]
 

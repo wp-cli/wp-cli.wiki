@@ -4,6 +4,10 @@ This page describes the list of activities that developers must perform to produ
 
 Make sure `WP_CLI_VERSION` is changed to latest.
 
+### Locking php-cli-tools version
+
+php-cli-tools is set to `dev-master` during the development cycle. During the WP-CLI release process, `composer.json` should be locked to a specific version. php-cli-tools may need a new version tagged as well.
+
 ### Updating the contributor list
 
 Use `./utils/contrib-list` to see new contributors. Update the `.mailmap` file so that the names match their github handles.

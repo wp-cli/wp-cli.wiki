@@ -42,3 +42,13 @@ and for a specific site in a multisite install:
 
     WP='wp --url=sub.domain.com'
     $WP post list --post_type=page --field=ID | xargs $WP post delete
+
+#### Integrate with Psysh
+
+First, download [Psysh](http://psysh.org/):
+
+    wget psysh.org/psysh
+
+Then, invoke the shell:
+
+    wp --require=psysh.phar shell

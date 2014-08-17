@@ -47,7 +47,7 @@ and for a specific site in a multisite install:
 
 First, download [Psysh](http://psysh.org/):
 
-    wget psysh.org/psysh
+    curl psysh.org/psysh > psysh.phar
 
 Then, invoke the shell:
 

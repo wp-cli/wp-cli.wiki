@@ -2,6 +2,7 @@
 
 Guides:
 * [[Alternative Install Methods]]
+* [Contributing Patches & Writing Tests](https://github.com/wp-cli/wp-cli/blob/master/CONTRIBUTING.md)
 * [[Commands Cookbook]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Plugin Unit Tests]]

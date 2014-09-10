@@ -1,6 +1,6 @@
 ### Who runs things?
 
-[andreascreten](https://github.com/andreascreten) and [scribu](https://github.com/scribu) are currently the only two people with administrator access to the following properties:
+[andreascreten](https://github.com/andreascreten), [danielbachhuber](https://github.com/danielbachhuber), and [scribu](https://github.com/scribu) are currently the three people with administrator access to the following properties:
 
 * [wp-cli](https://github.com/wp-cli) github organization
 * [wpcli](https://twitter.com/wpcli) twitter account

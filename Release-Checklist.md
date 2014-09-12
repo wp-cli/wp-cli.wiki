@@ -28,6 +28,12 @@ md5 -q wp-cli.phar > wp-cli.phar.md5
 
 3) Create a release on Github: https://github.com/wp-cli/wp-cli/releases
 
+### Updating the Debian build
+
+1) Run this script: https://github.com/szepeviktor/wplib/blob/master/bin/wp-cli-updatedeb.sh
+
+2) Commit file to builds repo
+
 ### Updating the website
 
 See https://github.com/wp-cli/wp-cli.github.com#readme

@@ -17,7 +17,7 @@ composer create-project wp-cli/wp-cli --no-dev
 Then run `wp-cli/bin/wp` or add `wp-cli/bin` folder to `PATH` for global `wp` command. 
 
 **Windows**  
-On windows run use `wp-cli/bin/wp.bat` 
+On windows, use `wp-cli/bin/wp.bat` instead.
 
 ### Installing a specific version
 

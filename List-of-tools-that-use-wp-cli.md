@@ -20,7 +20,7 @@ The following is a list of projects that integrate with WP-CLI. Also see [[List 
 * [WordPress Development Flow](https://github.com/cityindex/wordpress-development-flow) - WP development environment
 * [PHP WordPress Blog/CMS](http://plugins.netbeans.org/plugin/46542/php-wordpress-blog-cms) - Netbeans plugin
 * [Bedrock](https://github.com/roots/bedrock) - WP base stack
-* [VCCW](http://vccw.cc/) - WP development environemt
+* [VCCW](http://vccw.cc/) - WP development environment
 
 ### Misc
 

@@ -13,15 +13,15 @@ The following is a list of projects that integrate with WP-CLI. Also see [[List 
 
 * Vim - https://github.com/dsawardekar/wordpress.vim
 * Netbeans - https://github.com/junichi11/netbeans-wordpress-plugin
+* Netbeans - http://plugins.netbeans.org/plugin/46542/php-wordpress-blog-cms
 
-### Development tools
+### Vagrant boxes
 
-* [Varying Vagrant Vagrants](https://github.com/10up/varying-vagrant-vagrants) - WP development environemt
-* [WordPress Development Flow](https://github.com/cityindex/wordpress-development-flow) - WP development environment
-* [PHP WordPress Blog/CMS](http://plugins.netbeans.org/plugin/46542/php-wordpress-blog-cms) - Netbeans plugin
-* [Bedrock](https://github.com/roots/bedrock) - WP base stack
-* [VCCW](http://vccw.cc/) - WP development environment
+* [Varying Vagrant Vagrants](https://github.com/10up/varying-vagrant-vagrants)
+* [VCCW](http://vccw.cc/)
 
 ### Misc
 
+* [Bedrock](https://github.com/roots/bedrock) - WP base stack
 * [EasyEngine](https://github.com/rtCamp/easyengine/) - Hosting control panel
+* [WordPress Development Flow](https://github.com/cityindex/wordpress-development-flow) - retired

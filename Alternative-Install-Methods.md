@@ -86,3 +86,41 @@ The `installer.sh` script has been deprecated. Notice that it probably will brea
 ## Installing on MediaTemple
 
 See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/
+
+## Installing Locally on cPanel Dedicated Server
+
+below is an account of upgrading from wp-cli 0.13.0 to version 0.17.1 onto a dedicated server using cPanel accounts thus restricting wp-cli to individual domain vs entire box ... 
+
+i was upgrading from version 0.13 to 0.17.1 and the install script previously used is deprecated yet my working version of wp-cli was in /home/[USERNAME]/.wp-cli/ ... i also did not want to super-user-do across my dedicated box but instead keep wp-cli at account level (a domain vs root box) ... 
+
+- first i downloaded the wp-cli.phar file onto my server in the user account i want wp-cli to run ... can download the wp-cli.phar file one of two ways - click on link with web broswer at https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli.phar then ftp file onto server ... or via wget with the no-check-certificate flag as the SSL certificate at githubusercontent.com kicks out errors (ditto using curl -k)
+```
+wget --no-check-certificate https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar
+```
+- once the file is on server, move it into the previous installed folder (or create the folder) -> /home/[USERNAME]/.wp-cli/ ... delete all other files and folders so only one file, wp-cli.phar, is in this folder ...
+
+- next make the file executable by chmod to 0755
+
+- key part is to now update your .bash_profile file with this line that also points to your WordPress directory (mine WP install is in the public_html folder) ... also note with cPanel the .bash_profile file is found in /home/[USERNAME]/.bash_profile
+
+```
+# WP-CLI Create WP Alias
+alias wp="php /home/[USERNAME]/.wp-cli/wp-cli.phar --path=/home/[USERNAME]/public_html/"
+```
+- now reload the bash profile 
+```source ~/.bash_profile```
+
+- then test and voila - working wp-cli.phar file ...
+
+**Outstanding Issues** ... when i do wp --info, i get the following and it is the root dir, global config and project config that i'm not positive are correct so i might be missing something to set these but for now my install is working with various tests ... output from wp --info =
+```
+PHP binary: /usr/local/bin/php
+PHP version: 5.5.18
+php.ini used: /usr/local/lib/php.ini
+WP-CLI root dir: phar://wp-cli.phar
+WP-CLI global config: blank
+WP-CLI project config: blank
+WP-CLI version: 0.17.1
+```
+ps - this cPanel section authored by Chuck Scott - chuck at avantigroup dot com on 11.20.2014
+

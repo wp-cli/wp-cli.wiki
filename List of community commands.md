@@ -1,4 +1,4 @@
-Anyone can write their own WP-CLI command and many people have already done so.
+Anyone can [write their own WP-CLI command](https://github.com/wp-cli/wp-cli/wiki/Commands-Cookbook#anatomy) and many people have already done so.
 
 ### Commands defined in packages
 

@@ -2,7 +2,7 @@ This page describes the list of activities that developers must perform to produ
 
 ### Updating WP-CLI
 
-Make sure `WP_CLI_VERSION` is changed to latest.
+Make sure that the contents of [VERSION](https://github.com/wp-cli/wp-cli/blob/master/VERSION) are changed to latest. The file must not have any trailing whitespace.
 
 ### Locking php-cli-tools version
 

@@ -6,6 +6,7 @@ In alphabetical order:
 * [Amimoto](http://megumi-cloud.com/)
 * [Bluehost](http://www.bluehost.com/)
 * [Dreamhost](http://dreamhost.com)
+* [Kinsta](https://kinsta.com)
 * [Media Temple](http://mediatemple.net)
 * [NearlyFreeSpeech.NET](https://www.nearlyfreespeech.net/)
 * [SiteGround](http://www.siteground.com/)

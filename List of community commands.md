@@ -25,6 +25,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | dreamobjects          | [DreamObjects](http://wordpress.org/extend/plugins/dreamobjects/)
 | edd                   | [Easy Digital Downloads](https://easydigitaldownloads.com/docs/wp-cli-commands/)
 | google-sitemap        | [Google Sitemap Generator CLI](https://github.com/wp-cli/google-sitemap-generator-cli)
+| gh                    | [wp-cli-git-helper](https://github.com/boonebgorges/wp-cli-git-helper)
 | image-gen             | [Image Gen](https://github.com/trepmal/image-gen/)
 | import_sidebar        | [Widget Import Export](https://github.com/cftp/widget-importer)
 | jekyll-export         | [WordPress to Jekyll Exporter](https://github.com/benbalter/wordpress-to-jekyll-exporter/)

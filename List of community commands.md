@@ -10,7 +10,7 @@ The following table is an alphabetical list of known commands defined in plugins
 
 | **Command**           | **WordPress plugin**
 |:----------------------|:---------------------------------------------------------------
-| acf                   | [Advanced Custom Fields wp-cli](https://github.com/hoppinger/advanced-custom-fields-wpcli)
+| acf                   | [Advanced Custom Fields wp-cli](https://github.com/hoppinger/advanced-custom-fields-wpcli) [Yet another ACF command set](https://gist.github.com/wheath/e5fd3f26e95dd29da88f)
 | backup                | [BackUpWordPress](http://wordpress.org/extend/plugins/backupwordpress/)
 | backupbuddy           | [BackupBuddy](http://getbackupbuddy.com/)
 | backwpup              | [BackWPup](https://marketpress.de/product/backwpup-pro/)

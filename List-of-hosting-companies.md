@@ -5,6 +5,7 @@ In alphabetical order:
 * [1&1](http://1and1.com/)
 * [Amimoto](http://megumi-cloud.com/)
 * [Bluehost](http://www.bluehost.com/)
+* [Cloudways](http://cloudways.com)
 * [Dreamhost](http://dreamhost.com)
 * [Kinsta](https://kinsta.com)
 * [Media Temple](http://mediatemple.net)

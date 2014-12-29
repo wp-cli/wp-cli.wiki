@@ -20,6 +20,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | composer              | [Composer](http://wordpress.org/plugins/composer)
 | config                | [WP-CFM](https://wordpress.org/plugins/wp-cfm/)
 | crontrol              | [WP-Crontrol](http://wordpress.org/plugins/wp-crontrol/)
+| csv                   | [Advanced CSV Importer](https://wordpress.org/plugins/advanced-csv-importer/)
 | deploy                | [wp-deploy-flow](https://github.com/demental/wp-deploy-flow)
 | developer             | [Developer](http://wordpress.org/plugins/developer/)
 | dreamobjects          | [DreamObjects](http://wordpress.org/extend/plugins/dreamobjects/)

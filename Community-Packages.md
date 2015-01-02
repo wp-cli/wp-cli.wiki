@@ -2,6 +2,8 @@
 
 A community package is basically a [Composer library](https://getcomposer.org/doc/02-libraries.md), usually containing a WP-CLI command.
 
+**Note**: The WP-CLI Package Index is unavailable while we [determine a new direction](https://github.com/wp-cli/wp-cli/issues/1564) for community packages.
+
 There are several advantages to distributing custom commands as community packages, instead of bundling them in plugins:
 
 * available on all WordPress installs, as opposed to just where the plugin is activated

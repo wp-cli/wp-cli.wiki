@@ -32,6 +32,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | jetpack               | [Jetpack by WordPress.com](http://wordpress.org/plugins/jetpack/)
 | liveblog              | [Liveblog](http://wordpress.org/plugins/liveblog/)
 | migrate               | [WP Migrate DB CLI Interface](https://github.com/duncanjbrown/WP-CLI-Migrate/)
+| more-plugin-info      | [More Plugin Info](http://wordpress.org/plugins/more-plugin-info/)
 | p2-by-email           | [P2 By Email](https://github.com/humanmade/P2-By-Email)
 | p2-resolved-posts     | [P2 Resolved Posts](http://wordpress.org/plugins/p2-resolved-posts/)
 | p2p                   | [Posts 2 Posts](http://wordpress.org/plugins/posts-to-posts/)

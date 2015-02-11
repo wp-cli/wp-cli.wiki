@@ -10,6 +10,7 @@ In alphabetical order:
 * [Kinsta](https://kinsta.com)
 * [Media Temple](http://mediatemple.net)
 * [NearlyFreeSpeech.NET](https://www.nearlyfreespeech.net/)
+* [Pantheon](https://pantheon.io)
 * [SiteGround](http://www.siteground.com/)
 * [Synthesis](http://websynthesis.com/)
 * [TVC.Net](http://TVC.Net/)

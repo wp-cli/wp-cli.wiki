@@ -223,15 +223,16 @@ WP_CLI::line( $args[0] ); // Joe
 WP_CLI::line( $args[1] ); // Doe
 ```
 
-`$assoc_args` variable will store all the arguments defined like `--key=value` or `--flag`
+`$assoc_args` variable will store all the arguments defined like `--key=value` or `--flag` or `--no-flag`
 
 ```
-$ wp example hello --name='Joe Doe' --verbose
+$ wp example hello --name='Joe Doe' --verbose --no-option
 ```
 
 ```php
 WP_CLI::line( $assoc_args['name'] ); // Joe Doe
 WP_CLI::line( $assoc_args['verbose'] ); // true
+WP_CLI::line( $assoc_args['option'] ); // false
 ```
 
 Also, you can combine argument types:

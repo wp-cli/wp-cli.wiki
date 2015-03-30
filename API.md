@@ -31,4 +31,4 @@ Below are the list of utilities meant to be used by commands.
 
 * `WP_CLI::set_logger( $logger )` - set the logger object to use
 
-Also, don't forget all the utilities provided by [php-cli-tools](https://github.com/jlogsdon/php-cli-tools/).
+Also, don't forget all the utilities provided by [php-cli-tools](https://github.com/wp-cli/php-cli-tools).

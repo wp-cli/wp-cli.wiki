@@ -85,7 +85,7 @@ The `installer.sh` script has been deprecated. Notice that it probably will brea
 
 ## Installing on MediaTemple
 
-See http://www.razorfrog.com/blog/installing-wp-cli-on-mediatemple-grid-server/
+See http://razorfrog.com/installing-wp-cli-on-mediatemple-grid-server/
 
 ## Installing Locally on cPanel Dedicated Server
 

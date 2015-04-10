@@ -25,3 +25,4 @@ The following is a list of projects that integrate with WP-CLI. Also see [[List 
 * [Bedrock](https://github.com/roots/bedrock) - WP base stack
 * [EasyEngine](https://github.com/rtCamp/easyengine/) - Hosting control panel
 * [WordPress Development Flow](https://github.com/cityindex/wordpress-development-flow) - retired
+* [WP-CLI GUI](http://wpcligui.com/) - a GUI to assist with installing WP using WP-CLI

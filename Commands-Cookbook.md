@@ -24,6 +24,10 @@ A) by using the `--require` parameter to load the file where the command class i
 ```
 wp --require=my-command.php my-command
 ```
+For example using the example code below assuming you have saved it as example.php in the current directory:
+```
+wp --require=example.php example hello Newman
+```
 
 B) by requiring the command file from inside an active plugin or theme:
 

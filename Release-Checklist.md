@@ -26,7 +26,7 @@ cp wp-cli-nightly.phar wp-cli.phar
 md5 -q wp-cli.phar > wp-cli.phar.md5
 ```
 
-3) Create a release on Github: https://github.com/wp-cli/wp-cli/releases
+3) Create a release on Github: https://github.com/wp-cli/wp-cli/releases. Make sure to upload the Phar from the builds directory.
 
 ### Updating the Debian build
 

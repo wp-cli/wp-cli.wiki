@@ -51,10 +51,9 @@ sudo ln -s /usr/share/wp-cli/bin/wp /usr/bin/wp
 ## Installing via Homebrew
 
 ```bash
-brew tap josegonzalez/homebrew-php
-brew install wp-cli
+brew install homebrew/homebrew-php/wp-cli
 ```
-Here's the [formula](https://github.com/josegonzalez/homebrew-php/blob/master/Formula/wp-cli.rb).
+Here's the [formula](https://github.com/homebrew/homebrew-php/blob/master/Formula/wp-cli.rb).
 
 ## Installing via .deb package
 

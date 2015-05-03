@@ -34,6 +34,10 @@ md5 -q wp-cli.phar > wp-cli.phar.md5
 
 2) Commit file to builds repo
 
+### Updating the Homebrew formula
+
+A pull request must be submitted to the Homebrew repo. See https://github.com/Homebrew/homebrew-php/pull/1687#issuecomment-98408399 for background.
+
 ### Updating the website
 
 See https://github.com/wp-cli/wp-cli.github.com#readme

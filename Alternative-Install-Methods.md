@@ -51,7 +51,7 @@ sudo ln -s /usr/share/wp-cli/bin/wp /usr/bin/wp
 ## Installing via Homebrew
 
 ```bash
-brew install homebrew/homebrew-php/wp-cli
+brew install homebrew/php/wp-cli
 ```
 Here's the [formula](https://github.com/homebrew/homebrew-php/blob/master/Formula/wp-cli.rb).
 
@@ -122,4 +122,3 @@ WP-CLI project config: blank
 WP-CLI version: 0.17.1
 ```
 ps - this cPanel section authored by Chuck Scott - chuck at avantigroup dot com on 11.20.2014
-

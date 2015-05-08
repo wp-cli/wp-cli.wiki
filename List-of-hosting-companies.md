@@ -11,6 +11,7 @@ In alphabetical order:
 * [Media Temple](http://mediatemple.net)
 * [NearlyFreeSpeech.NET](https://www.nearlyfreespeech.net/)
 * [Pantheon](https://pantheon.io)
+* [Site5](http://www.site5.com/)
 * [SiteGround](http://www.siteground.com/)
 * [Synthesis](http://websynthesis.com/)
 * [TVC.Net](http://TVC.Net/)

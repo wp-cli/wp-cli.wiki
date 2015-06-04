@@ -35,6 +35,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | migratedb             | [WP Migrate DB Pro](https://deliciousbrains.com/wp-migrate-db-pro/doc/cli-addon/)
 | more-plugin-info      | [More Plugin Info](http://wordpress.org/plugins/more-plugin-info/)
 | multi-device          | [Multi Device Switcher](https://wordpress.org/plugins/multi-device-switcher/)
+| nginx                 | [Nginx Cache Controller](http://wordpress.org/plugins/nginx-champuru/)
 | p2-by-email           | [P2 By Email](https://github.com/humanmade/P2-By-Email)
 | p2-resolved-posts     | [P2 Resolved Posts](http://wordpress.org/plugins/p2-resolved-posts/)
 | p2p                   | [Posts 2 Posts](http://wordpress.org/plugins/posts-to-posts/)
@@ -47,6 +48,5 @@ The following table is an alphabetical list of known commands defined in plugins
 | supportpress          | [SupportFlow](https://github.com/SupportFlow/supportflow)
 | thinkup               | [Thinkup Import WP CLI Commands](https://github.com/taras/wp-cli-thinkup-import)
 | total-cache           | [W3 Total Cache](http://wordpress.org/extend/plugins/w3-total-cache/)
-| nginx                 | [Nginx Cache Controller](http://wordpress.org/plugins/nginx-champuru/)
 
 If you implement a WP-CLI command in one of your plugins, please list it here.

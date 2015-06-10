@@ -43,6 +43,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | revisions             | [wp-revisions-cli](https://github.com/trepmal/wp-revisions-cli/)
 | safe-redirect-manager | [Safe Redirect Manager](https://github.com/tlovett1/Safe-Redirect-Manager)
 | scheduled-unsticky    | [Scheduled Unsticky](http://wordpress.org/plugins/scheduled-unsticky/)
+| site duplicate        | [MultiSite Clone Duplicator](http://wordpress.org/plugins/multisite-clone-duplicator/)
 | stream                | [WP Stream](http://wordpress.org/plugins/stream/)
 | super-cache           | [WP Super Cache CLI](https://github.com/wp-cli/wp-super-cache-cli)
 | supportpress          | [SupportFlow](https://github.com/SupportFlow/supportflow)

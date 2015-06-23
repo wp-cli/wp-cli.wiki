@@ -12,7 +12,7 @@ Below are the list of utilities meant to be used by commands.
 * `WP_CLI::print_value( $arg, $assoc_args = array() )` - prints a variable on STDOUT
 * `WP_CLI::colorize( $msg )` - formats strings with colors (pass it to `WP_CLI::line()`)
 
-* `WP_CLI::log( $msg )` - logs an action (usually on STDERR)
+* `WP_CLI::log( $msg )` - logs an action (usually on STDOUT)
 * `WP_CLI::success( $msg )` - prints a success message on STDOUT
 * `WP_CLI::warning( $msg )` - prints a warning on STDERR
 * `WP_CLI::error( $msg )` - prints an error on STDERR and exits with code 1

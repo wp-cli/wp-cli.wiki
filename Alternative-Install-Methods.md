@@ -157,7 +157,7 @@ It means PATH should be aware of `wp` command. Also PATH should be defined in `.
 	mv wp-cli.phar ~/.wp-cli/wp
 	```
 
-- Next update (or create) your .bashrc file, located at /home/[**USERNAME**]/.bashrc. It should contain something like this:
+- Next update (or create) your .bashrc file, located at /home/[USERNAME]/.bashrc. It should contain something like this:
 
 	```bash
 	export PATH="$PATH:$HOME/.wp-cli"

@@ -169,5 +169,3 @@ It means PATH should be aware of `wp` command. Also PATH should be defined in `.
 	source ~/.bashrc
 	/usr/bin/env wp --info
 	```
-
-This guide should help in situations like [this](https://github.com/Mixd/wp-deploy/issues/87).

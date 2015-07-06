@@ -133,7 +133,7 @@ Though previous method works well when `wp-cli` used interactively, it fails whe
 /usr/bin/env wp
 ```
 
-It means PATH should be aware of `wp` command. Also PATH should be defined in `.bashrc` file, not in `.bash_profile`, in order to make it visible to scripts.
+It means PATH should be aware of `wp` command. Also PATH should be defined in `.bashrc` file, not in `.bash_profile`, in order to make it visible to scripts. `.bash_profile` in turn could load `.bashrc`
 
 **Complete HOWTO:**
 
@@ -161,6 +161,14 @@ It means PATH should be aware of `wp` command. Also PATH should be defined in `.
 
 	```bash
 	export PATH="$PATH:$HOME/.wp-cli"
+	```
+
+- Update (or create) your .bash_profile file, located at /home/[USERNAME]/.bash_profile. It should contain something like this:
+
+	```bash
+	if [ -f ~/.bashrc ]; then 
+	    source ~/.bashrc 
+	fi
 	```
 
 - Finally reload .bashrc and check if everything works properly:

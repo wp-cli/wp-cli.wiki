@@ -16,3 +16,4 @@ In alphabetical order:
 * [Synthesis](http://websynthesis.com/)
 * [TVC.Net](http://TVC.Net/)
 * [WordPress.com VIP](http://vip.wordpress.com/)
+* [GoDaddy] (https://www.godaddy.com/help/accessing-wp-cli-on-your-managed-wordpress-account-12066)

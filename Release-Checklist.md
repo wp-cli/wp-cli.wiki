@@ -24,6 +24,7 @@ When done, use `sort .mailmap -f -u -o .mailmap` to only add new contributors.
 cd wp-cli-builds/phar
 cp wp-cli-nightly.phar wp-cli.phar
 md5 -q wp-cli.phar > wp-cli.phar.md5
+shasum -a 512 wp-cli.phar | cut -d ' ' -f 1 > wp-cli.phar.sha512
 ```
 
 3) Create a release on Github: https://github.com/wp-cli/wp-cli/releases. Make sure to upload the Phar from the builds directory.

@@ -124,7 +124,7 @@ wp --require=command.php my-command
 
 ## Using a custom install path
 
-`~/.wp-cli/config.yml` is the default path but if you want community commands to be available for more than 1 user then you can do something like `WP_CLI_CONFIG_PATH=/etc/wpcli/config.yml wp`
+`~/.wp-cli/config.yml` is the default path but if you want community commands to be available for more than 1 user then you can do something like `WP_CLI_CONFIG_PATH=/etc/wp-cli/config.yml wp`
 
 ## Adding your package to the index
 

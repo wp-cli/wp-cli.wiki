@@ -16,6 +16,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | backwpup              | [BackWPup](https://marketpress.de/product/backwpup-pro/)
 | blog-dupe             | [blog-duplicator](https://github.com/trepmal/blog-duplicator)
 | camptix               | [CampTix](https://github.com/Automattic/camptix)
+| check-content         | [CheckContent](https://github.com/mattclegg/wp-cli_check-content)
 | co-authors-plus       | [Co-Authors Plus](https://github.com/automattic/co-authors-plus)
 | composer              | [Composer](http://wordpress.org/plugins/composer)
 | config                | [WP-CFM](https://wordpress.org/plugins/wp-cfm/)

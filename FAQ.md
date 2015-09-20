@@ -32,7 +32,7 @@ One of WP-CLI's requirements is that the line:
 require_once(ABSPATH . 'wp-settings.php');
 ```
 
-remains in the `wp-config.php` file, so if you've modified or moved it, put it back there. It gets matched by a regex when WP-CLI runs.
+remains in the `wp-config.php` file, so if you've modified or moved it, put it back there. It gets matched by a regex when WP-CLI runs. See also https://github.com/wp-cli/wp-cli/issues/1631
 
 ### PHP Fatal error: Call to undefined function cli\posix_isatty()
 

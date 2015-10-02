@@ -114,9 +114,39 @@ It's the middle part in the PHPDoc:
 	 *     wp example hello Newman
 ```
 
-It's displayed when calling `wp help example hello`.
+It's displayed when calling the `help` command, for example, `wp help example hello`.
 
-The syntax is [Markdown Extra](http://michelf.ca/projects/php-markdown/extra/).
+The syntax is [Markdown Extra](http://michelf.ca/projects/php-markdown/extra/) and this is how it is handled by WP-CLI:
+
+ * The longdesc is generally treated as a free-form text. The `OPTIONS` and `EXAMPLES` section names are not enforced, just common and recommended.
+ * Sections names (`## NAME`) are colorized and printed with zero indentation.
+ * Everything else is indented by 2 characters, option descriptions are further indented by additional 2 characters.
+ * Word-wrapping is a bit tricky. If you want to utilize as much space on each line as possible and don't get word-wrapping artifacts like one or two words on the next line, follow these rules:
+     * Hard-wrap option descriptions at **75 chars** after the colon and a space.
+     * Hard-wrap everything else at **90 chars**. 
+
+Word-wrapping example:
+
+```php
+    /**
+	 * Some long text here. Hard-wrap it at *90 characters* to get the best output. Count
+     * from the logical begining of the line, i.e., the characters before "Some long text here"
+     * don't count.
+     *
+     * The longest line that properly wraps is:
+     * 012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+	 * 
+	 * ## OPTIONS
+	 * 
+	 * <name>
+	 * : Hard-wrap option descriptions at *75 characters*. The colon and the space
+     * don't count (and are optional except for the first line). The longest line
+     * that properly wraps is:
+     * 012345678901234567890123456789012345678901234567890123456789012345678901234
+     */ 
+```
+
+
 
 ### Docblock tags
 
@@ -205,6 +235,17 @@ This is a special tag that tells WP-CLI when to execute the command. As of WP-CL
 ```
 
 It has no effect if the command using it is loaded from a plugin or a theme, because by that time WordPress itself will have already been loaded.
+
+
+### Help rendering
+
+The PHPDoc is rendered using the `help` command. The output is ordered like this:
+
+ 1. Short description
+ 2. Synopsis
+ 3. Long description (OPTIONS, EXAMPLES etc.)
+ 4. Global parameters
+
 
 ### Arguments
 

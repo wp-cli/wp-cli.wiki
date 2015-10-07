@@ -31,9 +31,11 @@ shasum -a 512 wp-cli.phar | cut -d ' ' -f 1 > wp-cli.phar.sha512
 
 ### Updating the Debian build
 
-1) Run this script: https://github.com/szepeviktor/wplib/blob/master/bin/wp-cli-updatedeb.sh
+1) Run this script: https://github.com/wp-cli/wp-cli/blob/master/utils/wp-cli-updatedeb.sh
 
-2) Commit file to builds repo
+2) Symlink the latest deb: `ln -sfv php-wpcli_${VERSION}_all.deb php-wpcli_latest_all.deb`
+
+3) Commit file to builds repo
 
 ### Updating the Homebrew formula
 

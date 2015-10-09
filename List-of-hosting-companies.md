@@ -7,6 +7,7 @@ In alphabetical order:
 * [Bluehost](http://www.bluehost.com/)
 * [Cloudways](http://cloudways.com)
 * [Dreamhost](http://dreamhost.com)
+* [GoDaddy] (https://www.godaddy.com/help/accessing-wp-cli-on-your-managed-wordpress-account-12066)
 * [Kinsta](https://kinsta.com)
 * [Media Temple](http://mediatemple.net)
 * [NearlyFreeSpeech.NET](https://www.nearlyfreespeech.net/)
@@ -16,4 +17,3 @@ In alphabetical order:
 * [Synthesis](http://websynthesis.com/)
 * [TVC.Net](http://TVC.Net/)
 * [WordPress.com VIP](http://vip.wordpress.com/)
-* [GoDaddy] (https://www.godaddy.com/help/accessing-wp-cli-on-your-managed-wordpress-account-12066)

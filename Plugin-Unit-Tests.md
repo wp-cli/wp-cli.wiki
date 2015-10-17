@@ -43,3 +43,5 @@ NOTE: This script can be run multiple times without errors, but it will *not* ov
 ```bash
 phpunit
 ```
+
+**Note**: phpunit 4.8.x is required (5.x won't work)

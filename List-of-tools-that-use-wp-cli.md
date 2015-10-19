@@ -8,6 +8,7 @@ The following is a list of projects that integrate with WP-CLI. Also see [[List 
 * [wpcli gem](https://github.com/hasanen/wpcli) - run WP-CLI commands from Ruby
 * [wplib](https://github.com/szepeviktor/wplib) - shell scripts for managing multiple sites
 * [wpcli helpers](https://github.com/kartonnade/wp_cli_helpers) - a bundle of time saver aliases and functions for the shell
+* [cPanel-wp-management](https://github.com/MarioKnight/cPanel-wp-management) - shell scripts designed to loop through all accounts on cPanel servers
 
 ### Editor plugins
 

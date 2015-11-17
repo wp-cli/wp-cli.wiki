@@ -11,6 +11,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | **Command**           | **WordPress plugin**
 |:----------------------|:---------------------------------------------------------------
 | acf                   | [Advanced Custom Fields wp-cli](https://github.com/hoppinger/advanced-custom-fields-wpcli)
+| amt                   | [Add-Meta-Tags command line interface](http://www.codetrax.org/projects/wp-add-meta-tags/wiki/Command_Line_Interface)
 | any-ipsum             | [Any Ipsum](https://wordpress.org/plugins/any-ipsum/)
 | backup                | [BackUpWordPress](http://wordpress.org/extend/plugins/backupwordpress/)
 | backupbuddy           | [BackupBuddy](http://getbackupbuddy.com/)

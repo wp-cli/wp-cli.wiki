@@ -8,6 +8,7 @@ In alphabetical order:
 * [Cloudways](http://cloudways.com)
 * [Dreamhost](http://dreamhost.com)
 * [GoDaddy] (https://www.godaddy.com/help/accessing-wp-cli-on-your-managed-wordpress-account-12066)
+* [LiquidWeb] (https://liquidweb.com/wordpress)
 * [Kinsta](https://kinsta.com)
 * [Media Temple](http://mediatemple.net)
 * [NearlyFreeSpeech.NET](https://www.nearlyfreespeech.net/)

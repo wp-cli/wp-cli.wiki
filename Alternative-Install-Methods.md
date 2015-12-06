@@ -55,6 +55,29 @@ brew install homebrew/php/wp-cli
 ```
 Here's the [formula](https://github.com/homebrew/homebrew-php/blob/master/Formula/wp-cli.rb).
 
+## Installing on Windows
+
+Install via composer as described above or use the following method.
+
+Make sure you have php installed and [in your path](http://php.net/manual/en/faq.installation.php#faq.installation.addtopath) so you can execute it globally.
+
+Download [wp-cli.phar](https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli.phar) manually and save it to a folder, for example `c:\wp-cli`
+
+Create a file named `wp.bat` in `c:\wp-cli` with the following contents:
+
+```
+@ECHO OFF
+php "c:/wp-cli/wp-cli.phar" %*
+```
+
+Add `c:\wp-cli` to your path:
+
+```bash
+setx path "%path%;c:\wp-cli"
+```
+
+You can now use wp-cli from anywhere in Windows command line.
+
 ## Installing via .deb package
 
 On Debian or Ubuntu, just download and open one of the .deb packages: <https://github.com/wp-cli/builds/tree/gh-pages/deb>

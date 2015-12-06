@@ -57,7 +57,7 @@ Here's the [formula](https://github.com/homebrew/homebrew-php/blob/master/Formul
 
 ## Installing on Windows
 
-Install via composer as described above or use the following method.
+Install via [composer as described above](#installing-via-composer) or use the following method.
 
 Make sure you have php installed and [in your path](http://php.net/manual/en/faq.installation.php#faq.installation.addtopath) so you can execute it globally.
 

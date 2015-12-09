@@ -10,7 +10,7 @@ php -v
 # Are you running suhosin?
 php -m | grep -i suhosin
 # Which version of WordPress are you using?
-grep '^$wp_version\s' wp-includes/version.php
+grep '^\$wp_version\s' wp-includes/version.php
 # Can you share the results of which wp ?
 which -a wp
 stat $(which wp)

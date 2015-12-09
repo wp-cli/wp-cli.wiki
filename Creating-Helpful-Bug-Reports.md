@@ -1,3 +1,5 @@
+Think you've found a bug? Here are some helpful details you can include in your new issue to help expedite resolution.
+
 ```bash
 # What is your system?
 lsb_release -a

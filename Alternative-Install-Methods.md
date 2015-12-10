@@ -16,8 +16,6 @@ composer create-project wp-cli/wp-cli --no-dev
 
 Then run `wp-cli/bin/wp` or add `wp-cli/bin` folder to `PATH` for global `wp` command.
 
-Remember: to update WP-CLI, you'll need to remove `composer.lock`, as presence of a `composer.lock` file will lock your project to a specific hash.
-
 **Windows**  
 On windows, use `wp-cli/bin/wp.bat` instead.
 

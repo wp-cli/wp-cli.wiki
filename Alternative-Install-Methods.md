@@ -11,10 +11,18 @@ Just follow the normal [installation instructions](http://wp-cli.org/#install), 
 Needs `php` and `composer` (or `php composer.phar`) set up as console commands.
 
 ```bash
-composer create-project wp-cli/wp-cli --no-dev
+composer create-project wp-cli/wp-cli --prefer-source
 ```
 
 Then run `wp-cli/bin/wp` or add `wp-cli/bin` folder to `PATH` for global `wp` command.
+
+To update, you'll need to:
+
+```bash
+cd wp-cli
+git pull origin master
+composer install
+```
 
 **Windows**  
 On windows, use `wp-cli/bin/wp.bat` instead.

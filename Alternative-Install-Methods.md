@@ -103,10 +103,6 @@ source ~/.bash_profile
 
 After you've done that, run `wp --info` to make sure it took.
 
-## `installer.sh` (deprecated)
-
-The `installer.sh` script has been deprecated. Notice that it probably will break when updating to  `0.16.0`.
-
 ## Installing on MediaTemple
 
 See http://razorfrog.com/installing-wp-cli-on-mediatemple-grid-server/

@@ -8,6 +8,32 @@ Just follow the normal [installation instructions](http://wp-cli.org/#install), 
 
 ## Installing via Composer
 
+**As part of a project:**
+
+Add the following line to your projects `composer.json` file:
+
+```json
+"require" : {
+	"wp-cli/wp-cli" : "~0.21",
+	"psy/psysh" : "~0.6"
+}
+```
+where the `psy/psysh` package is just a _suggestion_ by the WP CLI package and _optional_.
+
+Optionally (if run on a server or for e.g. in a virtual machine locally) you can automate setting up the command and making it available in the users path. Let's assume _Composer_ installed into `/var/www/vendor`, we can add the following `scripts`/commands to the `composer.json` file. The second and third line set up [bash completion](https://github.com/wp-cli/wp-cli/blob/master/utils/wp-completion.bash) so we don't have to remember every single command:
+
+```json
+"scripts" : {
+	"post-install-cmd" : [
+		"sudo ln -s /var/www/vendor/wp-cli/wp-cli/bin/wp /usr/bin/wp",
+		"source /var/www/vendor/wp-cli/wp-cli/utils/wp-completion.bash",
+		"source ~/.bash_profile"
+	]
+}
+```
+
+**As project:**
+
 Needs `php` and `composer` (or `php composer.phar`) set up as console commands.
 
 ```bash

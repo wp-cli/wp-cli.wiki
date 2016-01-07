@@ -29,6 +29,10 @@ shasum -a 512 wp-cli.phar | cut -d ' ' -f 1 > wp-cli.phar.sha512
 
 3) Sign the release with GPG. See https://github.com/wp-cli/wp-cli/issues/2121
 
+```
+gpg --output wp-cli.phar.gpg --sign wp-cli.phar
+```
+
 4) Create a release on Github: https://github.com/wp-cli/wp-cli/releases. Make sure to upload the Phar from the builds directory.
 
 ### Updating the Debian build

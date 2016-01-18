@@ -15,7 +15,7 @@ Below are the list of utilities meant to be used by commands.
 * `WP_CLI::log( $msg )` - logs an action (usually on STDOUT)
 * `WP_CLI::success( $msg )` - prints a success message on STDOUT
 * `WP_CLI::warning( $msg )` - prints a warning on STDERR
-* `WP_CLI::error( $msg )` - prints an error on STDERR and exits with code 1
+* `WP_CLI::error( $msg, $exit = true )` - prints an error on STDERR, exits with code 1 if `$exit` argument is true.
 
 ### Input
 

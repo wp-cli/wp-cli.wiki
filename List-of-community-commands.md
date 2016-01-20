@@ -44,6 +44,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | p2-by-email           | [P2 By Email](https://github.com/humanmade/P2-By-Email)
 | p2-resolved-posts     | [P2 Resolved Posts](http://wordpress.org/plugins/p2-resolved-posts/)
 | p2p                   | [Posts 2 Posts](http://wordpress.org/plugins/posts-to-posts/)
+| pdf-light-viewer      | [PDF Light Viewer](https://github.com/antongorodezkiy/pdf-light-viewer)
 | post-gen              | [Post Gen](https://github.com/trepmal/post-gen/)
 | revisions             | [wp-revisions-cli](https://github.com/trepmal/wp-revisions-cli/)
 | safe-redirect-manager | [Safe Redirect Manager](https://github.com/tlovett1/Safe-Redirect-Manager)

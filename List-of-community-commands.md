@@ -55,7 +55,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | supportpress          | [SupportFlow](https://github.com/SupportFlow/supportflow)
 | thinkup               | [Thinkup Import WP CLI Commands](https://github.com/taras/wp-cli-thinkup-import)
 | total-cache           | [W3 Total Cache](http://wordpress.org/extend/plugins/w3-total-cache/)
-| usergen               | [generate random users](https://github.com/alessandrotesoro/wp-usergen-cli)
+| usergen               | [Generate random users](https://github.com/alessandrotesoro/wp-usergen-cli)
 | Unsplash              | [Import images from Unsplash into your Media Library](https://github.com/A5hleyRich/wp-cli-unsplash-command)
 
 If you implement a WP-CLI command in one of your plugins, please list it here.

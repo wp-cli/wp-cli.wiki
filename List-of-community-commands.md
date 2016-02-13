@@ -47,6 +47,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | pdf-light-viewer      | [PDF Light Viewer](https://github.com/antongorodezkiy/pdf-light-viewer)
 | post-gen              | [Post Gen](https://github.com/trepmal/post-gen/)
 | revisions             | [wp-revisions-cli](https://github.com/trepmal/wp-revisions-cli/)
+| revision-strike       | [Revision Strike](https://wordpress.org/plugins/revision-strike/)
 | safe-redirect-manager | [Safe Redirect Manager](https://github.com/tlovett1/Safe-Redirect-Manager)
 | scheduled-unsticky    | [Scheduled Unsticky](http://wordpress.org/plugins/scheduled-unsticky/)
 | site duplicate        | [MultiSite Clone Duplicator](http://wordpress.org/plugins/multisite-clone-duplicator/)

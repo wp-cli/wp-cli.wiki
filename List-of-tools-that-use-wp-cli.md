@@ -18,6 +18,7 @@ The following is a list of projects that integrate with WP-CLI. Also see [[List 
 
 ### Vagrant boxes
 
+* [Trellis](https://github.com/roots/trellis)
 * [Varying Vagrant Vagrants](https://github.com/10up/varying-vagrant-vagrants)
 * [VCCW](http://vccw.cc/)
 

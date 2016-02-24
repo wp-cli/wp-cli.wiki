@@ -36,6 +36,7 @@ The following table is an alphabetical list of known commands defined in plugins
 | jekyll-export         | [WordPress to Jekyll Exporter](https://github.com/benbalter/wordpress-to-jekyll-exporter/)
 | jetpack               | [Jetpack by WordPress.com](http://wordpress.org/plugins/jetpack/)
 | liveblog              | [Liveblog](http://wordpress.org/plugins/liveblog/)
+| mainwp                | [MainWP](http://docs.mainwp.com/wp-cli-commands/)
 | migrate               | [WP Migrate DB CLI Interface](https://github.com/duncanjbrown/WP-CLI-Migrate/)
 | migratedb             | [WP Migrate DB Pro](https://deliciousbrains.com/wp-migrate-db-pro/doc/cli-addon/)
 | more-plugin-info      | [More Plugin Info](http://wordpress.org/plugins/more-plugin-info/)

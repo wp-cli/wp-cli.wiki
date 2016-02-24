@@ -12,7 +12,7 @@
 
 * [Francesco Laffi: WPday Bologna 2013: wp-cli](https://speakerdeck.com/francescolaffi/wpday-bologna-2013-wp-cli)
 * [Michael Bastos: Command Line WordPress Step by Step](https://docs.google.com/presentation/d/1iDYvmM_52ww_iB4aGMAYL_KJ1pnElAVm40c7IrZtyz8/edit)
-* [Kelly Dwan: Importing (any!) Content with WP-CLI](redradar.net/slides/wp-cli/)
+* [Kelly Dwan: Importing (any!) Content with WP-CLI](//redradar.net/slides/wp-cli/)
 * [Jaime Martinez: Simplify your day to day tasks with WP-CLI](http://slid.es/jmslbam/wp-cli-wp-meetup010-25-nov-2013)
 
 ## Videos

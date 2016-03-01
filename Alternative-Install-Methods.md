@@ -8,7 +8,7 @@ Just follow the normal [installation instructions](http://wp-cli.org/#install), 
 
 ## Installing via Composer
 
-**As part of a project:**
+### As part of a project
 
 Add the following line to your projects `composer.json` file:
 
@@ -32,7 +32,7 @@ Optionally (if run on a server or for e.g. in a virtual machine locally) you can
 }
 ```
 
-**As project:**
+### As a project
 
 Needs `php` and `composer` (or `php composer.phar`) set up as console commands.
 
@@ -40,7 +40,7 @@ Needs `php` and `composer` (or `php composer.phar`) set up as console commands.
 composer create-project wp-cli/wp-cli --prefer-source
 ```
 
-Then run `wp-cli/bin/wp` or add `wp-cli/bin` folder to `PATH` for global `wp` command.
+Then run `wp-cli/bin/wp` or add `wp-cli/bin` folder to `PATH` for global `wp` command (on Windows, use `wp-cli/bin/wp.bat` instead).
 
 To update, you'll need to:
 
@@ -50,8 +50,16 @@ git pull origin master
 composer install
 ```
 
-**Windows**  
-On windows, use `wp-cli/bin/wp.bat` instead.
+### Global require
+
+If you prefer to have PHP tools installed globally via Composer and have something like `~/.composer/vendor/bin` in your PATH (or `C:\Users\you\AppData\Roaming\Composer\vendor\bin` on Windows), you can just run:
+
+```bash
+composer global require wp-cli/wp-cli
+```
+
+To update everything globally, run `composer global update`.
+
 
 ### Installing a specific version
 
@@ -68,7 +76,7 @@ If you want to install bleeding-edge then use `dev-master`:
 composer create-project wp-cli/wp-cli:dev-master --no-dev
 ```
 
-### Installing globally
+### Installing globally as a project
 
 You can specify a custom install path for WP-CLI, like so:
 

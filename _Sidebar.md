@@ -2,7 +2,6 @@
 
 Guides:
 * [[Commands Cookbook]]
-* [[Example Usage]]
 
 References:
 * [[Community commands|List of community commands]]

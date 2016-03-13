@@ -1,3 +1,3 @@
 Welcome to the WP-CLI wiki!
 
-Glance at the navigation on the right to get started. &rarr;
+... the wiki is deprecated :) You should visit the WP-CLI docs instead: http://wp-cli.org/docs/

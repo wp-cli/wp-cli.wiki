@@ -1,9 +1,6 @@
 **<big><font color="green">Navigation</font></big>**
 
 Guides:
-* [[Alternative Install Methods]]
-* [Contributing Patches & Writing Tests](https://github.com/wp-cli/wp-cli/blob/master/CONTRIBUTING.md)
-* [[Creating Helpful Bug Reports]]
 * [[Commands Cookbook]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Plugin Unit Tests]]

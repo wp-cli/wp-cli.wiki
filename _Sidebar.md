@@ -3,8 +3,6 @@
 Guides:
 * [[Commands Cookbook]]
 * [[Frequently Asked Questions|FAQ]]
-* [[Plugin Unit Tests]]
-* [[Package Functional Tests]]
 * [[External Resources]]
 * [[Example Usage]]
 
@@ -15,12 +13,8 @@ References:
 * [[Community packages|Community Packages]]
 * [[Shell tips|Shell Tips]]
 * [[Tools that use wp-cli|List of tools that use wp-cli]]
-* [[API]]
 
 Contributing:
-* [[Philosophy]]
-* [[Governance]]
-* [[Release Checklist]]
 * [[Implementation Details]]
 
 Misc:

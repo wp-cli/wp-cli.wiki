@@ -1,1 +1,1 @@
-This page is deprecated in favor of http://wp-cli.org/docs/shell-tips/
+This page is deprecated in favor of https://make.wordpress.org/cli/handbook/shell-friends/

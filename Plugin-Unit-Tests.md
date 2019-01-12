@@ -1,1 +1,1 @@
-This page is deprecated in favor of http://wp-cli.org/docs/plugin-unit-tests/
+This page is deprecated in favor of https://make.wordpress.org/cli/handbook/plugin-unit-tests/

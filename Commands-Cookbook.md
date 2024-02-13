@@ -1,1 +1,1 @@
-This page is deprecated in favor of http://wp-cli.org/docs/commands-cookbook/
+This page is deprecated in favor of https://make.wordpress.org/cli/handbook/guides/commands-cookbook/
